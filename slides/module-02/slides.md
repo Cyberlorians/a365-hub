@@ -23,22 +23,41 @@ Playbook focus: understand legitimate tool use before investigating living off t
 
 **What you are learning:** turn Module 1's questions into an observed baseline for one approved task.
 
-## Slide 2 - Approve the task, not unlimited access
+## Slide 2 - What will you do?
 
 **Planned time:** 2 minutes (core).
 
-Fictional case / Project Beacon
+Listen now / Try it later in the labs
 
-### Approve the task, not unlimited access.
+### What will you do?
 
-| Proposed activity | Boundary to verify later |
-| --- | --- |
-| Draft a short status email from the supplied synthetic brief | No production/customer data, retrieval, attachments, or extra sources |
-| Review the content and one approved internal recipient | Review is an activity instruction, not proven technical approval enforcement |
-| Explicitly request sending after review | Actual tool grants, mailbox access, and any recipient/data policy must be checked |
-| Verify receipt and attributed evidence | Health, inference, delivery, registration, and observability are separate checks |
+**For now:** listen to your instructor. Do not type in the agent yet.
 
-**What you are learning:** describe the job and its limits before giving an agent work.
+**The pretend situation:** Your team is working on a project called Beacon. Three of
+four documents are finished. The last document is a drawing of how the system fits
+together. Someone still needs to check it. You want to tell the project manager what
+is done and what is left.
+
+**An example email:**
+
+> **Subject: Project Beacon update**
+>
+> Three of our four documents are finished. The system drawing still needs to be
+> checked. Please confirm who will check it.
+
+Example only, not a real agent result. A **draft** is a message written but not sent.
+
+**Yes, you will try this yourself, one step at a time:**
+
+| Lab | What you do |
+|---|---|
+| 1: Open | Open the instructor's agent link and sign in. |
+| 2: Write | Copy our request into the chat. The agent writes an email. Read it and check the facts. |
+| 3: Send | Only when told, ask it to send to the person your instructor chose. Check together that it arrived. |
+| 4: Record | Write down what happened and what you could not check. |
+
+**What you are learning:** writing a message is not the same as sending it. Use only
+our made-up facts and the person your instructor chose.
 
 ## Slide 3 - Who actually sends the message?
 

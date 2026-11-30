@@ -311,6 +311,11 @@ for (const key of ["4.1", "5.1", "7.1"]) assert(labHtml2.includes(esc(learnerGui
 assert(labHtml2.includes("Do not send email") && labHtml2.includes("&lt;approved-real-internal-recipient&gt;"), "Module 2 lab needs separate draft and send snippets");
 const delivery2 = teachingSlides(2);
 const instructor2 = instructorSlides(2);
+const story2 = buildModule(2).match(/<section class="slide" data-title="What will you do\?"[\s\S]*?<\/section>/)?.[0];
+assert(story2?.includes("Do not type in the agent yet.") && story2.includes("written but not sent"), "Explain draft and separate listening from doing on Module 2 slide 2");
+for (const label of ["Lab 1: Open", "Lab 2: Write", "Lab 3: Send", "Lab 4: Record"])
+  assert(story2.includes(label), "Module 2 story must say when each learner action happens");
+assert(!story2.includes("Start Lab"), "Do not launch a lab before explaining the task");
 for (const match of read("slides/module-02/index.html").matchAll(/<section class="slide"[\s\S]*?<\/section>/g))
   assert(match[0].includes("What you are learning:") || match[0].includes("Your turn:"), "Module 2 must follow Module 1's plain-language takeaways");
 assert.equal(module2Delivery.reduce((sum, item) => sum + item.teach, 0), 18, "Module 2 teaching/demo/discussion budget");

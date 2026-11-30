@@ -43,7 +43,7 @@ granted authority. Do not promise this mail runtime is deployed because it is re
 | Step | Instructor teaching/demo/discussion | Guided practice | Total |
 |---|---:|---:|---:|
 | Module 1 bridge and outcome | 2 | 0 | 2 |
-| Operating boundary | 2 | 0 | 2 |
+| Pretend project story, example email and when learners participate | 2 | 0 | 2 |
 | Actual actor/route; Lab 1 sign-in | 1 | 3 | 4 |
 | Draft demo; Lab 2 draft/review | 2 | 5 | 7 |
 | Send explanation; Lab 3 receipt | 1 | 4 | 5 |

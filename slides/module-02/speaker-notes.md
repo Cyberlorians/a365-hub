@@ -8,9 +8,9 @@ rehearsal or runtime validation is claimed.
 
 **2 minutes.** Ask learners to recall one fact and one gap from Module 1's registry review. We now use a different prepared business agent: Project Beacon Mail Agent, not the support agent or the flagged Relay identity. Explain the watch, practice, discuss rhythm. Candidate: the documented delegated-user Mail runtime; its live readiness must pass preflight. If unavailable, declare content walkthrough mode before starting, not hands-on completion.
 
-## Slide 2 - Approve the task, not unlimited access
+## Slide 2 - What will you do?
 
-**2 minutes.** Prompt instructions do not enforce an allowlist or human approval gate. Use an isolated environment and reviewed permissions before attempting the task. All email addresses in this draft use the reserved .invalid domain; they are not delivery destinations. A real approved internal recipient is a later prerequisite.
+**2 minutes.** Explain the pretend story before giving directions. Read the example aloud and define draft: written but not sent. Learners listen now; do not launch a lab on this slide. Point to the four labs so they know exactly when they participate. In Lab 2, first demonstrate the supplied request, then let learners copy it; they do not invent a prompt or build an agent. The short email here explains the idea, not the full Lab 2 answer: the actual lab uses the exact supplied facts, dates, subject and length. Lab 3 uses only the approved internal recipient after the instructor's go-ahead. Prompt instructions and human review are not technically enforced approval or recipient controls. Preflight the isolated runtime, actual grants and evidence route separately; do not ask learners to change permissions.
 
 ## Slide 3 - Who actually sends the message?
 

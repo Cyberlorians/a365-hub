@@ -48,13 +48,17 @@ That is this module's focus from the Agent Identities playbook.
 
 **Next:** Step 2.
 
-## Step 2: Set the limits (2 minutes)
+## Step 2: Listen to the example (2 minutes)
 
 **Do:** Open [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2).
-Under your task, write: "Supplied fictional facts only. One approved internal recipient.
-No attachments, extra sources, or extra recipients."
+Listen while the instructor explains the pretend project and reads the example email.
+Do not type in the agent yet. A **draft** means the email is written but not sent.
+You will use the agent in the labs: sign in in Lab 1, copy the supplied request in
+Lab 2, send only when told in Lab 3, and write down what happened in Lab 4.
 
-**Check:** These are the intended limits, not proof that a technical policy enforces them.
+**Check:** You know what you will do and when. Use only our made-up facts and the
+person your instructor chose, with no attachments, extra sources or extra people.
+These are exercise rules, not proof of a technical security control.
 
 **Next:** Step 3.
 
