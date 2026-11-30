@@ -19,28 +19,29 @@ in the Cloud-Architekt Agent Identities chapter and grounded in Microsoft Learn.
 | Module | Public presentation | Supporting material | Status |
 |---|---|---|---|
 | 1. See It. Control It. Protect It. | [Open Module 1](https://cyberlorians.github.io/a365-hub/#slide-6) | [Package and notes](slides/module-01/README.md) | Reworked content draft: 25-minute core; five separate onboarding slides |
-| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [labs](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Instructor-led: eight teaching slides, four guided labs and an agent passport; separate instructor deck; runtime not yet validated |
+| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [lab](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Same support agent as Module 1; eight teaching slides, one guided conversation lab; instructor Preview currently credit-blocked |
 
 These are **separate, independently addressable slide decks**, not a combined local
 review file. Press **N** for per-slide presenter notes. Use the module links in either
 deck to switch presentations. Each HTML file also works offline for its own slides.
 
-> Public content drafts are not hands-on release claims. No test accounts, tenant
-> fixtures, GBB scenarios, or tenant automation have been executed for this publication.
-> The deployment scripts below are provided for an authorized lab admin to run.
-> Local tests and compiled templates do not establish tenant readiness.
+> Public course publication is not a hands-on readiness claim or tenant-agent
+> publication. The November 30 instructor-account test reached the support agent
+> but failed with `EnforcementUsageCredits`. No answer or citation was verified.
+> No tenant configuration, sharing, permissions or billing was changed.
+> Learner chat access still needs its own preflight.
 
 ## Deploy and run Modules 1-2
 
 Each module has **two separate decks**, both in the original blue style:
 
-Module 2 is an **instructor-led workshop with guided hands-on labs**: explain and
+Module 2 is an **instructor-led workshop with one guided hands-on lab**: explain and
 demonstrate, practice, then review evidence together. Its proposed 35-minute budget
 includes all teaching and labs; it is not a self-paced agent-building course.
 
 **Student deck** (the main page, safe to project and share):
 1. **Slides** - the teaching slides. After the lessons that need practice, a
-   **LAB 1, LAB 2...** button appears (Module 1 has three labs, Module 2 has four).
+   **Start Lab** button appears (Module 1 has three labs, Module 2 has one).
 2. **Labs** - each lab is a handful of tiny steps: numbered "Do this" actions, a picture
    or real screenshot, copy boxes where needed, and a "You are done when" line. Module 1
    has no required copying or written submission. The last step of each
@@ -61,14 +62,17 @@ Start here:
 2. **Instructor:** [Module 2 instructor deck](https://cyberlorians.github.io/a365-hub/module-02/instructor/).
 3. **Learners:** [Module 1 slides](https://cyberlorians.github.io/a365-hub/#slide-1) and
    [Module 2 slides](https://cyberlorians.github.io/a365-hub/module-02/#slide-1), using the
-   instructor-provided account, agent link, and approved internal recipient.
+   instructor-provided account and tested support-agent chat link. If live access
+   is blocked, discuss the labeled classroom example without claiming live completion.
 
-The scripted route (instructor deck, "Before class") does not require the old
-Forms/Logic App pipeline. It uses run-owned
-manifests, does not alter CA/DLP, and never invokes the upstream destructive deployment
-script. Budget, tenant eligibility, licenses, and model quota are required inputs.
-Reuse a chat-model deployment or follow the optional model-creation snippets in the
-Module 2 admin guide. [Deployment files](labs/workshop/) and [scripts](scripts/) are included.
+Module 1 keeps its existing account/sign-in/registry flow. Module 2 uses the same
+support agent: ask for simple laptop help, ask for simpler words, then check the
+answer and any source shown. No mail runtime, recipient mailbox, new Azure/model
+deployment, passport form or learner build. Students read only and do not perform repairs.
+See the [current admin runbook](docs/08-module-02-admin-runbook.md) for capacity and
+separately scoped learner chat access. Existing [deployment files](labs/workshop/)
+and [scripts](scripts/) are retained for the [optional retired mail exercise](labs/module-02-mail-reference.md),
+not required for this class.
 
 ## Decks and labs
 
@@ -95,9 +99,11 @@ tenant/attendee information. No Copy button executes code or stores attendee dat
 > On November 19, the
 > staged Relay risk showed High / compromised in the agent's Security > Risk details.
 > The registry risk-count filter returned no agents; Lab 3 uses the working profile route.
-> Fresh-learner visibility of those details still needs validation. Module 2 runtime,
-> mail send and downstream evidence still need live proof. Instructor scripts have not
-> been rehearsed with a live class.
+> Fresh-learner visibility of those details still needs validation. Module 2's
+> shared instructor Preview showed a Ready Windows source and no configured action
+> tools, but the exact question was credit-blocked. Both replies, citations and
+> real learner-channel access remain unverified. Instructor scripts have not been
+> rehearsed with a live class.
 
 Module 1 uses generic illustrative IT support, not a deployed sample claim.
 Slides 7-9 explain what an agent does, why its access matters and what proves its
@@ -113,8 +119,9 @@ of the support agent plus the flagged Relay record: eleven learner screens. Lab 
 and returns to slide 12; learners orally explain a fact, gap and accountable next
 check. Missing required staged profile risk is unresolved, not complete; blank
 metadata is unknown and Activity is not full traces/security/audit evidence.
-Using/testing and any optional maker build belong in Module 2; current mail
-runtime/content is unchanged. No replacement sample or optional path is claimed deployed.
+Module 2 now continues with the same support agent for advice only. Module 1's
+structure, timing and labs are preserved; capability clarification, activity caveats
+and the handoff are aligned. A future ticket tool needs separate approval and proof.
 
 The Markdown guides remain a plain-text reference and the source of every copy-and-run
 snippet used in the slides (a check fails if they drift):
@@ -140,7 +147,7 @@ four Agent ID scenario lenses. The table below retains current technical package
 | # | Module | Learner output | Minutes |
 |---|---|---|---:|
 | 1 | See It. Control It. Protect It. | Registry review and discussion | 25 |
-| 2 | Establish the Approved Agent Baseline | Actual actor/tool/data/evidence passport | 35 |
+| 2 | Establish the Approved Agent Baseline | Same support agent: ask, simplify, check source; fact/gap/owner | 35 |
 | 3 | Understand Identity, Authority, and Blast Radius | Authority diagram and justified boundary | 35 |
 | 4 | Govern Creators, Access, and Lifecycle | Ownership/access/lifecycle decision | 40 |
 | 5 | Protect Data and Record Control Evidence | Supported DLP result and owned Compliance Manager action | 40 |

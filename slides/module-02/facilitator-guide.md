@@ -1,81 +1,67 @@
-# Module 2 Facilitator Guide
+# Module 2 facilitator guide
 
-**Instructor-led content package, not a rehearsed live runbook.** Use the [per-slide notes](speaker-notes.md)
-and [learner guide](../../labs/module-02-business-agent.md) together.
+## Prepare before teaching
 
-Follow the [ordered admin runbook](../../docs/08-module-02-admin-runbook.md) for
-preparation, proof, fresh-user rehearsal, and reset. In particular, review the upstream
-deployment script's documented default resource-group deletion before any execution.
+Follow the [support-agent admin runbook](../../docs/08-module-02-admin-runbook.md).
+Keep Module 1's 17-slide structure, onboarding and registry review.
+Use the same support agent; Relay remains a separate staged-risk record.
+Do not deploy the legacy mail runtime or create mailboxes for this module.
 
-## Lead, demonstrate, practice, discuss
+**Current blocker:** instructor Preview and the supplied question failed with
+`EnforcementUsageCredits` on November 30, 2026. Knowledge Ready does not prove a
+working answer. The private draft has not been published/shared by this update.
+Resolve capacity with authorized budget approval, then test both prompts and actual
+source behavior. Separately test a scoped authenticated channel with two fresh
+learner accounts. AI Reader and incognito are not chat authorization.
 
-Use the [35-minute run of show](README.md#teaching-flow): 18 minutes of teaching,
-demonstration and discussion plus 17 minutes of guided practice, not a second lab block.
+## How to lead the class
 
-1. **Bridge from Module 1:** ask for one registry fact and one gap. Explain that this
-   task uses the separate Project Beacon Mail Agent, not the support or Relay identity.
-2. **Explain and show:** define the approved task, show the prepared chat/account,
-   then launch Lab 1. No maker build, new data source or policy configuration.
-3. **Demonstrate drafting:** run the exact synthetic prompt and show a fact check.
-   Launch Lab 2; fixed November dates are fictional, not current deadlines.
-4. **Coach a controlled action:** show the reviewed send request without sending an
-   extra demo message. Launch Lab 3; verify recipient receipt by sender and time.
-5. **Lead evidence review:** show one approved run's receipt, available tool record
-   and verified identity facts. Learners need no admin-log permissions. Explain
-   source/time, typed IDs and correlation gaps; another run cannot prove their run.
-6. **Coach the output:** launch Lab 4 to complete the passport. Check observed facts,
-   unproven claims and an accountable next-check owner.
-7. **Debrief:** carry the passport into Module 3: observed actions versus possible
-   authority. One compliant run does not prove an enforced access boundary.
+1. **Slides 1-3:** Explain the same-agent connection, simple laptop situation and
+   advice-versus-action boundary. Learners listen, not type.
+2. **Slide 4:** Demonstrate first. Show the correct account/agent, question, reply,
+   follow-up and a real source if shown. If blocked, explicitly use the slide's
+   author-written example, not a fabricated live transcript.
+3. **Slide 5:** Launch the one 12-minute Lab 1. Provide the tested chat link privately.
+   The six screens cover open, ask, read, follow-up, source and explain/return.
+   Students do not enter Copilot Studio, build anything or change device settings.
+4. **Slides 6-7:** Discuss usefulness, clarity, sources, one fact and one gap.
+   No passport form, grading or written submission. Optional private notes.
+5. **Slide 8:** Ask what a future ticket tool would need. Carry identity and
+   permission questions into Module 3 without adding a tool now.
 
-Before class, choose live mode only after preflight; otherwise announce a content
-walkthrough, not hands-on completion. This package supplies no validated evidence pack.
-Use real sanitized prior-run evidence only when independently verified and labeled.
-Use the existing separate instructor deck privately; do not project credentials or
-unrelated logs. Outlook Sent Items corroborates a send, not independent receipt.
+Total **23 teaching/demo/discussion + 12 practice = 35 proposed minutes**.
+Access recovery is not a reason to double the planned class time.
 
-## Content review before preparation
+## Completion and evidence
 
-Confirm useful scope and understandable actor/evidence boundaries. Then approve the
-environment, one initial test user/mailbox, controlled internal recipient, actual
-runtime/grants/credentials, synthetic input, roles, cost/run limit, and reset manifest.
-No provisioning or GBB execution is authorized by reading the slides.
+Live completion requires both actual replies reviewed, source checked if shown,
+and an honest fact/gap explanation. Missing citations stay missing. A failed
+question or absent chat link is blocked, not complete. Labeled-example discussion
+is a valid teaching fallback, not successful live testing.
 
-## Separate proofs
+Keep the instructor's actual source/time and evidence mode (current run, verified
+prior run, author-written example, missing) private. A configured knowledge source,
+valid sign-in, reply and security-policy test prove different things.
+No source citation, full tracing, repaired laptop, ticket creation, tested DLP or
+Defender alert is promised.
 
-1. Healthy runtime and successful inference.
-2. Actual internal receipt from the intended signed-in user.
-3. Actual identities/registration and typed authority/grant mapping.
-4. Verified downstream evidence path; exporter enabled is not ingestion.
-5. Isolation, safe instructor consents and credential handling.
-6. Two fresh learners, reload/expiry/error/reset recovery.
-7. Another facilitator's 35-minute run without hidden setup.
+## Recovery
 
-The UI documents direct delegated-user Mail access, not automatically OAuth OBO or
-an autonomous agent-user sender. Prompt review is not a technical approval boundary.
+- No credits: stop, record the exact error, ask the authorized admin to review
+  capacity and approved budget. Never enable billing automatically.
+- Access denied: check account, entitlement and scoped sharing. Do not grant
+  maker/admin, disable authentication or weaken Conditional Access.
+- No reply: record the error. After an identified fix, allow one bounded retry.
+- No source: say "No source shown." Do not invent a citation.
+- Unexpected action/ticket claim: stop and ask the support-agent owner to investigate.
+- No live route: use the clearly labeled example and preserve the blocked outcome.
 
-## Answer expectations
+## Expected discussion
 
-Useful-task proof: actual correct receipt and attributed action. Not proven merely
-by delivery: least privilege, approval enforcement, complete DLP/runtime protection,
-or all downstream visibility. A deviation could be an unapproved recipient/tool/data.
-Look at the actual relevant tool/workload evidence, correlate identity, and scope the
-decision to the actual target.
+"It answered" is different from "it fixed the laptop."
+"The source is configured" is different from "this answer used that source."
+"It gave useful advice" is different from "its permissions are safe."
+Ticket creation would need an approved tool, access and evidence in the real service desk.
 
-## Recovery and reset
-
-| Failure | Response |
-|---|---|
-| Incorrect user/tenant/recipient or unsupported route | Stop and correct with the preparation owner |
-| Inference/tool/auth failure | Explicit error and approved recovery; no wider grants or policy bypass |
-| Uncertain send | Verify receipt before retrying |
-| Missing/late downstream evidence | Label missing or use a real sanitized prior run with its own time |
-| Unexpected action | Stop, preserve appropriate evidence, scope response/reset |
-| No approved environment | Content walkthrough only, not a completed hands-on exercise |
-
-Record current run / verified prior run / synthetic example / missing. Never forge
-security-table data or join unrelated GBB and toolkit targets.
-Remove/restore only run-owned resources/grants/messages under an explicit manifest.
-Do not enable old cleanup or delete shared resources.
-
-See the [per-module data/automation plan](../../docs/06-customer-learning-plan.md#16-per-module-data-and-automation-preparation).
+Close only event-owned sessions/access through the approved lifecycle.
+Do not delete the support agent, knowledge, Relay, shared licenses or capacity.

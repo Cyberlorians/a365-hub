@@ -119,9 +119,9 @@ see [How Agent 365 monitors and manages agents](https://learn.microsoft.com/en-u
 and the [Explore Microsoft Agent 365 learning path](https://learn.microsoft.com/en-us/training/paths/agent-365-solutions/)
 on Microsoft Learn. Neither is part of the workshop.
 
-**Check:** Using/testing and any optional maker build belong in Module 2.
-Its current separate mail runtime/content is unchanged; no replacement sample or
-optional path is claimed implemented or deployed.
+**Check:** Module 2 uses this same support agent for advice only, not ticket
+creation or a separate mail exercise. Registry access is not chat access; the
+instructor must preflight capacity and the real learner chat route separately.
 
 **Next:** [Module 2 walkthrough](module-02-business-agent.md), when released.
 

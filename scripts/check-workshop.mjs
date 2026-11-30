@@ -46,7 +46,9 @@ const markdownFiles = [
   "labs/module-01-security-foundation.md", "docs/07-module-01-admin-runbook.md",
   "docs/09-admin-lab-by-lab.md", "grounding/workshop-customer-outline.md", "grounding/reference-images.md",
   "docs/08-module-02-admin-runbook.md", "docs/05-onboarding-deployment-runbook.md",
-  "grounding/README.md", "docs/10-status-and-handoff.md"
+  "grounding/README.md", "docs/10-status-and-handoff.md",
+  "docs/legacy-admin-lab-by-lab.md", "docs/legacy-module-02-mail-admin-runbook.md",
+  "labs/module-02-mail-reference.md"
 ];
 for (const id of [1, 2]) {
   const directory = `slides/module-0${id}`;
@@ -104,7 +106,7 @@ for (const label of ["Management", "Governance", "Security", "Business value", "
 assert(module1.includes("https://learn.microsoft.com/en-us/azure/foundry/concepts/observability"), "Ground observability in the official Foundry source");
 assert(module1.includes("No Foundry setup") && module1.includes("actual runtime and integrations"), "Keep observability conceptual and integration-specific");
 assert(!module1.includes("https://microsoft.github.io/agent-academy/"), "Do not send Module 1 learners to an external maker course");
-assert(!module1.includes("three of four documentation tasks") && !scenarioSlide.includes("Mail Agent"), "Keep the Module 1 example distinct from the current Module 2 mail task");
+assert(!module1.includes("three of four documentation tasks") && !scenarioSlide.includes("Mail Agent"), "Do not reintroduce the retired mail task into the support story");
 assert(!module1.includes("An agent has four parts") && !module1.includes("UserAuthMethod-TAP.ReadWrite.All"), "Detailed identity/credential-abuse mechanics belong in later modules");
 const handoffSlide = module1.match(/<section class="slide" data-title="Establish normal before investigating abnormal"[\s\S]*?<\/section>/)?.[0];
 assert(handoffSlide && handoffSlide.includes("agent-365-monitor-manage/monitor-agent") && handoffSlide.includes("agent-365-solutions") && handoffSlide.includes('rel="noopener noreferrer"') && handoffSlide.includes("not part of the workshop"), "Slide 17 offers the Microsoft Learn reading as optional external links");
@@ -151,7 +153,7 @@ for (const pillar of ["management", "governance", "security", "business-value"])
 }
 assert(!module1.includes("Agents at risk</strong> shows 1"), "Do not guarantee a staged registry risk count");
 const registrySteps = labSlides(1).filter(step => step.lab === 3);
-assert(/Three of four documentation tasks/.test(read("labs/module-02-business-agent.md")), "Keep the separate existing Module 2 task unchanged");
+assert(read("labs/module-02-business-agent.md").includes("same Workshop IT") && labMeta(2).length === 1, "Continue with the same support agent and one guided lab");
 assert.deepEqual(registrySteps.map(step => step.key), ["r3-open", "r3-owner", "r3-reach", "r3-registry", "r3-evidence", "r3-watch"], "Follow one prepared registry record through six read-only steps");
 assert(registrySteps.every(step => !step.snippet), "No mandatory copy exercise in the registry lab");
 assert(registrySteps[0].link.href.includes("admin.microsoft.com") && registrySteps[0].doItems.some(item => item.includes("Opening the record does not run an agent")), "Begin with inventory review, not a chat/runtime test");
@@ -226,8 +228,8 @@ for (const [file, count, firstSlide] of [
   }
 }
 const liveLearner = read("labs/module-02-business-agent.md").split("<details>")[0];
-assert(liveLearner.includes("Do not send email") && liveLearner.includes("<approved-real-internal-recipient>"), "Live guide needs separate draft and explicit send snippets");
-assert(liveLearner.includes("The public slide site is not the deployed agent"), "Learners need the real deployed UI URL");
+assert(liveLearner.includes("My laptop will not start.") && liveLearner.includes("Explain your first suggestion in simpler words."), "Live guide needs the exact simple support question and follow-up");
+assert(liveLearner.includes("not** the agent chat") && liveLearner.includes("does not grant chat access"), "Distinguish public slides/registry, private profiles and actual authorized chat");
 const templates = ["infrastructure.bicep", "model-access.bicep", "model-account.bicep", "applications.bicep", "ui.Dockerfile", "config.example.json"];
 templates.forEach(file => assert(fs.existsSync(path.join(root, "labs/workshop", file))));
 const deploy = read("scripts/Deploy-Workshop.ps1");
@@ -247,7 +249,7 @@ for (const module of [1, 2]) {
   assert(!/<title>[^<]*(?:draft|reworked)/i.test(html), "Student page titles must use release-facing names");
   assert(!/>Module [12] - (?:Reworked|Rough draft)<\/a>/.test(html), "Student navigation must use clean module names");
   assert(html.includes('id="view-lab"') && !html.includes('id="view-admin"'), "The student page contains only the labs view");
-  assert(html.includes('<button hidden type="button" id="notesToggle"') && html.includes("Slides with a hands-on lab after each lesson"), "Presenter tools must be hidden from students");
+  assert(html.includes('<button hidden type="button" id="notesToggle"') && html.includes(module === 2 ? "One instructor-led support-agent lab" : "Slides with a hands-on lab after each lesson"), "Hide presenter tools and describe the actual learner flow");
   assert(!html.includes("Instructor guide") && !html.includes("facilitator-note") && !html.includes('=== "n"'), "No instructor material or presenter shortcuts on the student page");
   for (const script of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new vm.Script(script[1]);
   for (const lab of labMeta(module))
@@ -307,19 +309,27 @@ for (const config of views) {
 }
 const learnerGuide2 = codeBlocks("labs/module-02-business-agent.md", /<details>\n<summary>Optional reference:/);
 const labHtml2 = buildView({ module: 2, role: "learner" }).html;
-for (const key of ["4.1", "5.1", "7.1"]) assert(labHtml2.includes(esc(learnerGuide2[key].code)), `Module 2 lab must contain guide snippet ${key} exactly`);
-assert(labHtml2.includes("Do not send email") && labHtml2.includes("&lt;approved-real-internal-recipient&gt;"), "Module 2 lab needs separate draft and send snippets");
+for (const key of ["5.1", "5.2"]) assert(labHtml2.includes(esc(learnerGuide2[key].code)), `Module 2 lab must contain guide snippet ${key} exactly`);
+assert.equal(learnerGuide2["5.1"].code, "My laptop will not start. What are three simple things I can check?");
+assert.equal(learnerGuide2["5.2"].code, "Explain your first suggestion in simpler words.");
+const supportSteps = labSlides(2);
+assert.deepEqual(labMeta(2).map(({ n, after, back, minutes }) => ({ n, after, back, minutes })), [{ n: 1, after: 5, back: 6, minutes: 12 }], "One guided lab follows the demonstration and returns to source discussion");
+assert.deepEqual(supportSteps.map(step => step.key), ["s1-open", "s1-ask", "s1-read", "s1-followup", "s1-source", "s1-return"]);
+assert(supportSteps.find(step => step.key === "s1-open").doItems.some(item => item.includes("do not repeat sign-in")), "Do not repeat onboarding for an already correct account");
+assert(supportSteps.find(step => step.key === "s1-read").doItems.some(item => /do not change settings, run commands or carry out repairs/.test(item)), "Evaluate advice without acting on a real device");
+assert(supportSteps.find(step => step.key === "s1-source").doneWhen.includes("not proof this reply used it"), "A configured source is not verified answer provenance");
+assert(supportSteps.at(-1).doneWhen.includes("Otherwise your blocked result is explicit"), "Do not turn blocked chat into a passed lab");
 const delivery2 = teachingSlides(2);
 const instructor2 = instructorSlides(2);
 const story2 = buildModule(2).match(/<section class="slide" data-title="What will you do\?"[\s\S]*?<\/section>/)?.[0];
-assert(story2?.includes("Do not type in the agent yet.") && story2.includes("written but not sent"), "Explain draft and separate listening from doing on Module 2 slide 2");
-for (const label of ["Lab 1: Open", "Lab 2: Write", "Lab 3: Send", "Lab 4: Record"])
-  assert(story2.includes(label), "Module 2 story must say when each learner action happens");
+assert(story2?.includes("Do not type in the agent yet.") && story2.includes("You do not need a broken laptop"), "Explain the hypothetical support situation and separate watching from doing");
+for (const label of ["1. Open", "2. Ask", "3. Ask again", "4. Check"])
+  assert(story2.includes(label), "Explain the one lab's simple actions before asking learners to do them");
 assert(!story2.includes("Start Lab"), "Do not launch a lab before explaining the task");
 for (const match of read("slides/module-02/index.html").matchAll(/<section class="slide"[\s\S]*?<\/section>/g))
   assert(match[0].includes("What you are learning:") || match[0].includes("Your turn:"), "Module 2 must follow Module 1's plain-language takeaways");
-assert.equal(module2Delivery.reduce((sum, item) => sum + item.teach, 0), 18, "Module 2 teaching/demo/discussion budget");
-assert.equal(module2Delivery.reduce((sum, item) => sum + item.practice, 0), 17, "Module 2 guided-practice budget");
+assert.equal(module2Delivery.reduce((sum, item) => sum + item.teach, 0), 23, "Module 2 teaching/demo/discussion budget");
+assert.equal(module2Delivery.reduce((sum, item) => sum + item.practice, 0), 12, "Module 2 guided-practice budget");
 for (const [index, delivery] of module2Delivery.entries()) {
   const slide = delivery2[index];
   const lab = labMeta(2).find(item => item.after === slide.n);
@@ -328,10 +338,17 @@ for (const [index, delivery] of module2Delivery.entries()) {
   const instructor = instructor2.find(item => item.key === `t${slide.n}`);
   assert(instructor.doItems.some(item => item.includes("inside this")), "Instructor must not add lab minutes twice");
 }
-assert(!/admin center[\s\S]{0,80}Click \*\*Sent Items/.test(labSlides(2).find(item => item.key === "l4-board").doItems.join(" ")), "Do not route mailbox evidence through the admin center");
-assert(labHtml2.includes("not independent recipient receipt") && labHtml2.includes("verified prior run"), "Teach evidence limits and provenance");
-assert(learnerGuide2["7.1"].code.includes("Next gap/owner:") && learnerGuide2["7.1"].code.includes("time/time zone"), "Passport needs an accountable gap and timed evidence");
-assert(buildModule(2).includes("When prompted:") && buildModule(2).includes("Module 1: see the agent"), "Student flow must bridge Module 1 and wait for instructor launch");
+assert(labHtml2.includes("No source shown") && labHtml2.includes("No worksheet or passport form"), "Keep missing sources honest and remove the unnecessary passport exercise");
+const supportDeck = buildModule(2);
+const supportInstructor = buildView({ module: 2, role: "instructor" }).html;
+for (const html of [supportDeck, labHtml2, supportInstructor]) {
+  assert(!/Project Beacon Mail Agent|approved-real-internal-recipient|MAIL_TOKEN_MODE|Start Lab [234]/.test(html), "No retired mail route or extra lab launches in the active Module 2");
+  assert(/blocked|Blocked/.test(html) && /not.*(?:completion|complete)/i.test(html), "Keep blocked versus completed delivery explicit");
+}
+assert(supportDeck.includes("author-written") && supportDeck.includes("not agent output"), "The fallback must not masquerade as an actual response");
+assert(supportDeck.includes("EnforcementUsageCredits") && supportInstructor.includes("EnforcementUsageCredits"), "Carry the observed live blocker through student and instructor delivery");
+assert(supportInstructor.includes("source/time") && supportInstructor.includes("Maker Preview does not prove learner access"), "Retain private evidence provenance and separate maker testing from learner authorization");
+assert(supportDeck.includes("When prompted:") && handoffSlide.includes("same support agent"), "Preserve the same-agent Module 1 handoff and instructor-led lab launch");
 const labHtml1 = buildView({ module: 1, role: "learner" }).html;
 assert(labHtml1.includes('data-key="r3-open"') && labHtml1.includes("search=Project%20Beacon%20Relay"), "Module 1 lab must contain the working prepared-record shortcut");
 assert(!buildView({ module: 1, role: "learner" }).html.includes('class="quiz"') && !buildView({ module: 2, role: "learner" }).html.includes('class="quiz"'), "Labs must be real actions, not quizzes");

@@ -1,8 +1,19 @@
 # A365 Hub: Secure AI Adoption Master Plan
 
-**Updated:** October 30, 2026.
+**Updated:** November 30, 2026 (Modules 1-2 support-agent decision).
 **Status:** Published Module 1-2 content drafts and full curriculum plan; not a completed or tenant-validated workshop.
 **Priority:** Finish Modules 1-2 first; keep the complete customer story planned.
+
+**Current delivery overrides the earlier mail design below.** Preserve Module 1;
+Module 2 now uses the same Workshop IT Support Agent for one guided conversation:
+ask for startup help, ask for simpler words, inspect actual sources and explain a
+fact/gap/owner. No mail runtime, recipient, passport form or new build is required.
+See [current grounding](../grounding/README.md) and the
+[support-agent admin runbook](08-module-02-admin-runbook.md).
+The shared instructor test failed with `EnforcementUsageCredits`; no answer/citation
+or learner access was verified. Sections describing mail deployment and receipt are
+retained historical design, **not current class instructions or release criteria**.
+Later-module action scenarios still need independent selection and proof.
 
 This is the current curriculum and delivery plan, replacing the older six-module
 and multiple-build proposals. [Module 1](../slides/module-01/README.md) and
@@ -17,7 +28,7 @@ and multiple-build proposals. [Module 1](../slides/module-01/README.md) and
 | Module | Learner walkthrough | Admin walkthrough |
 |---|---|---|
 | 1 | [Introductory prepared-record review](../labs/module-01-security-foundation.md) | [Presenter/admin runbook](07-module-01-admin-runbook.md) |
-| 2 | [Task, prompts, evidence and passport](../labs/module-02-business-agent.md) | [Preparation/proof/rehearsal runbook](08-module-02-admin-runbook.md) |
+| 2 | [One support conversation: ask, simplify, check](../labs/module-02-business-agent.md) | [Capacity, scoped chat access and rehearsal](08-module-02-admin-runbook.md) |
 
 Guide authoring and browser checks do not constitute live tenant or independent
 facilitator validation. No test accounts, deployments, model calls, mail, or fake
@@ -165,7 +176,7 @@ comparison does not add four deployments or make cross-cloud setup mandatory.
 | Module | Minutes | Playbook anchor / customer focus | Activity and output | Planned state |
 |---|---:|---|---|---|
 | 1. See It. Control It. Protect It. | 25 | C1 dual attack surfaces and responsibilities | One customer case, five-pillar control map, one agent review, three-minute readiness check | Reworked content draft published; review and rehearse next |
-| 2. Establish the Approved Agent Baseline | 35 | C1 authority and legitimate tool use before misuse | Verified synthetic internal-mail task and actor/tool/data/evidence passport | Eight-slide rough draft published; prove runtime after review |
+| 2. Establish the Approved Agent Baseline | 35 | Useful advice versus actions and actual access | Same support agent: two-message conversation, actual source check, fact/gap/owner | Eight slides, one guided lab; instructor test credit-blocked; learner access pending |
 | 3. Understand Identity, Authority, and Blast Radius | 35 | C1 objects, flows, inheritance, consent | Actual authority diagram and allowed/denied-operation explanation | Plan now; author after baseline |
 | 4. Govern Creators, Access, and Lifecycle | 40 | C1 management privilege, ownership, sponsorship | One access/ownership review and supported approval/expiry/lifecycle decision | Plan now; validate selected case later |
 | 5. Protect Data and Record Control Evidence | 40 | C1 data/tool impact under valid authority | One supported DLP comparison and owned Compliance Manager improvement action | New exercise to validate |
@@ -230,19 +241,20 @@ Detailed completion work is specified in Section 6.
 
 - **Risk:** A useful action can succeed without proving that permissions, oversight,
   tool boundaries, and observability are adequate.
-- **Control:** Approved lab identity, isolated mailboxes, reviewed delegated permissions,
-  an approved internal recipient, and attributed task evidence.
-- **Activity:** Draft a status message from a synthetic brief, review it, explicitly
-  request sending, verify receipt, and complete the passport.
-- **Evidence/output:** Actual sender/actor, agent/runtime identifiers with their types,
-  tool/resource, result, permitted data/recipient boundary, and evidence source/time.
+- **Control:** Assigned lab identity, owner-approved authenticated scoped chat access,
+  adequate credit capacity and an advice-only training boundary.
+- **Activity:** Watch the instructor, then one guided lab: ask for simple startup
+  help, ask for simpler wording and inspect a source if shown. Read only; no repairs.
+- **Evidence/output:** Actual replies or exact error, source relevance if shown,
+  one observed fact, one gap and an accountable next check. Notes optional.
 - **Decision:** Define approved behavior and a deviation that would need investigation.
 - **Sources:** C1, T1, T3, L1, L12, L18-L19.
 
-Use the documented candidate; do not invent retrieval or autonomous-mail capabilities.
-The user's mailbox is not an optional agent-user mailbox. The web UI's delegated-user
-route must not be described as a demonstrated OAuth OBO exchange solely because the
-sample is named ACA-OBO. Detailed completion work is specified in Section 7.
+Use the same support agent reviewed in Module 1, not the separate Relay risk record.
+No ticket tool is configured; ticket creation is a possible future action discussed
+for Module 3. Current instructor Preview is credit-blocked; do not invent responses,
+citations, tool calls or successful learner access. The current admin runbook
+supersedes Section 7's historical mail implementation plan.
 
 ### Module 3: Understand Identity, Authority, and Blast Radius - 35 minutes
 
@@ -478,7 +490,10 @@ the required presentation mode is tested, and a second facilitator rehearses the
 within 25 minutes. A clearly labeled screenshot-led introduction can ship before the
 Module 2 runtime, but it is not evidence that the combined hands-on workshop is ready.
 
-## 7. Finish Module 2: draft now, prove the task before finalizing
+## 7. Historical mail implementation plan (superseded for Module 2)
+
+The following preserves the earlier design only. Do not execute it for the current
+support-agent course. Use the current module package and admin runbook linked above.
 
 ### Scope freeze
 
@@ -828,7 +843,7 @@ approved shared fixture can satisfy the lesson.
 | Module | Later fixture/evidence needed | Proposed automation, only if needed | Scope/cost prerequisites | Reset / manual alternative |
 |---|---|---|---|---|
 | 1 | One actual agent review or labeled prior-run view; event access if onboarding is delivered | No generator required. Reuse the approved Module 2 agent. Enable the event onboarding route only after its own approval/testing | Presenter read access; actual tenant/roles/licenses. No learner admin roles | Sanitized verified screenshot works for an introduction. Fictional cards must stay labeled. No runtime changes needed for content review |
-| 2 | Dedicated user/mailbox, controlled internal recipient, reviewed candidate runtime, synthetic brief, real receipt/tool evidence, actual downstream path | Reuse approved onboarding/runtime preparation. Static brief is enough; no retrieval store or fake-event injector needed | Instructor-only consent/deployment; actual grants, isolated environment, secure credentials, licenses, inference/hosting cost bound | Exact account/resource/message manifest; inspect before retry. Manual test-user preparation is acceptable. No fabricated receipt or security telemetry |
+| 2 | Same support agent, approved public source, credits and separately tested learner chat route | Reuse the existing agent; exact two supplied questions. No new build, mail deployment or fake events | Authorized capacity/budget and scoped authenticated channel/sharing; no learner maker/admin roles | Check actual replies, source relevance and exact errors; close event-owned sessions/access without deleting shared agents |
 | 3 | Actual object relationships, typed identifiers, grants/permissions, and one allowed/denied operation | Optional bounded read-only inventory/grant export after API/role review | Read access only where possible; actual IDs kept in restricted records. No broad scope expansion for convenience | Instructor capture or sanitized prior-run diagram. Reset only a specifically approved test change; do not invent IDs/joins |
 | 4 | One supported sponsor/owner/access-package case, approval/lifecycle state, and before/after evidence | Optional scoped governance fixture setup after role/feature review; prepare a real prior state if expiry cannot occur within class | Governance entitlement, protected test group/resource/package, authorized approver, verified effect | Remove only run-created assignments/packages or restore the documented prior state. A labeled prior run can replace live expiry; expiry does not prove all access is gone |
 | 5 | Synthetic restricted document/message, approved test pattern/label if needed, one supported DLP policy, owned improvement-action record | Optional scoped content/policy preparation; do not enable tenant-wide rules. Compliance Manager action may be prepared manually | Purview roles/license, supported workload, test-only policy scope, approved content-viewing/retention. Verify audit/warn/block separately | Remove run-created content/policy assignments or restore exact prior scope. Use a labeled verified test record if live enforcement is unavailable; a synthetic example is not control proof |
@@ -844,7 +859,7 @@ capture-the-flag stay blocked until the open decisions below are answered.
 | Fixture agent | Used in | Why |
 |---|---|---|
 | Workshop IT Support Agent (Copilot Studio; one public knowledge source, no write tools) | Modules 1 and 5 | Only record with real Data & tools, and it matches the slide story |
-| Project Beacon Mail Agent (the Module 2 runtime) | Modules 2, 3, 6, 7, 8 | Has an Entra agent ID and real permissions the investigation and flags need |
+| Project Beacon Mail Agent (retired optional route, not current Module 2) | Possible later action extension, subject to separate approval/proof | Existing toolkit retained; no current readiness or later-module dependency is implied |
 | Project Beacon Relay Agent (staged High risk) | Modules 1, 6, 7, 8 | The flagged identity; never used as a useful runtime |
 | Microsoft Researcher | Contrast only | In the workshop tenant it has no knowledge, tools or owner and cannot be edited, owned or flagged, so it cannot carry a flag |
 

@@ -72,6 +72,6 @@ No required copying, worksheet, submission, student changes or extra portals.
 | Empty Activity | State a coverage gap; inventory usage is not full execution/security/audit evidence |
 | Overrun | Reduce narration, not required checks; record actual rehearsal time |
 
-Current Module 2 mail runtime/content remains unchanged and needs its own preflight.
-Using/testing and any optional maker build belong there; this revision does not
-implement or deploy a replacement sample or optional path.
+Module 2 continues with the same support agent for advice only, not the mail task.
+Its capacity and learner chat route have a separate preflight; current instructor
+Preview is credit-blocked. No chat/build requirement is added to Module 1.

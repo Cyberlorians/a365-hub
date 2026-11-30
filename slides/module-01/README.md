@@ -95,9 +95,11 @@ view or remains unresolved access/setup, not complete. No learner changes.
 
 Instructor a-seed prepares/preflights the existing record; a-risk rehearses staged
 risk; a-l2 rehearses fresh learner registry access. No current a-publish requirement
-or maker role changes. Current Module 2 mail runtime/content remains unchanged.
-Using/testing and any optional maker build belong there, but no replacement sample
-or optional path is claimed implemented/deployed.
+or maker role changes. Module 2 continues with the same support agent for a simple
+advice-only conversation, not ticket creation or a mail runtime. Only the teaching
+story/capability clarification and handoff changed in the Module 1 teaching deck;
+the 17-slide structure, timing and three labs remain. Chat capacity and learner
+channel access need separate preflight; Module 1 registry access does not prove them.
 
 Complete only after user review, aligned content/supporting sources, actual prepared
 presentation mode, and an independent 25-minute rehearsal. The deeper classification

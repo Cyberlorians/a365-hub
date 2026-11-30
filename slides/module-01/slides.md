@@ -150,9 +150,10 @@ live view or report unresolved access/setup; do not call the check complete.
 
 ## Slide 17 - Establish normal before investigating abnormal
 
-Carry the method into Module 2, where using/testing and any optional maker build
-belong. The current mail runtime/content remains unchanged and needs its own
-preflight. No replacement sample or optional maker path is claimed deployed.
+Continue with the same support agent in Module 2: ask for laptop advice, ask for
+simpler wording and check the answer. No ticket tool or new build. Registry access
+is not chat access; credits and a scoped learner channel need separate preflight.
+If blocked, use a labeled example, not a claim of completed live chat.
 
 ## Sources and scope
 

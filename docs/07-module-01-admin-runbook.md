@@ -15,7 +15,7 @@ The new scripts are a deployable package, not a claim that your tenant has been 
 
 Use an authorized **dedicated lab tenant**. Never run this in production.
 Keep the checkout and `.workshop` on a private, non-shared disk, not a synced/shared folder.
-You need PowerShell 7.2+, Git, Azure CLI, available mailbox/Agent 365 entitlements, and
+You need PowerShell 7.2+, Git, Azure CLI, approved Agent 365 entitlements, and
 an admin authorized to create ordinary users/groups, assign the selected licenses,
 and issue Temporary Access Passes (TAPs). Learners get **no admin roles**.
 
@@ -100,9 +100,10 @@ Connect-MgGraph -TenantId $tenant -Scopes Organization.Read.All -NoWelcome
   Select-Object skuPartNumber, skuId, consumedUnits, prepaidUnits
 ```
 
-Choose the licensed services required by your tenant's Agent 365 enrollment, including
-a working Exchange Online mailbox. Do not select every SKU or assume a marketing
-bundle name is a Graph SKU. You need seats for **both** accounts.
+Choose only the licensed services required by your tenant's Agent 365 enrollment.
+The current support-agent conversation does not require Exchange mailboxes; include
+a mailbox SKU only for a separately approved legacy mail exercise. Do not assume a
+marketing bundle name is a Graph SKU. The retained script creates **two** accounts.
 
 ```powershell
 $licenses = @('<approved-mailbox-sku-guid>', '<other-required-sku-guid>')
@@ -134,8 +135,8 @@ browser profile using a learner account and TAP. Confirm the account, then check
 If access fails, investigate before class and keep the presenter fallback available.
 Module 1 does not require Outlook or an open mailbox.
 
-The following mailbox checks are optional preparation for **Module 2**, not a
-Module 1 learner prerequisite:
+The following mailbox checks are only for the **retired optional mail exercise**,
+not a Module 1 or current support-agent Module 2 prerequisite:
 
 **Do:**
 
@@ -183,9 +184,9 @@ account as its owner. If it is missing, recreate it from the Copilot Studio quic
 4. **a-risk:** Open the separate Relay record (search **Project Beacon Relay**) >
    **Security > Risk details**. Verify **High** and **The agent is compromised.**
    Rehearse the existing approved training risk, not a live attack, without
-   duplicate flags or changes to the Module 2 Mail Agent. Relay has no data or tools
+   duplicate flags or changes to the useful support agent. Relay has no data or tools
    to review. Do not use the faulty **Agents at risk** count filter.
-5. On the support agent, inspect **Activity**. It is empty for an unused agent;
+5. On the support agent, inspect **Activity** and report actual usage or its absence;
    inventory usage is not full execution traces or complete security/audit evidence.
    No Foundry or Copilot Studio Test activity is required; do not chat with the agent.
 6. **a-l2:** Rehearse these registry checks in a fresh learner's read-only session,
@@ -199,9 +200,9 @@ independently verify fresh learner access.
 <a id="prepare-the-module-1-microsoft-helpdesk-sample"></a>
 **Migration link:** The old helpdesk-preparation anchor now points to this registry
 review. Academy is an instructor/Module 2 reference, not a current Module 1 gate.
-The current Module 2 remains the separate mail exercise with its own
-[admin preflight](08-module-02-admin-runbook.md); no replacement or optional maker
-path is claimed implemented/deployed.
+The current Module 2 uses this same support agent for advice only, with its own
+[capacity and learner-chat preflight](08-module-02-admin-runbook.md). It requires no
+new build, mail runtime or ticket tool. Keep Module 1's registry review read-only.
 
 **Next:** Step 6, after the registry preflight checks pass.
 
@@ -318,7 +319,8 @@ revocation. It does not delete mail, remove licenses, or delete users/groups.
 The event owner must handle those exact objects under the retention policy and
 securely remove expired TAP files. Never bulk-delete all "workshop" users.
 
-**Next:** Follow Module 2's Azure cleanup steps to stop ongoing resource charges.
+**Next:** Follow the current Module 2 event/session close steps. Only if the retired
+mail exercise was separately deployed, follow its scoped Azure cleanup reference.
 
 <details>
 <summary>Optional admin reference: roles, read-only Registry demo, onboarding alternatives, and run records</summary>
@@ -423,8 +425,8 @@ Skip for content review or a presentation without learner sign-in.
    sign-in 4, readiness 2. Record actual timing separately.
 
 **Checkpoint:** Explicit approval and actual end-to-end proof before enrollment is
-described as working. Opening Microsoft 365 home does not prove Module 2 mailbox/UI/
-tool access. Module 1 learners never inherit presenter admin roles.
+described as working. Opening Microsoft 365 home does not prove Module 2 chat access,
+credit capacity or source retrieval. Module 1 learners never inherit presenter admin roles.
 
 ## 6. Deliver the core in 25 proposed minutes
 
@@ -438,7 +440,7 @@ and [per-slide notes](../slides/module-01/speaker-notes.md).
 | 12 | Return from Lab 3; map registry clues to five Entra controls | Lab fits slide 11 + 12's eight-minute internal budget; no learner duration label |
 | 13-15 | Purview data protection, a wrong-ticket response and measurable value | Blank fields stay unknown; Activity is not full traces/security/audit |
 | 16 | Four-question recap; discuss orally | One observed fact, one gap, one accountable next check; no written output |
-| 17 | Establish normal before investigating abnormal; handoff | Current Module 2 mail content/runtime unchanged; separate preflight |
+| 17 | Establish normal before investigating abnormal; handoff | Same support agent, advice-only chat; separate capacity and learner-access preflight |
 
 No live attack, containment, tenant policy edit, or production-content demonstration.
 

@@ -1,79 +1,78 @@
 # Status and handoff
 
-Updated November 30, 2026, following project consolidation.
+Updated November 30, 2026 after the approved support-agent pivot.
 
-## Start here
+## Current route
 
-- [Current grounding and decisions](../grounding/README.md)
-- [Module 1: completed teaching baseline](../slides/module-01/README.md)
-- [Module 2: instructor-led package](../slides/module-02/README.md)
+- [Grounding and current decisions](../grounding/README.md)
+- [Module 1: preserved teaching baseline](../slides/module-01/README.md)
+- [Module 2: same support agent, one guided conversation](../slides/module-02/README.md)
+- [Current admin preflight](08-module-02-admin-runbook.md)
 
-The project is consolidated in one independent checkout. The previous checkout and
-worktree were preserved, not deleted. Current content and uncommitted edits were
-copied; Git history was retained. Older conflicting files are stored in the ignored
-local `.archive/legacy-checkout/` folder rather than overwriting the current workshop.
-Private `.workshop/` state is also ignored. Do not publish either folder.
+Module 1 retains its 17-slide structure, 12-minute onboarding, 25-minute core,
+three labs and six-step registry review. Only tightly related capability/story
+clarifications, usage caveats and the Module 2 handoff are adjusted.
+Relay remains the separate staged-risk record; no agent is newly flagged.
 
-Publication updates only the workshop repository and GitHub Pages. No account
-provisioning, consent or tenant configuration change is part of this release.
+Module 2 retains the established teaching/lab/instructor layout with eight teaching
+slides. New flow: watch the support conversation, do one six-step lab, then discuss
+relevance, simpler wording, actual sources and a fact/gap/owner. No mail workflow,
+new build, passport form, written submission or computer repair.
+Proposed 35 minutes: 23 teaching/demo/discussion + 12 practice; lab returns to slide 6.
 
-## Module 1 stays the reference
+## Actual shared-account test
 
-The existing 17-slide Module 1 package, its learner labs and supporting material
-remain unchanged. It introduces the Workshop IT Support Agent and uses Project
-Beacon Relay only as a separate flagged registry record. It does not prove the
-Module 2 mail runtime works.
+The shared instructor account opened the existing Copilot Studio support agent.
+Build showed the Microsoft Copilot harness, a private Draft, one Ready public
+Windows troubleshooting source and no configured action tools or channels.
 
-Student slides and labs are separate from instructor scripts, setup and recovery.
-Learners use the approved lab account and existing read-only registry access; no
-new maker, administrator or log-access role is required by these content changes.
+Preview initialization and the exact first learner question returned
+`EnforcementUsageCredits`: "This environment is out of credits."
+The submitted question failed at **2026-11-30 20:27:40 UTC**. No support answer,
+follow-up, actual citation or successful retrieval was verified. Do not claim a
+full successful conversation or working incognito student access.
 
-## Module 2 continues the learning
+No tenant agent configuration, publishing/sharing, grants, consent or billing was
+changed. Publishing the course site is not publishing the tenant agent.
 
-Eight teaching slides with four guided labs, a private agent passport and a separate
-instructor deck. Delivery is instructor-led: explain and demonstrate, practice,
-then discuss evidence. The proposed 35-minute budget includes all labs.
+## Remaining live-delivery gates
 
-The selected scenario remains the prepared Project Beacon Mail Agent: draft from
-synthetic facts, review, explicitly request sending to one approved internal
-recipient, and verify actual receipt. This is not a new retrieval agent or a
-learner build. Its delegated-user route needs its own live preflight.
+1. Authorized administrator checks environment credit capacity/allocation with an
+   approved budget. No silent purchase, trial or pay-as-you-go enablement.
+2. Retest exact question and follow-up in instructor Preview; inspect actual sources
+   if shown, preserving missing citations as gaps.
+3. With owner approval, prepare a supported authenticated channel and scoped sharing
+   for this agent's actual harness. Do not give learners maker/admin rights.
+4. Test two fresh learner accounts through the actual learner chat URL. AI Reader,
+   an installation link and incognito are not chat authorization.
+5. Independently rehearse the Module 1-to-2 transition, the 35-minute module and errors.
+   Existing Module 1 fresh-learner registry/risk visibility gates remain.
 
-The passport carries observed actor/tool/data/result evidence and an owned gap into
-Module 3's actual-authority analysis. Missing records remain missing; neither a
-successful draft nor delivery proves least privilege or complete policy protection.
+Until then, use the explicitly **author-written classroom example**. It teaches
+evaluation questions, not successful live output, verified knowledge retrieval
+or completed hands-on chat. A credit error remains blocked.
 
-## Rebuild and check
+## Build and publication
 
-From the project root:
+From the root:
 
 ```powershell
 node scripts\build-walkthroughs.mjs
 node scripts\check-workshop.mjs
 ```
 
-Generated pages are in ignored `_site/`:
+Generated `_site/` pages remain ignored. Edit the sources, not generated pages:
+Module 1 root, Module 2 `module-02/`, separate `instructor/` pages and `?view=lab`.
+Use explicit staging. Preserve the pre-existing agenda edits and the untracked,
+rights-unconfirmed image; neither belongs in this publication.
 
-- Module 1 student: `index.html`; instructor: `instructor/index.html`.
-- Module 2 student: `module-02/index.html`; instructor:
-  `module-02/instructor/index.html`.
-- Student lab view: append `?view=lab` when served.
+The retired mail learner/admin references and existing deployment tooling remain
+available but are not current class prerequisites. Older planning text describing
+mail reflects the prior design and is superseded by this handoff and grounding.
 
-Keep editing sources in `slides/`, `labs/`, `scripts/` and `docs/`, not generated
-pages. Grounding is the decision/reference index, not a duplicate build source.
+## Consolidation
 
-## Remaining delivery gates
-
-1. Preserve Module 1's completed content; validate any outstanding fresh-learner
-   registry visibility and actual rehearsal separately.
-2. Verify the approved isolated tenant, ownership, licenses, runtime, exact access
-   route, controlled recipient and actual grants before running Module 2 live.
-3. Prove draft-only behavior, actual correct receipt and available attributed
-   tool/runtime evidence. A configured exporter does not prove downstream ingestion.
-4. Rehearse with fresh learner accounts and an independent instructor, including
-   sign-in failure, uncertain delivery, missing logs and the full 35-minute budget.
-5. Publish only after review. Local build/browser checks do not establish live
-   tenant readiness. Do not run deployment or broaden permissions just to close a lab.
-
-The pre-existing agenda edits and rights-unconfirmed reference image are preserved.
-The image is reference-only and remains excluded from the generated site.
+The active checkout retained project history and working content. Previous source
+folders were preserved. Ignored `.archive/legacy-checkout/` retains conflicting
+legacy files, and ignored `.workshop/` retains private local state.
+Never publish either folder or treat local state as proof of deployment.

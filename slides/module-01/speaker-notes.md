@@ -125,7 +125,8 @@ unresolved issue.
 
 ## Slide 17 - Establish normal before investigating abnormal
 
-**1 minute.** Carry the method into Module 2. Using/testing and any optional maker
-build belong there; current mail runtime/content remains unchanged. Do not imply a
-replacement sample or optional path is deployed. Fresh learner access and timing
-still need independent rehearsal.
+**1 minute.** Continue with the same support agent for advice only, not a new
+mail task or ticket creation. Module 2 needs credits, both actual replies and
+separately tested learner chat access. Instructor Preview is currently blocked by
+EnforcementUsageCredits. Use a labeled example if unresolved, not live completion.
+Fresh learner access and timing still need independent rehearsal.

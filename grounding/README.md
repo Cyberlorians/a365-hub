@@ -10,7 +10,7 @@ their existing folders so builds, links and publishing continue to work.
 |---|---|
 | Completed Module 1 content and delivery pattern | [Module 1 package](../slides/module-01/README.md) |
 | Module 2 following that pattern | [Module 2 package and timing](../slides/module-02/README.md) |
-| Learner steps and passport | [Module 2 learner guide](../labs/module-02-business-agent.md) |
+| One guided support-agent conversation | [Module 2 learner guide](../labs/module-02-business-agent.md) |
 | Instructor preparation and delivery | [Module 2 facilitator guide](../slides/module-02/facilitator-guide.md), [admin runbook](../docs/08-module-02-admin-runbook.md) |
 | Current status and remaining release checks | [Status and handoff](../docs/10-status-and-handoff.md) |
 | Product sources and reviewed limitations | [Source index](sources.md), [integration map](integration-map.md) |
@@ -25,32 +25,40 @@ with a return to the lesson, and a separate instructor deck containing scripts,
 setup, cues and recovery. Do not mix instructor material into the learner view.
 Keep the established workshop appearance and navigation.
 
-Module 1 is the completed teaching baseline and was not rewritten during this
-consolidation. Content completion is distinct from live delivery readiness:
-fresh-learner permissions and rehearsal still require validation.
+Module 1 is the completed teaching baseline. Keep its 17 slides, timing, onboarding
+and three labs; change only capability clarifications, usage caveats and the
+Module 2 handoff. Fresh-learner permissions and rehearsal still require validation.
 
 ## Module 2 follows Module 1
 
 1. Recall one fact and one gap from Module 1's registry review.
-2. Introduce the separate **Project Beacon Mail Agent** and approve one task:
-   draft, review and send a synthetic status email to one approved internal recipient.
-3. Instructor demonstrates; learners sign in and draft using the supplied brief.
-4. Learners explicitly request the reviewed send; instructor verifies actual receipt.
-5. Instructor leads evidence review; learners need no administrator-log access.
-6. Learners complete a private passport: purpose, owner, actor, runtime/authority,
-   tool/data boundary, observed result, evidence source/time/mode, and an owned gap.
-7. Carry that passport into Module 3: what did the agent do versus what could its
-   permissions allow?
+2. Keep the **same Workshop IT Support Agent**. Pretend a laptop will not start.
+3. Instructor demonstrates the exact question and simpler-words follow-up first.
+4. One guided lab: open the tested chat link, ask, read, ask again, inspect a source
+   if shown, then explain one fact and gap. Read only; no repairs or uploads.
+5. Return to slide 6 for discussion. No passport form or written submission.
+6. Ask who should check the gap. A reply is not a repaired laptop or a created ticket.
+7. Module 3 asks what actual identity, access and evidence a future ticket tool needs.
 
-The support agent, flagged Relay identity and useful mail agent are separate.
-No new document-retrieval agent, learner build, extra data source or policy change
-was introduced. A single correct run does not prove a technically enforced boundary.
+Relay remains a separate staged-risk registry record. The retired mail exercise
+and deployment scripts are preserved as optional references, not the current core.
+No new agent, extra knowledge source, tool, learner role or policy change was introduced.
 
-Eight teaching slides and four guided labs fit a **proposed 35-minute budget**:
-18 minutes teaching/demo/discussion and 17 minutes practice, not additive lab time.
-Actual runtime, mail receipt and downstream evidence remain unvalidated by this
-content work. If preflight fails, teach a labeled content walkthrough, not a passed
-hands-on lab. Never fill gaps with invented logs, identities or capabilities.
+Eight teaching slides and one guided lab fit a **proposed 35-minute budget**:
+23 minutes teaching/demo/discussion and 12 minutes practice, not additive lab time.
+
+The November 30 shared instructor-account test verified a private draft, one Ready
+Windows source and no configured action tools/channels. Preview initialization and
+the exact learner question returned `EnforcementUsageCredits`; no answer, follow-up,
+citation or successful retrieval was verified. No billing, agent, channel, sharing
+or permission configuration was changed. An authorized administrator must resolve
+capacity under an approved budget before retesting.
+
+Instructor Preview is not student chat proof. Prepare owner-approved authenticated
+scoped sharing and test two actual learner accounts separately. Incognito separates
+accounts, not permissions; AI Reader does not grant chat/maker access.
+Until those gates pass, use the explicitly author-written classroom example, not
+a successful live demonstration or completed hands-on lab.
 
 ## Consolidation boundaries
 
