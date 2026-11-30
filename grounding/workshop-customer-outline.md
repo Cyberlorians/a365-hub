@@ -1,5 +1,12 @@
 # Secure AI Agents Workshop
 
+**Current delivery decision - November 30, 2026:** instructor-led workshop with
+guided hands-on labs. Module 1 is the completed teaching reference; Module 2 follows
+its student slides, numbered labs and separate instructor-deck pattern. See the
+[current grounding guide](README.md) and [Module 2 package](../slides/module-02/README.md).
+The dated outline and alignment assessments below are retained as history, not a
+request to rewrite the completed Module 1.
+
 ## See It. Control It. Protect It.
 
 **A hands-on learning series helping security teams understand, govern, protect, and

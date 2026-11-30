@@ -1,41 +1,79 @@
-# Status and handoff (November 23, 2026)
+# Status and handoff
 
-Use this page to resume work after a restart. Everything below is committed to `main`.
+Updated November 30, 2026, following project consolidation.
 
-## Where things stand
+## Start here
 
-- Modules 1 and 2 are built as student decks plus labs, each with a separate instructor view, on GitHub Pages.
-- Module 1 teaching slides 6-17 tell one story about the Workshop IT Support Agent. Slide 11 is Lab 3, "Review two agents in the registry". Project Beacon Relay is used only as the second, flagged record (step 4).
-- Rebuild and validate: `node scripts\build-walkthroughs.mjs`, then `node scripts\check-workshop.mjs`. Publish with `git push origin HEAD:main` and watch `module-01-pages.yml`. If the deploy fails with "No artifacts named github-pages-N", re-run it with `gh workflow run module-01-pages.yml --ref main`.
+- [Current grounding and decisions](../grounding/README.md)
+- [Module 1: completed teaching baseline](../slides/module-01/README.md)
+- [Module 2: instructor-led package](../slides/module-02/README.md)
 
-## Where the content comes from
+The project is consolidated in one independent checkout. The previous checkout and
+worktree were preserved, not deleted. Current content and uncommitted edits were
+copied; Git history was retained. Older conflicting files are stored in the ignored
+local `.archive/legacy-checkout/` folder rather than overwriting the current workshop.
+Private `.workshop/` state is also ignored. Do not publish either folder.
 
-- The Microsoft Learn path "Explore Microsoft Agent 365" is mapped in `grounding/sources.md` (ideas by module, shadow AI, learner-facing links). Learn content is paraphrased and linked, not copied, and the downloaded text is kept outside the repo.
-- Slide 17 and the learner guide's last step link Microsoft's "Monitor and manage agents" unit as optional reading. Microsoft's inventory exercise needs the AI Administrator role and an Agent 365 license, so it is an optional administrator follow-up only.
+Publication updates only the workshop repository and GitHub Pages. No account
+provisioning, consent or tenant configuration change is part of this release.
 
-## Decisions made
+## Module 1 stays the reference
 
-- Student decks contain no instructor material. Instructor views carry the say-scripts, lab cues and recovery.
-- Learners get standing AI Reader only: no PIM, no maker or admin roles.
-- No screenshots from other courses. No fabricated telemetry. Never claim Relay has tools.
-- Fixture agents by module and the optional learner-built agent are in `docs/06-customer-learning-plan.md`, section 16 (draft decision).
+The existing 17-slide Module 1 package, its learner labs and supporting material
+remain unchanged. It introduces the Workshop IT Support Agent and uses Project
+Beacon Relay only as a separate flagged registry record. It does not prove the
+Module 2 mail runtime works.
 
-## Tenant state
+Student slides and labs are separate from instructor scripts, setup and recovery.
+Learners use the approved lab account and existing read-only registry access; no
+new maker, administrator or log-access role is required by these content changes.
 
-- Browser admin session: commercial `DibSecurity.onmicrosoft.com`. Azure CLI is signed into a different government-cloud tenant (`dibsecurityus3.onmicrosoft.us`). Confirm the workshop tenant before any CLI work.
-- A private Copilot Studio draft, "Workshop IT Support Agent (synthetic)", exists in the default environment. Its only knowledge source is `https://learn.microsoft.com/troubleshoot/windows-client`, with no write tools. It is owned by a personal account.
-- Project Beacon Relay has a staged High "The agent is compromised" risk. Use Total agents, search, then Enter, because the Agents-at-risk filter returns no rows.
-- The tenant has not been hydrated.
+## Module 2 continues the learning
 
-## Open items
+Eight teaching slides with four guided labs, a private agent passport and a separate
+instructor deck. Delivery is instructor-led: explain and demonstrate, practice,
+then discuss evidence. The proposed 35-minute budget includes all labs.
 
-1. Choose the workshop tenant and a workshop-owned account to own the support agent and the Beacon agents.
-2. Rehearse Lab 3 as a real AI Reader learner. It is unverified whether that role sees Data & tools or the Shadow AI page.
-3. Decide whether the learner-built agent is an optional extension or cut.
-4. Then: a read-only inventory of licenses, Purview, Defender and Entra governance. After that, a previewed hydration list for approval and the Module 8 CTF.
-5. Own screenshots of the registry would add visuals, but they need a workshop-owned owner shown or the name blurred first.
+The selected scenario remains the prepared Project Beacon Mail Agent: draft from
+synthetic facts, review, explicitly request sending to one approved internal
+recipient, and verify actual receipt. This is not a new retrieval agent or a
+learner build. Its delegated-user route needs its own live preflight.
 
-## Do not touch
+The passport carries observed actor/tool/data/result evidence and an owned gap into
+Module 3's actual-authority analysis. Missing records remain missing; neither a
+successful draft nor delivery proves least privilege or complete policy protection.
 
-- `docs/01-full-day-workshop.md` has uncommitted personal edits.
-- `grounding/images/agent-id-scenarios.png` is untracked and its reuse rights are unverified.
+## Rebuild and check
+
+From the project root:
+
+```powershell
+node scripts\build-walkthroughs.mjs
+node scripts\check-workshop.mjs
+```
+
+Generated pages are in ignored `_site/`:
+
+- Module 1 student: `index.html`; instructor: `instructor/index.html`.
+- Module 2 student: `module-02/index.html`; instructor:
+  `module-02/instructor/index.html`.
+- Student lab view: append `?view=lab` when served.
+
+Keep editing sources in `slides/`, `labs/`, `scripts/` and `docs/`, not generated
+pages. Grounding is the decision/reference index, not a duplicate build source.
+
+## Remaining delivery gates
+
+1. Preserve Module 1's completed content; validate any outstanding fresh-learner
+   registry visibility and actual rehearsal separately.
+2. Verify the approved isolated tenant, ownership, licenses, runtime, exact access
+   route, controlled recipient and actual grants before running Module 2 live.
+3. Prove draft-only behavior, actual correct receipt and available attributed
+   tool/runtime evidence. A configured exporter does not prove downstream ingestion.
+4. Rehearse with fresh learner accounts and an independent instructor, including
+   sign-in failure, uncertain delivery, missing logs and the full 35-minute budget.
+5. Publish only after review. Local build/browser checks do not establish live
+   tenant readiness. Do not run deployment or broaden permissions just to close a lab.
+
+The pre-existing agenda edits and rights-unconfirmed reference image are preserved.
+The image is reference-only and remains excluded from the generated site.

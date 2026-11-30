@@ -1,11 +1,38 @@
 # Module 2 Facilitator Guide
 
-**Rough draft, not a tested runbook.** Use the [per-slide notes](speaker-notes.md)
+**Instructor-led content package, not a rehearsed live runbook.** Use the [per-slide notes](speaker-notes.md)
 and [learner guide](../../labs/module-02-business-agent.md) together.
 
 Follow the [ordered admin runbook](../../docs/08-module-02-admin-runbook.md) for
 preparation, proof, fresh-user rehearsal, and reset. In particular, review the upstream
 deployment script's documented default resource-group deletion before any execution.
+
+## Lead, demonstrate, practice, discuss
+
+Use the [35-minute run of show](README.md#teaching-flow): 18 minutes of teaching,
+demonstration and discussion plus 17 minutes of guided practice, not a second lab block.
+
+1. **Bridge from Module 1:** ask for one registry fact and one gap. Explain that this
+   task uses the separate Project Beacon Mail Agent, not the support or Relay identity.
+2. **Explain and show:** define the approved task, show the prepared chat/account,
+   then launch Lab 1. No maker build, new data source or policy configuration.
+3. **Demonstrate drafting:** run the exact synthetic prompt and show a fact check.
+   Launch Lab 2; fixed November dates are fictional, not current deadlines.
+4. **Coach a controlled action:** show the reviewed send request without sending an
+   extra demo message. Launch Lab 3; verify recipient receipt by sender and time.
+5. **Lead evidence review:** show one approved run's receipt, available tool record
+   and verified identity facts. Learners need no admin-log permissions. Explain
+   source/time, typed IDs and correlation gaps; another run cannot prove their run.
+6. **Coach the output:** launch Lab 4 to complete the passport. Check observed facts,
+   unproven claims and an accountable next-check owner.
+7. **Debrief:** carry the passport into Module 3: observed actions versus possible
+   authority. One compliant run does not prove an enforced access boundary.
+
+Before class, choose live mode only after preflight; otherwise announce a content
+walkthrough, not hands-on completion. This package supplies no validated evidence pack.
+Use real sanitized prior-run evidence only when independently verified and labeled.
+Use the existing separate instructor deck privately; do not project credentials or
+unrelated logs. Outlook Sent Items corroborates a send, not independent receipt.
 
 ## Content review before preparation
 

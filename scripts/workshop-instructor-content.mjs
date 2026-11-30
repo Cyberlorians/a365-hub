@@ -53,16 +53,27 @@ const say = {
   "1.15": "Is the support agent worth keeping? Agent 365 can show it is being used, but usage is not value. Did it solve the problem, such as tickets created correctly the first time? Did it save effort compared with before? Is the cost of licenses, usage and running it worth that result? Many chats can still mean many failed requests. We decide adoption in Module 8; do not invent savings today.",
   "1.16": "Recap with the four questions. Is it working? Who owns it and what can it reach? What if it goes wrong? Is it worth it? Now say one fact you actually saw in the lab and one thing the registry could not tell you. Who should do the next check? A staged risk signal does not prove a live attack, and an empty field does not prove no access. No worksheet or prescribed answer.",
   "1.17": "Next we establish normal behavior by using an actual agent for an approved task. The current Module 2 mail exercise has its own runtime and delivery preflight. Our registry review does not prove it works. Building can be an optional maker extension with separate prerequisites. Later modules deepen identity, governance, protection and investigation.",
-  "2.1": "In this module we define what normal looks like for one approved agent, before we ever investigate misuse. We start with a useful task, then look at the actor, authority, data, tools and evidence.",
+  "2.1": "In Module 1 you reviewed registry facts and gaps. Now we use a different prepared agent, Project Beacon Mail Agent, to define normal behavior before investigating misuse. Watch my demonstration, practice when I launch each lab, then discuss the evidence. No building or tenant configuration today. Keep a passport for Module 3.",
   "2.2": "Approve the task, not unlimited access. Our task is one status email, written from a fictional brief, sent to one approved internal recipient. These boundaries are intended limits; we still have to check what actually enforces them.",
-  "2.3": "Who actually sends the message? The signed-in lab user's mailbox, not the agent's own registration. Keep three identities apart: the user, the agent registration and the app. Now run Lab 1 to sign in.",
-  "2.4": "Now the agent drafts from a fictional brief. We ask for a draft only and review every fact before anything is sent. Now run Lab 2.",
+  "2.3": "For the preflighted direct delegated route, Mail uses the signed-in lab user's mailbox, not an assumed agent mailbox. Watch me show the chat and account first. Keep the user, agent registration and app separate; we check actual sender evidence later. Now run Lab 1 to sign in and confirm the task, owner and recipient.",
+  "2.4": "Watch me run the draft-only prompt and check every fact. These fixed November dates are fictional exercise data, not current deadlines. Chat Send submits a prompt; sending an email is a separate tool action. Now run Lab 2. Stop if the agent acts before you request it.",
   "2.5": "Review, request send, verify receipt. We send only the reviewed email to the single approved recipient, then check the real mailbox. A chat success message is not proof of delivery. Now run Lab 3.",
-  "2.6": "Find evidence without inventing it. Delivery is one proof; the tool record, the identity and the permissions are others. Anything we did not observe, we write down as not observed.",
-  "2.7": "Complete the agent passport: identity and authority, actions and evidence, and open gaps. Now run Lab 4 and write a six-line record from what you actually saw.",
-  "2.8": "Useful does not mean secure. Ask three things: what did the task prove, what did it not prove, and which deviation would worry us? Next, Module 3 maps the actual authority."
+  "2.6": "Follow my evidence walkthrough: actual receipt, the available tool record, then verified identity facts. What does each prove? Match target, sender and time, and a verified request identifier where available. A matching name is not enough. Label current, prior, synthetic or missing; do not claim another run proves yours. You do not need admin-log access.",
+  "2.7": "Now run Lab 4 and complete the passport from what you actually saw. Keep purpose, owner, actor, data and tool boundaries, evidence source and time, and one owned gap. Missing facts stay not observed or not verified. A screenshot alone is not the passport.",
+  "2.8": "What did the task prove, what did it not prove, and which deviation would worry us? A correct run does not prove the agent cannot reach other data or recipients. Bring the passport to Module 3: we compare what it did with what its permissions could allow."
 };
 const careful = talk => talk.split(/(?<=[.!?])\s+/).slice(0, 2).join(" ");
+
+export const module2Delivery = [
+  { teach: 2, practice: 0, cue: "Recall one Module 1 fact and gap; introduce the separate mail agent and the watch/practice/discuss rhythm." },
+  { teach: 2, practice: 0, cue: "Explain the approved task and intended boundaries; distinguish instructions from enforced controls." },
+  { teach: 1, practice: 3, cue: "Show the prepared UI and account, then guide Lab 1. Identity and recipient must be preflighted." },
+  { teach: 2, practice: 5, cue: "Demonstrate the draft-only request and fact check, then guide Lab 2." },
+  { teach: 1, practice: 4, cue: "Show the reviewed send request without sending an extra demo message, then guide Lab 3 and verify receipt." },
+  { teach: 7, practice: 0, cue: "Lead the evidence walkthrough and discussion. Missing records remain missing; learners need no admin-log role." },
+  { teach: 0, practice: 5, cue: "Launch Lab 4 immediately and coach passport completion using the records just shown." },
+  { teach: 3, practice: 0, cue: "Debrief two learners' facts and gaps; carry passports into Module 3." }
+];
 
 const launchExtras = {
   "1.1": "Give learners the form link (aka.ms/a365hub) and tell them the email takes two to three minutes.",
@@ -102,11 +113,16 @@ export function instructorSlides(module) {
     assert(say[`${module}.${slide.n}`], `Missing instructor script for Module ${module} slide ${slide.n}`);
     if (slide.phase === "core") cumulative += slide.minutes;
     const lab = labs.find(item => item.after === slide.n);
+    const delivery = module === 2 ? module2Delivery[slide.n - 1] : null;
+    if (delivery) {
+      assert.equal(delivery.teach + delivery.practice, slide.minutes, `Module 2 slide ${slide.n} timing`);
+      assert.equal(delivery.practice, lab?.minutes ?? 0, `Module 2 slide ${slide.n} lab budget`);
+    }
     const timing = slide.phase === "core" ? `${slide.minutes} min, ${cumulative} of ${coreTotal} core min` : `${slide.minutes} min, outside the core`;
     push("Teach", `Teach / Slide ${slide.n} of ${teaching.length} / ${timing}`, {
       key: `t${slide.n}`, title: `Slide ${slide.n}: ${slide.title}`,
-      doItems: [`**Show** slide ${slide.n} in the student deck (button below). Keep it on screen.`, `**Say** the script on the right in your own words (about ${slide.minutes} minute${slide.minutes === 1 ? "" : "s"}).`, lab ? `**Then** press **Start Lab ${lab.n}** on that slide and run the lab (the next slides).` : "**Move on** with Next in the student deck."],
-      doneWhen: slide.phase === "core" ? `Time check: about ${cumulative} of ${coreTotal} core minutes used.` : "Onboarding is outside the core minutes.",
+      doItems: [`**Show** slide ${slide.n} in the student deck (button below). Keep it on screen.`, delivery ? `**Lead:** ${delivery.cue} Teaching/demo/discussion: ${delivery.teach} min; guided practice: ${delivery.practice} min, inside this ${slide.minutes}-minute block.` : `**Say** the script on the right in your own words (about ${slide.minutes} minute${slide.minutes === 1 ? "" : "s"}).`, lab ? `**Then** press **Start Lab ${lab.n}** on that slide and run the lab (the next slides).` : "**Move on** with Next in the student deck."],
+      doneWhen: slide.phase === "core" ? `Time check: about ${cumulative} of ${coreTotal} core minutes used${delivery && lab ? ", after the included lab" : ""}.` : "Onboarding is outside the core minutes.",
       links: [{ label: `Open slide ${slide.n}`, href: `../#slide-${slide.n}`, primary: true, newTab: true }],
       visual: fig("What to present", `<div class="agent-card"><div class="visual-tag">ON THE SLIDE</div><h3>${richText(slide.heading)}</h3><div class="visual-tag" style="margin-top:12px">SAY</div><p>${richText(say[`${module}.${slide.n}`])}</p>${slide.talk ? `<div class="visual-tag" style="margin-top:12px">CAREFUL</div><p>${richText(careful(slide.talk))}</p>` : ""}</div>`)
     });

@@ -5,6 +5,11 @@
 An open, attack-informed security workshop connecting Microsoft Entra, Agent 365,
 Microsoft Purview, and Defender / integrated security operations.
 
+**Current project map:** [Grounding and agreed delivery](grounding/README.md).
+Module 1 remains the completed teaching reference; Module 2 follows its student
+slides, guided labs and separate instructor-deck pattern. See the
+[current handoff](docs/10-status-and-handoff.md) for validation and remaining gates.
+
 **A correctly authenticated agent can still be manipulated into misusing legitimate
 access.** Every module follows **risk -> control -> evidence -> decision**, anchored
 in the Cloud-Architekt Agent Identities chapter and grounded in Microsoft Learn.
@@ -14,7 +19,7 @@ in the Cloud-Architekt Agent Identities chapter and grounded in Microsoft Learn.
 | Module | Public presentation | Supporting material | Status |
 |---|---|---|---|
 | 1. See It. Control It. Protect It. | [Open Module 1](https://cyberlorians.github.io/a365-hub/#slide-6) | [Package and notes](slides/module-01/README.md) | Reworked content draft: 25-minute core; five separate onboarding slides |
-| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [labs](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Eight teaching slides plus four numbered labs; separate instructor deck; runtime not yet validated |
+| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [labs](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Instructor-led: eight teaching slides, four guided labs and an agent passport; separate instructor deck; runtime not yet validated |
 
 These are **separate, independently addressable slide decks**, not a combined local
 review file. Press **N** for per-slide presenter notes. Use the module links in either
@@ -28,6 +33,10 @@ deck to switch presentations. Each HTML file also works offline for its own slid
 ## Deploy and run Modules 1-2
 
 Each module has **two separate decks**, both in the original blue style:
+
+Module 2 is an **instructor-led workshop with guided hands-on labs**: explain and
+demonstrate, practice, then review evidence together. Its proposed 35-minute budget
+includes all teaching and labs; it is not a self-paced agent-building course.
 
 **Student deck** (the main page, safe to project and share):
 1. **Slides** - the teaching slides. After the lessons that need practice, a

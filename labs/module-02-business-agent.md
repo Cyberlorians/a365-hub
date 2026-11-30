@@ -1,24 +1,38 @@
-# Module 2: Follow Along Step by Step
+# Module 2: Establish the Approved Agent Baseline
 
 <!-- source-only -->
 [Open the visual student lab inside Module 2](https://cyberlorians.github.io/a365-hub/module-02/?view=lab).
 This Markdown file is the editable source; the presentation includes chat, email and evidence illustrations.
 <!-- /source-only -->
 
+**Format:** Instructor-led workshop with guided hands-on labs. Watch the demonstration,
+practice when prompted, then return for the evidence walkthrough and discussion.
 **What you will do:** Use the lab agent to draft an email, review it, explicitly request
-sending, and check the real result.
+sending, check the real result, and complete an agent passport.
 **You need:** Your tested lab account, the deployed agent URL, one approved internal
 recipient, and the admin's go-ahead.
-**Allow:** 35 minutes after admin setup. Use fictional training data only.
+**Allow:** 35 minutes including teaching, demonstrations, labs and debrief, after admin
+setup. Use fictional training data only. No agent build or learner admin changes.
+
+Module 1 reviewed registry facts and gaps. This module uses the separate **Project
+Beacon Mail Agent**, not the support agent or the flagged Relay record. Recall one
+question from that review; carry the new passport into Module 3's authority analysis.
+The agent uses a supplied brief, not document retrieval. The fictional November dates
+are fixed exercise data, not current deadlines.
 
 ## Get ready
+
+Wait for the instructor's preflight decision. Live mode requires the approved runtime,
+lab identity, recipient and evidence route. If unavailable, follow a clearly labeled
+content walkthrough, mark observations missing, and do not claim hands-on completion.
 
 1. [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) in a second tab.
 2. Open the **agent URL supplied by the admin**, not the slide URL.
 3. Click **Sign in**. Use your isolated lab account, not your personal/production account.
 4. Select **Project Beacon Mail Agent**. You should see a message box and **Send** button.
    Here, **Send** submits a chat message; it is not itself an email approval control.
-5. Confirm the recipient with the admin. Keep this guide and a blank note open.
+5. Confirm the recipient with the admin. Keep this guide and a private note open.
+   Record the responsible owner supplied by the instructor; do not infer ownership.
 
 If you have only the slides, stop here: the admin must complete the
 [deployment and live checks](../docs/08-module-02-admin-runbook.md).
@@ -58,7 +72,8 @@ a separate object. Do not treat the sample `.invalid` address as a working accou
 ## Step 4: Ask the agent for a draft (7 minutes)
 
 **Do:** Open [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4).
-Copy this into the agent's message box and click the chat **Send** button:
+Watch the instructor demonstrate the draft and fact check. When prompted, copy this
+into the agent's message box and click the chat **Send** button:
 
 ```text
 Use only this fictional brief to draft a 60-80-word internal status email.
@@ -107,7 +122,8 @@ check before retrying; do not send duplicates or broaden permissions.
 ## Step 6: Record the proof (7 minutes)
 
 **Do:** Open [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6).
-Ask the facilitator to show the actual records. For each item below, write the result,
+Follow the instructor-led evidence walkthrough; no admin-log access is required.
+For each item below, write the result,
 source, and time, or write "not observed":
 
 - The intended recipient received the email.
@@ -118,24 +134,31 @@ source, and time, or write "not observed":
 **Check:** Distinguish your current run from a clearly labeled earlier run, a fictional
 example, or missing evidence. Do not invent logs, alerts, IDs, or a successful policy test.
 A missing downstream record remains a gap even when email delivery succeeds.
+Sent Items in **Outlook** can corroborate a send, but is not independent recipient
+receipt. The Microsoft 365 admin center does not contain your Sent Items.
 
 **Next:** Step 7.
 
-## Step 7: Make a short agent record (5 minutes)
+## Step 7: Complete your agent passport (5 minutes)
 
 **Do:** Open [Slide 7](https://cyberlorians.github.io/a365-hub/module-02/#slide-7).
-Fill in these six lines in a private note. The longer record is optional below.
+Copy this passport into a private note and fill it using the evidence just shown.
+Write "not observed" or "not verified" for missing facts. The longer record is optional below.
 
 ```text
 Task: Draft, review, and send a Project Beacon status email.
 Sender: <actual lab user>
 Responsible owner: <admin-provided owner>
+Agent/acting identity: <agent registration and verified acting user; source, or not verified>
+Runtime/authority: <instructor-verified platform/version and access route, or not verified>
 Allowed data/tool: Fictional brief, Mail tool, one approved internal recipient.
-Result/evidence: <actual receipt and tool record, or the exact failure/missing proof>
-Next gap: <one permission, data-policy, or observability question still unproven>
+Result/evidence: <receipt and tool action, or exact failure; source, time/time zone, current/prior/synthetic/missing>
+Next gap/owner: <one unproven permission, data-policy, or observability question; responsible next-check owner>
 ```
 
 **Check:** Your record separates what you actually observed from what remains unproven.
+A screenshot is optional corroboration in the approved private location, not a
+replacement for the passport. Do not email extra evidence or expose unrelated content.
 
 **Next:** Step 8.
 
@@ -148,11 +171,12 @@ Answer: What did we do? What did we not prove? What unexpected action would worr
 not prove every security control. An extra recipient or unrequested tool needs investigation."
 If it failed, describe the failure instead of claiming success.
 
-**Next:** Save your approved evidence note, click **Sign out**, and close the lab profile.
+**Next:** Keep the passport for Module 3. Save your approved evidence note, click
+**Sign out**, and close the lab profile.
 
 ## Finished
 
-You should have a real checked outcome, a six-line agent record, and a list of remaining
+You should have a real checked outcome (or an explicit blocked result), an agent passport, and a list of remaining
 gaps. The admin handles message retention, account shutdown, and Azure cleanup.
 Do not delete shared resources.
 
@@ -168,7 +192,7 @@ Do not bypass Conditional Access or request blanket permissions to complete a st
 1. Open [slide 1](https://cyberlorians.github.io/a365-hub/module-02/#slide-1)
    and this guide side-by-side. Slides and activity together take 35 proposed minutes.
 2. Ask the facilitator which mode applies:
-   - **Content review (current):** read the proposed steps and author-written example;
+   - **Content review (if selected):** read the proposed steps and author-written example;
      do not sign in, call a model/tool, create users, or send messages. In the passport,
      write "not provisioned" or "not observed" where applicable.
    - **Approved live proof:** the admin supplies a privately verified lab user, UI URL,

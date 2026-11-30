@@ -1,4 +1,4 @@
-# Module 2 Rough-Draft Slide Source
+# Module 2 Instructor-Led Slide Source
 
 Published content draft, not a validated hands-on lab. HTML and Markdown must remain aligned.
 
@@ -6,16 +6,22 @@ Published content draft, not a validated hands-on lab. HTML and Markdown must re
 
 **Planned time:** 2 minutes (core).
 
-Module 2 / Rough draft / 35 proposed minutes
+Module 2 / Instructor-led workshop / 35 proposed minutes
 
 ### Meet the agent.
 Define normal.
 
-A useful task first. Then actor, authority, data, tools, and evidence.
+Module 1: see the agent and ask the questions. Module 2: run an approved task and check what happened.
 
-**How this works:** read each slide. When you see a blue **LAB** box, click **Start Lab** and follow the steps. When the lab ends, click the green button to come back. Your instructor gives you the agent link and your approved recipient before Lab 1.
+| Watch | Practice | Explain |
+|---|---|---|
+| The instructor explains and demonstrates. | You follow four guided labs when prompted. | Keep an agent passport: facts, evidence, and gaps. |
+
+**How this works:** stay with your instructor. Open **Start Lab** when prompted, then return using the final lab button. No agent build or tenant configuration is required of learners.
 
 Playbook focus: understand legitimate tool use before investigating living off the agent's tools (LOAT).
+
+**What you are learning:** turn Module 1's questions into an observed baseline for one approved task.
 
 ## Slide 2 - Approve the task, not unlimited access
 
@@ -32,11 +38,13 @@ Fictional case / Project Beacon
 | Explicitly request sending after review | Actual tool grants, mailbox access, and any recipient/data policy must be checked |
 | Verify receipt and attributed evidence | Health, inference, delivery, registration, and observability are separate checks |
 
+**What you are learning:** describe the job and its limits before giving an agent work.
+
 ## Slide 3 - Who actually sends the message?
 
 **Planned time:** 4 minutes (core).
 
-Actor and authority / To be confirmed after review
+Watch the instructor / Then Lab 1
 
 ### Who actually sends the message?
 
@@ -54,13 +62,15 @@ Separate registration, app/object IDs, owner, and observability attribution.
 
 Delegated access to a real mailbox is a write capability, not read-only access.
 
-The sample is named ACA-OBO. Its documented web UI uses `MAIL_TOKEN_MODE=direct`; do not infer a formal OAuth OBO exchange from the label.
+The user, the agent registration and the app are different objects. Verify who actually acted; do not infer authority from an agent's display name.
+
+**What you are learning:** the agent helping you is not necessarily the identity performing the action.
 
 ## Slide 4 - Draft from a synthetic brief
 
 **Planned time:** 7 minutes (core).
 
-Proposed activity / Draft only
+Watch a draft-only demonstration / Then Lab 2
 
 ### Draft from a synthetic brief.
 
@@ -86,11 +96,13 @@ No attachments, added recipients, or invented facts.
 
 These are author-written examples, not model output or telemetry. The companion learner guide contains the exact draft steps.
 
+**What you are learning:** evaluate the draft against the supplied facts before allowing an action.
+
 ## Slide 5 - Review, request send, verify receipt
 
 **Planned time:** 5 minutes (core).
 
-Proposed activity / Only after approved lab setup
+Instructor checks approval / Then Lab 3
 
 ### Review. Request send. Verify receipt.
 
@@ -106,11 +118,13 @@ A draft, a healthy container, or a successful HTTP response is not proof of mail
 
 If the result is uncertain, check for receipt before retrying. Do not duplicate sends or widen permissions to recover.
 
+**What you are learning:** verify the real business result, not just the agent's success message.
+
 ## Slide 6 - Find evidence without inventing it
 
 **Planned time:** 7 minutes (core).
 
-Proposed activity / Evidence provenance
+Instructor-led evidence walkthrough / Discuss together
 
 ### Find evidence without inventing it.
 
@@ -123,11 +137,13 @@ Proposed activity / Evidence provenance
 
 **Label every record:** current run / verified prior run / synthetic example / missing.
 
+**What you are learning:** every claim needs a source, a time and a clear statement of what it proves.
+
 ## Slide 7 - Complete the agent passport
 
 **Planned time:** 5 minutes (core).
 
-Learner output / Do not fill gaps with guesses
+Guided Lab 4 / Your baseline for Module 3
 
 ### Complete the agent passport.
 
@@ -153,11 +169,13 @@ Learner output / Do not fill gaps with guesses
 
 Expected boundary: the reviewed synthetic status message to one approved internal recipient. An unexpected recipient or tool needs investigation.
 
+**What you are learning:** keep approved limits, observed actions and unanswered questions separate.
+
 ## Slide 8 - Useful does not yet mean secure
 
 **Planned time:** 3 minutes (core).
 
-Debrief / Review gate
+Instructor-led debrief / Handoff to Module 3
 
 ### Useful does not yet mean secure.
 
@@ -169,4 +187,6 @@ Debrief / Review gate
 
 Module 3 maps the actual authority. Later modules govern access, test data controls, and investigate misuse.
 
-**Next:** Module 3 maps the actual authority behind what the agent did.
+**Next:** bring your passport to Module 3. What did the agent do, what else could its permissions allow, and who should approve that boundary?
+
+**Your turn:** explain one observed fact, one unproven claim and one deviation that would need investigation.

@@ -1,5 +1,10 @@
 # Grounding and Source Index
 
+For the current instructor-led delivery decisions, Module 1/2 continuity and
+consolidated project map, start with the [grounding guide](README.md).
+The product-source review dates below remain historical; consolidation is not a
+fresh verification of Microsoft product behavior.
+
 **Updated November 21, 2026.** Product behavior comes from Microsoft Learn.
 The Cloud-Architekt Agent Identities chapter is the required security spine in every
 module. A reviewed source does not prove a deployment, entitlement, or reuse permission.

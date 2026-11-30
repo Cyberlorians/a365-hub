@@ -25,3 +25,6 @@ Thumbs.db
 .tmp/
 .workshop/
 _site/
+
+# Consolidated local history and third-party reference copies; never publish
+.archive/

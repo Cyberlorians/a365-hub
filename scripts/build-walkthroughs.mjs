@@ -316,7 +316,7 @@ export function buildModule(module) {
     slideNumber++;
     const lab = labMeta(module).find(item => item.after === slideNumber);
     if (!lab) return whole;
-    return `${opening}\n        <p class="lab-callout"><span class="lab-badge">LAB ${lab.n}</span> <strong>Do this now: ${esc(lab.title)}</strong> <a class="button primary" href="./?view=lab#slide-${labSlideIndex(lab.n)}">Start Lab ${lab.n}</a></p>`;
+    return `${opening}\n        <p class="lab-callout"><span class="lab-badge">LAB ${lab.n}</span> <strong>${module === 2 ? "When prompted" : "Do this now"}: ${esc(lab.title)}</strong> <a class="button primary" href="./?view=lab#slide-${labSlideIndex(lab.n)}">Start Lab ${lab.n}</a></p>`;
   });
   assert.equal(slideNumber, module === 1 ? 17 : 8, "Every teaching slide must be considered for a lab callout");
   const style = `<style>
@@ -339,7 +339,7 @@ export function buildModule(module) {
     student = student.split(from).join(to);
   }
   student = student
-    .replace(/<p class="draft">[\s\S]*?<\/p>/, '<p class="draft">Slides with a hands-on lab after each lesson. Use only the lab account you are given.</p>')
+    .replace(/<p class="draft">[\s\S]*?<\/p>/, `<p class="draft">Slides with a hands-on lab after each lesson. ${module === 2 ? "Instructor-led: watch, practice when prompted, then discuss the evidence. " : ""}Use only the lab account you are given.</p>`)
     .replace("<kbd>N</kbd>: presenter notes; <kbd>R</kbd>: preflight; ", "")
     .replace(/<p><strong>Review focus:<\/strong>[\s\S]*?<\/p>/, "")
     .replace(/Module (\d) content draft/, "Module $1")

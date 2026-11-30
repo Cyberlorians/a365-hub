@@ -5,10 +5,10 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import { buildView, buildModule, views, urlFor } from "./build-walkthroughs.mjs";
 import { codeBlocks, esc, labMeta, labSlides, setupSlides } from "./workshop-lab-content.mjs";
-import { teachingSlides } from "./workshop-instructor-content.mjs";
+import { teachingSlides, instructorSlides, module2Delivery } from "./workshop-instructor-content.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
-const read = name => fs.readFileSync(path.join(root, name), "utf8");
+const read = name => fs.readFileSync(path.join(root, name), "utf8").replace(/\r\n/g, "\n");
 for (const name of ["provisioner-forms.template.json", "provisioner.template.json", "provisioner.workflow.json"]) {
   const template = JSON.parse(read(`labs/logic-app/${name}`));
   const workflow = template.resources.find(resource => resource.type === "Microsoft.Logic/workflows");
@@ -45,7 +45,8 @@ const markdownFiles = [
   "slides/module-01-what-is-agent-id.md", "labs/module-02-business-agent.md",
   "labs/module-01-security-foundation.md", "docs/07-module-01-admin-runbook.md",
   "docs/09-admin-lab-by-lab.md", "grounding/workshop-customer-outline.md", "grounding/reference-images.md",
-  "docs/08-module-02-admin-runbook.md", "docs/05-onboarding-deployment-runbook.md"
+  "docs/08-module-02-admin-runbook.md", "docs/05-onboarding-deployment-runbook.md",
+  "grounding/README.md", "docs/10-status-and-handoff.md"
 ];
 for (const id of [1, 2]) {
   const directory = `slides/module-0${id}`;
@@ -63,7 +64,7 @@ for (const id of [1, 2]) {
   assert(html.includes('href="https://cyberlorians.github.io/a365-hub/module-02/#slide-1"'));
   assert(html.includes(`href="${urlFor({ module: id, role: "learner" })}">Labs</a>`), "Each teaching deck must open its labs");
   assert(!html.includes("Instructor guide") && !html.includes("view=admin"), "The student deck must not link to instructor material");
-  assert(html.includes("Published content draft") && html.includes("--cp-bg: #f7f4ef;"));
+  assert(html.includes(id === 1 ? "Published content draft" : "Instructor-led content update") && html.includes("--cp-bg: #f7f4ef;"));
   assert(html.includes('<html lang="en" data-brand="a365">'), "A365 branding must be active");
   const palette = html.match(/html\[data-brand="a365"\] \{([\s\S]*?)\n    \}/)?.[1];
   assert(palette, "A365 navy/cyan palette is required");
@@ -306,8 +307,26 @@ for (const config of views) {
 }
 const learnerGuide2 = codeBlocks("labs/module-02-business-agent.md", /<details>\n<summary>Optional reference:/);
 const labHtml2 = buildView({ module: 2, role: "learner" }).html;
-for (const key of ["4.1", "5.1"]) assert(labHtml2.includes(esc(learnerGuide2[key].code)), `Module 2 lab must contain guide snippet ${key} exactly`);
+for (const key of ["4.1", "5.1", "7.1"]) assert(labHtml2.includes(esc(learnerGuide2[key].code)), `Module 2 lab must contain guide snippet ${key} exactly`);
 assert(labHtml2.includes("Do not send email") && labHtml2.includes("&lt;approved-real-internal-recipient&gt;"), "Module 2 lab needs separate draft and send snippets");
+const delivery2 = teachingSlides(2);
+const instructor2 = instructorSlides(2);
+for (const match of read("slides/module-02/index.html").matchAll(/<section class="slide"[\s\S]*?<\/section>/g))
+  assert(match[0].includes("What you are learning:") || match[0].includes("Your turn:"), "Module 2 must follow Module 1's plain-language takeaways");
+assert.equal(module2Delivery.reduce((sum, item) => sum + item.teach, 0), 18, "Module 2 teaching/demo/discussion budget");
+assert.equal(module2Delivery.reduce((sum, item) => sum + item.practice, 0), 17, "Module 2 guided-practice budget");
+for (const [index, delivery] of module2Delivery.entries()) {
+  const slide = delivery2[index];
+  const lab = labMeta(2).find(item => item.after === slide.n);
+  assert.equal(delivery.teach + delivery.practice, slide.minutes, `Module 2 slide ${slide.n}: labs must fit inside the slide budget`);
+  assert.equal(delivery.practice, lab?.minutes ?? 0, `Module 2 slide ${slide.n}: lab metadata must match practice time`);
+  const instructor = instructor2.find(item => item.key === `t${slide.n}`);
+  assert(instructor.doItems.some(item => item.includes("inside this")), "Instructor must not add lab minutes twice");
+}
+assert(!/admin center[\s\S]{0,80}Click \*\*Sent Items/.test(labSlides(2).find(item => item.key === "l4-board").doItems.join(" ")), "Do not route mailbox evidence through the admin center");
+assert(labHtml2.includes("not independent recipient receipt") && labHtml2.includes("verified prior run"), "Teach evidence limits and provenance");
+assert(learnerGuide2["7.1"].code.includes("Next gap/owner:") && learnerGuide2["7.1"].code.includes("time/time zone"), "Passport needs an accountable gap and timed evidence");
+assert(buildModule(2).includes("When prompted:") && buildModule(2).includes("Module 1: see the agent"), "Student flow must bridge Module 1 and wait for instructor launch");
 const labHtml1 = buildView({ module: 1, role: "learner" }).html;
 assert(labHtml1.includes('data-key="r3-open"') && labHtml1.includes("search=Project%20Beacon%20Relay"), "Module 1 lab must contain the working prepared-record shortcut");
 assert(!buildView({ module: 1, role: "learner" }).html.includes('class="quiz"') && !buildView({ module: 2, role: "learner" }).html.includes('class="quiz"'), "Labs must be real actions, not quizzes");

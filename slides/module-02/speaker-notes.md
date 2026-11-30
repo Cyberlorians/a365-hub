@@ -1,10 +1,12 @@
 # Module 2 Speaker Notes
 
-Content draft. Proposed 35-minute combined slide/activity flow. No independent rehearsal or runtime validation is claimed.
+Instructor-led content package. Proposed 35-minute combined teaching/demo/activity
+flow: 18 minutes instructor-led and 17 minutes guided practice. No independent
+rehearsal or runtime validation is claimed.
 
 ## Slide 1 - Establish the approved agent baseline
 
-**2 minutes.** Candidate: Stefano's documented ACA-OBO runtime/shared UI with internal Mail MCP. We are not inventing a retrieval system or assuming autonomous access. After review, prove the exact route with an approved test identity. Tool execution proves utility, not complete security.
+**2 minutes.** Ask learners to recall one fact and one gap from Module 1's registry review. We now use a different prepared business agent: Project Beacon Mail Agent, not the support agent or the flagged Relay identity. Explain the watch, practice, discuss rhythm. Candidate: the documented delegated-user Mail runtime; its live readiness must pass preflight. If unavailable, declare content walkthrough mode before starting, not hands-on completion.
 
 ## Slide 2 - Approve the task, not unlimited access
 
@@ -12,24 +14,24 @@ Content draft. Proposed 35-minute combined slide/activity flow. No independent r
 
 ## Slide 3 - Who actually sends the message?
 
-**4 minutes.** Future action: open the prepared UI with the lab identity and confirm tenant/user. No login happens in this draft. Read the actual route before drawing the authority diagram. A365_AGENT_ID for exported telemetry is not automatically the mailbox sender or the same identifier type. No agent user or autonomous flow is assumed. The setup includes a blueprint secret and broad instructor consents, so "secretless end-to-end" and "least privilege proven" are not current claims.
+**4 minutes.** One minute: demonstrate the prepared chat and lab-user account, distinguish user, agent registration and app, and name the approved recipient privately. Three minutes: guide Lab 1. Do not equate A365_AGENT_ID with the sender. Review the real grants in preflight; detailed permission analysis belongs to Module 3. No autonomous mailbox, formal OAuth OBO, secretless or least-privilege claim follows from the sample name.
 
 ## Slide 4 - Draft from a synthetic brief
 
-**7 minutes.** After approval and runtime proof: the learner pastes the safe brief, requests a draft, and checks its facts. All time spent presenting this slide is included in seven minutes; do not add a separate 35-minute lab. Stop if the agent tries an unrequested action. The instruction not to send must not be described as a separately enforced security approval boundary.
+**7 minutes.** Two minutes: demonstrate the exact draft-only prompt and check the result against the synthetic brief. Five minutes: guide Lab 2, including one correction if needed. The November dates are fixed fictional fixture dates, not current deadlines. Stop on any unrequested tool action. Prompt instructions and human review are not proven technical approval enforcement. Demo and practice are both inside this seven-minute block.
 
 ## Slide 5 - Review, request send, verify receipt
 
-**5 minutes.** This review file has no send button or connected API. Later replace the .invalid placeholders only with an approved internal recipient. External .onmicrosoft.com delivery can be anti-spam restricted; do not use external mail as the baseline. If auth/tool access fails, stop and record the error with the facilitator; do not bypass CA or add broad consent. Wrong recipient/content is a stop condition.
+**5 minutes.** One minute: show the reviewed send request and explain the separate chat-submit and mail-send actions. Four minutes: guide Lab 3 and verify actual receipt by sender and time in the controlled recipient mailbox. Do not send an extra demonstration message during class. A two-minute delivery delay uses recovery time; record a blocked result rather than overrun silently or resend. Never broaden permissions or bypass Conditional Access.
 
 ## Slide 6 - Find evidence without inventing it
 
-**7 minutes.** After approval, capture actual identifier types and verified join keys; do not equate app IDs with object IDs or sender with exported agent ID. A real, sanitized prior run from the same target can cover ingestion delay if its time/mode are explicit. There is no such validated evidence pack yet. Missing evidence is a coverage finding, not a successful or safe outcome. Mail delivery alone does not establish Agent 365-managed protection.
+**7 minutes.** Lead the evidence walkthrough using one learner's approved run: receipt, available tool record, then verified identity/registration facts. Learners do not need admin-log access. Match target, sender, timestamp and a verified request identifier where available; matching names alone do not correlate a run. Ask what each record proves and what remains unknown. Label current run, verified prior run, synthetic example or missing. No validated prior-run pack is supplied by this content update. Mail delivery is not proof of complete tracing, least privilege or a tested security policy.
 
 ## Slide 7 - Complete the agent passport
 
-**5 minutes.** The full blank template is in the companion learner guide. At this stage of review, record fields as "not provisioned" or "not verified" rather than supplying fake operational IDs. In eventual public handouts, use placeholders; keep sensitive operational identifiers in approved lab records. Sponsorship and technical rights must be described separately.
+**5 minutes.** Guide Lab 4 using the passport copy box and the evidence just shown. Check one observed result and one honest unknown per learner. Keep operational identifiers in private approved notes. A screenshot alone is not the passport. Learners carry purpose, owner, actor, tool/data boundary, observed result and source/time, plus one owned gap into Module 3. Failure or missing evidence must remain explicit.
 
 ## Slide 8 - Useful does not yet mean secure
 
-**3 minutes.** Total proposed Module 2 time: 35 minutes. Completion later requires real receipt, correct authority, evidence, and a defensible boundary explanation. A synthetic example or draft review is not hands-on completion. Prepare one initial test user after approval, then verify two fresh accounts before a learner release. Reuse approved GBB components for later evidence; do not imply GBB's separate model fixture drives this toolkit agent.
+**3 minutes.** Ask two learners for an observed fact, an unproven claim and a concerning deviation. A single correct run does not prove the agent cannot reach other data or recipients. Module 3 compares the observed action with actual granted authority. Total: 35 minutes including demos, four guided labs and discussion, not 35 minutes plus labs. Fresh-learner validation and independent timed rehearsal remain release gates.
