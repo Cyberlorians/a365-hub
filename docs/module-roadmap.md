@@ -1,12 +1,12 @@
 # Module Development Roadmap
 
-**Updated October 29, 2026.** This is the eight-module security journey, replacing
+**Updated December 1, 2026.** This is the eight-module security journey, replacing
 the old six-module map. The original anatomy module moves to Module 3.
 
 | Module | Current deliverable | Remaining gate |
 |---|---|---|
-| [1. See It. Control It. Protect It.](../slides/module-01/README.md) | November 13 aligned 18-slide package: five onboarding + thirteen core; four-scenario orientation, registry/worksheet activity, aligned notes and instructor scripts | User content review, fresh-learner/read-only or labeled-evidence preflight, independent 25-minute rehearsal |
-| [2. Establish the Approved Agent Baseline](../slides/module-02/README.md) | Same support agent as Module 1; eight teaching slides, one guided lab, separate instructor deck; ask, simplify, check source, explain fact/gap/owner | Instructor Preview credit-blocked (`EnforcementUsageCredits`); actual replies/citations, scoped learner chat access and independent 35-minute rehearsal pending |
+| [1. See It. Control It. Protect It.](../slides/module-01/README.md) | Preserved 17-slide teaching baseline: five onboarding + twelve core; three labs and six-step support/Relay registry review; oral fact/gap/next check | Fresh-learner/read-only visibility and independent 25-minute core rehearsal; do not rework its labs for Module 2 |
+| [2. Establish the Approved Agent Baseline](../slides/module-02/README.md) | Customer title: Meet Your Business Agent. Same synthetic support agent; eight slides, one six-step Agent 365 comparison lab; proposed boundary versus actual registry facts; oral baseline/not yet verified, fact/gap/next owner; December 1 admin registry check recorded separately | Fresh AI Reader visibility/completion, live presenter recovery, generated/public/browser checks and independent 35-minute timing remain unverified here |
 | 3. Identity, Authority, and Blast Radius | Playbook-aligned scope, output, source map, preparation needs; [four-scenario authority exercise](../grounding/reference-images.md#image-3---agent-id-scenarios) | Actual authority diagram, validated activity, image provenance/reuse approval before deck publication |
 | 4. Governance and Lifecycle | Playbook-aligned scope and governance-case design | Supported roles/entitlements, actual effect, reset |
 | 5. Data and Compliance Evidence | DLP/Compliance Manager activity design | Scoped supported policy/result, action record and evidence |
@@ -24,6 +24,20 @@ the old six-module map. The original anatomy module moves to Module 3.
 No tenant provisioning, test-user creation, GBB execution, or data generator deployment
 was performed for the current publication. Automation candidates for all eight modules
 are recorded in the [master plan](06-customer-learning-plan.md#16-per-module-data-and-automation-preparation).
+
+The approved Module 2 correction is source authoring, not a new publication or tenant
+readiness claim. It is **23 teaching/demo/discussion + 12 practice = 35 total**, with
+slide 4 demonstration, ONLY lab on slide 5 and return to slide 6. Standing AI Reader
+or live read-only presenter; full Data & tools visibility is not guaranteed for learners.
+Missing metadata is unknown, not no access. Prior-run/synthetic examples never count
+as current live learner completion. No role expansion, edits, chat, runtime test or
+purchase is required. The earlier mail/conversation designs and historical chat credit
+gate are superseded; preserve Module 1 and do not repeat Relay risk.
+
+E7 includes E5 + Microsoft Copilot + full Entra Suite + Agent 365; base E5 already
+has advanced Defender/Purview protections but not Agent 365. Show inventory/accountability
+and next-action value, not automatic controls or measured ROI. Exact entitlements and
+extra runtime costs remain separately assessed; this registry lab needs no runtime expense.
 
 ## Platform state
 
@@ -52,6 +66,7 @@ reset, and independent rehearsal. A source guide or README checkbox is not proof
 No secrets, live tenant identifiers, real attendee data, or unapproved third-party
 content belongs in public packages.
 
-Near term: review Modules 1-2 -> approve preparation -> prove one task -> finalize ->
-test fresh learners -> rehearse. Then author Modules 3-8 against the same customer case
+Near term: preserve Module 1 -> align Module 2 with the registry comparison ->
+verify actual visibility/recovery -> test fresh learners -> rehearse -> verify publication.
+Then author Modules 3-8 against the same customer case
 and playbook focus. See the [master plan](06-customer-learning-plan.md).

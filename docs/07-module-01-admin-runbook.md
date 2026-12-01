@@ -101,7 +101,7 @@ Connect-MgGraph -TenantId $tenant -Scopes Organization.Read.All -NoWelcome
 ```
 
 Choose only the licensed services required by your tenant's Agent 365 enrollment.
-The current support-agent conversation does not require Exchange mailboxes; include
+The current read-only support-agent baseline review does not require Exchange mailboxes; include
 a mailbox SKU only for a separately approved legacy mail exercise. Do not assume a
 marketing bundle name is a Graph SKU. The retained script creates **two** accounts.
 
@@ -200,9 +200,10 @@ independently verify fresh learner access.
 <a id="prepare-the-module-1-microsoft-helpdesk-sample"></a>
 **Migration link:** The old helpdesk-preparation anchor now points to this registry
 review. Academy is an instructor/Module 2 reference, not a current Module 1 gate.
-The current Module 2 uses this same support agent for advice only, with its own
-[capacity and learner-chat preflight](08-module-02-admin-runbook.md). It requires no
-new build, mail runtime or ticket tool. Keep Module 1's registry review read-only.
+The current Module 2 compares a proposed business job with this same support
+record, using the [read-only baseline preflight](08-module-02-admin-runbook.md).
+It requires no chat, runtime credits, new build, mail runtime or ticket tool.
+Keep both modules' registry review read-only.
 
 **Next:** Step 6, after the registry preflight checks pass.
 
@@ -425,8 +426,8 @@ Skip for content review or a presentation without learner sign-in.
    sign-in 4, readiness 2. Record actual timing separately.
 
 **Checkpoint:** Explicit approval and actual end-to-end proof before enrollment is
-described as working. Opening Microsoft 365 home does not prove Module 2 chat access,
-credit capacity or source retrieval. Module 1 learners never inherit presenter admin roles.
+described as working. Opening Microsoft 365 home does not prove registry visibility
+or source retrieval. Both modules stay read-only; learners never inherit presenter admin roles.
 
 ## 6. Deliver the core in 25 proposed minutes
 
@@ -440,7 +441,7 @@ and [per-slide notes](../slides/module-01/speaker-notes.md).
 | 12 | Return from Lab 3; map registry clues to five Entra controls | Lab fits slide 11 + 12's eight-minute internal budget; no learner duration label |
 | 13-15 | Purview data protection, a wrong-ticket response and measurable value | Blank fields stay unknown; Activity is not full traces/security/audit |
 | 16 | Four-question recap; discuss orally | One observed fact, one gap, one accountable next check; no written output |
-| 17 | Establish normal before investigating abnormal; handoff | Same support agent, advice-only chat; separate capacity and learner-access preflight |
+| 17 | Establish normal before investigating abnormal; handoff | Same support record, proposed business boundary, read-only Agent 365 evidence; no runtime prerequisite |
 
 No live attack, containment, tenant policy edit, or production-content demonstration.
 

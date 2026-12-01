@@ -55,6 +55,7 @@ for the staged risk. Registration does not prove runtime,
 effective permissions or control behavior; Activity is not complete traces/audit.
 Required High / The agent is compromised. is staged training, not a live attack.
 Missing required risk is unresolved access/setup unless observed in the instructor
-live view. Module 2 now continues with the same support agent for advice only and separate capacity/chat preflight. Product availability and portal paths must
+live view. Module 2 now compares a proposed business-use boundary with this same
+Agent 365 record, without chat, maker or runtime-credit prerequisites. Product availability and portal paths must
 be rechecked before delivery. Full revisions/39-source register:
 [master plan](../../docs/06-customer-learning-plan.md#14-grounding-and-traceability).

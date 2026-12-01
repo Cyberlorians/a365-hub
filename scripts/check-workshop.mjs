@@ -153,7 +153,7 @@ for (const pillar of ["management", "governance", "security", "business-value"])
 }
 assert(!module1.includes("Agents at risk</strong> shows 1"), "Do not guarantee a staged registry risk count");
 const registrySteps = labSlides(1).filter(step => step.lab === 3);
-assert(read("labs/module-02-business-agent.md").includes("same Workshop IT") && labMeta(2).length === 1, "Continue with the same support agent and one guided lab");
+assert(read("labs/module-02-business-agent.md").includes("Workshop IT Support Agent") && labMeta(2).length === 1, "Continue with the same support agent and one guided lab");
 assert.deepEqual(registrySteps.map(step => step.key), ["r3-open", "r3-owner", "r3-reach", "r3-registry", "r3-evidence", "r3-watch"], "Follow one prepared registry record through six read-only steps");
 assert(registrySteps.every(step => !step.snippet), "No mandatory copy exercise in the registry lab");
 assert(registrySteps[0].link.href.includes("admin.microsoft.com") && registrySteps[0].doItems.some(item => item.includes("Opening the record does not run an agent")), "Begin with inventory review, not a chat/runtime test");
@@ -199,7 +199,7 @@ assert(plan.includes("Review-first gate") && plan.includes("R0: public content d
 const module2Steps = [...read("labs/module-02-business-agent.md").matchAll(/^\| \[Slide (\d+)\].* \| ([\d.]+) \|$/gm)];
 assert.deepEqual(module2Steps.map(match => Number(match[1])), Array.from({ length: 8 }, (_, index) => index + 1), "Learner guide must cover all eight Module 2 slides in order");
 assert.equal(module2Steps.reduce((total, match) => total + Number(match[2]), 0), 35, "Module 2 walkthrough timing");
-assert(read("docs/08-module-02-admin-runbook.md").includes("deletes its entire resource"), "Admin must retain the upstream deployment deletion warning");
+assert(read("docs/legacy-module-02-mail-admin-runbook.md").includes("deletes its entire resource"), "Retain the upstream deployment deletion warning with the retired mail exercise");
 for (const [file, count, firstSlide] of [
   ["labs/module-01-security-foundation.md", 7, 6],
   ["labs/module-02-business-agent.md", 8, 1],
@@ -228,8 +228,8 @@ for (const [file, count, firstSlide] of [
   }
 }
 const liveLearner = read("labs/module-02-business-agent.md").split("<details>")[0];
-assert(liveLearner.includes("My laptop will not start.") && liveLearner.includes("Explain your first suggestion in simpler words."), "Live guide needs the exact simple support question and follow-up");
-assert(liveLearner.includes("not** the agent chat") && liveLearner.includes("does not grant chat access"), "Distinguish public slides/registry, private profiles and actual authorized chat");
+assert(/proposed/i.test(liveLearner) && /registry/i.test(liveLearner), "Explain the proposed business request and actual read-only surface");
+assert(!/copilotstudio\.microsoft\.com|My laptop will not start\.|Explain your first suggestion/.test(liveLearner), "Do not retain a maker/chat prerequisite or obsolete prompts");
 const templates = ["infrastructure.bicep", "model-access.bicep", "model-account.bicep", "applications.bicep", "ui.Dockerfile", "config.example.json"];
 templates.forEach(file => assert(fs.existsSync(path.join(root, "labs/workshop", file))));
 const deploy = read("scripts/Deploy-Workshop.ps1");
@@ -249,7 +249,7 @@ for (const module of [1, 2]) {
   assert(!/<title>[^<]*(?:draft|reworked)/i.test(html), "Student page titles must use release-facing names");
   assert(!/>Module [12] - (?:Reworked|Rough draft)<\/a>/.test(html), "Student navigation must use clean module names");
   assert(html.includes('id="view-lab"') && !html.includes('id="view-admin"'), "The student page contains only the labs view");
-  assert(html.includes('<button hidden type="button" id="notesToggle"') && html.includes(module === 2 ? "One instructor-led support-agent lab" : "Slides with a hands-on lab after each lesson"), "Hide presenter tools and describe the actual learner flow");
+  assert(html.includes('<button hidden type="button" id="notesToggle"') && html.includes(module === 2 ? "One instructor-led Agent 365 lab" : "Slides with a hands-on lab after each lesson"), "Hide presenter tools and describe the actual learner flow");
   assert(!html.includes("Instructor guide") && !html.includes("facilitator-note") && !html.includes('=== "n"'), "No instructor material or presenter shortcuts on the student page");
   for (const script of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new vm.Script(script[1]);
   for (const lab of labMeta(module))
@@ -309,22 +309,22 @@ for (const config of views) {
 }
 const learnerGuide2 = codeBlocks("labs/module-02-business-agent.md", /<details>\n<summary>Optional reference:/);
 const labHtml2 = buildView({ module: 2, role: "learner" }).html;
-for (const key of ["5.1", "5.2"]) assert(labHtml2.includes(esc(learnerGuide2[key].code)), `Module 2 lab must contain guide snippet ${key} exactly`);
-assert.equal(learnerGuide2["5.1"].code, "My laptop will not start. What are three simple things I can check?");
-assert.equal(learnerGuide2["5.2"].code, "Explain your first suggestion in simpler words.");
+assert(labHtml2.includes(esc(learnerGuide2["5.1"].code)), "Module 2 lab must contain the supplied business request exactly");
+assert.equal(learnerGuide2["5.1"].code, "Help a small IT pilot answer Windows startup questions using the approved public troubleshooting guide. No ticket creation, email sending or device changes are approved.");
 const supportSteps = labSlides(2);
-assert.deepEqual(labMeta(2).map(({ n, after, back, minutes }) => ({ n, after, back, minutes })), [{ n: 1, after: 5, back: 6, minutes: 12 }], "One guided lab follows the demonstration and returns to source discussion");
-assert.deepEqual(supportSteps.map(step => step.key), ["s1-open", "s1-ask", "s1-read", "s1-followup", "s1-source", "s1-return"]);
-assert(supportSteps.find(step => step.key === "s1-open").doItems.some(item => item.includes("do not repeat sign-in")), "Do not repeat onboarding for an already correct account");
-assert(supportSteps.find(step => step.key === "s1-read").doItems.some(item => /do not change settings, run commands or carry out repairs/.test(item)), "Evaluate advice without acting on a real device");
-assert(supportSteps.find(step => step.key === "s1-source").doneWhen.includes("not proof this reply used it"), "A configured source is not verified answer provenance");
-assert(supportSteps.at(-1).doneWhen.includes("Otherwise your blocked result is explicit"), "Do not turn blocked chat into a passed lab");
+assert.deepEqual(labMeta(2).map(({ n, after, back, minutes }) => ({ n, after, back, minutes })), [{ n: 1, after: 5, back: 6, minutes: 12 }], "One guided lab follows the demonstration and returns to the baseline debrief");
+assert.deepEqual(supportSteps.map(step => step.key), ["s1-open", "s1-purpose", "s1-owner", "s1-boundary", "s1-evidence", "s1-return"]);
+assert(supportSteps[0].doItems.some(item => item.includes("do not repeat sign-in")), "Do not repeat onboarding for an already correct account");
+assert(supportSteps[0].link.href.includes("admin.microsoft.com") && supportSteps[0].link.href.includes("Workshop%20IT%20Support"), "The lab opens the actual same-agent registry route, not a runtime");
+assert(supportSteps.find(step => step.key === "s1-purpose").doneWhen.includes("not owner approval"), "A proposed request cannot masquerade as approval");
+assert(supportSteps.find(step => step.key === "s1-boundary").doneWhen.includes("does not prove no access"), "Do not treat a metadata gap as least-privilege proof");
+assert(supportSteps.find(step => step.key === "s1-evidence").doneWhen.includes("execution trace") && supportSteps.at(-1).doneWhen.includes("not current hands-on completion"), "Separate inventory evidence and presenter/prior-run modes from runtime and learner proof");
 const delivery2 = teachingSlides(2);
 const instructor2 = instructorSlides(2);
-const story2 = buildModule(2).match(/<section class="slide" data-title="What will you do\?"[\s\S]*?<\/section>/)?.[0];
-assert(story2?.includes("Do not type in the agent yet.") && story2.includes("You do not need a broken laptop"), "Explain the hypothetical support situation and separate watching from doing");
-for (const label of ["1. Open", "2. Ask", "3. Ask again", "4. Check"])
-  assert(story2.includes(label), "Explain the one lab's simple actions before asking learners to do them");
+const story2 = buildModule(2).match(/<section class="slide" data-title="What is this agent allowed to do\?"[\s\S]*?<\/section>/)?.[0];
+assert(story2?.includes("proposed request") && story2.includes("not a deployed pilot"), "Explain the business request without claiming deployment or successful operation");
+for (const boundary of ["Create support tickets", "Send emails", "Change a computer"])
+  assert(story2.includes(boundary), "Explain the proposed job's excluded actions in plain language");
 assert(!story2.includes("Start Lab"), "Do not launch a lab before explaining the task");
 for (const match of read("slides/module-02/index.html").matchAll(/<section class="slide"[\s\S]*?<\/section>/g))
   assert(match[0].includes("What you are learning:") || match[0].includes("Your turn:"), "Module 2 must follow Module 1's plain-language takeaways");
@@ -338,16 +338,18 @@ for (const [index, delivery] of module2Delivery.entries()) {
   const instructor = instructor2.find(item => item.key === `t${slide.n}`);
   assert(instructor.doItems.some(item => item.includes("inside this")), "Instructor must not add lab minutes twice");
 }
-assert(labHtml2.includes("No source shown") && labHtml2.includes("No worksheet or passport form"), "Keep missing sources honest and remove the unnecessary passport exercise");
+assert(labHtml2.includes("Not verified") && labHtml2.includes("No worksheet or passport form"), "Keep gaps honest and remove the unnecessary passport exercise");
 const supportDeck = buildModule(2);
 const supportInstructor = buildView({ module: 2, role: "instructor" }).html;
 for (const html of [supportDeck, labHtml2, supportInstructor]) {
-  assert(!/Project Beacon Mail Agent|approved-real-internal-recipient|MAIL_TOKEN_MODE|Start Lab [234]/.test(html), "No retired mail route or extra lab launches in the active Module 2");
-  assert(/blocked|Blocked/.test(html) && /not.*(?:completion|complete)/i.test(html), "Keep blocked versus completed delivery explicit");
+  assert(!/Project Beacon Mail Agent|approved-real-internal-recipient|MAIL_TOKEN_MODE|Start Lab [234]|copilotstudio\.microsoft\.com|EnforcementUsageCredits|My laptop will not start\./.test(html), "No retired mail/chat route, runtime-credit gate or extra lab launches in active Module 2");
+  assert(/blocked|Blocked/.test(html) && /not.*(?:completion|complete)/i.test(html), "Keep blocked versus completed review explicit");
 }
-assert(supportDeck.includes("author-written") && supportDeck.includes("not agent output"), "The fallback must not masquerade as an actual response");
-assert(supportDeck.includes("EnforcementUsageCredits") && supportInstructor.includes("EnforcementUsageCredits"), "Carry the observed live blocker through student and instructor delivery");
-assert(supportInstructor.includes("source/time") && supportInstructor.includes("Maker Preview does not prove learner access"), "Retain private evidence provenance and separate maker testing from learner authorization");
+assert(supportDeck.includes("Author-written training request") && supportDeck.includes("not a deployed pilot"), "The proposed business request must not masquerade as operational evidence");
+assert(supportDeck.includes("No agent chat, runtime credits or Copilot Studio access is required"), "Remove the runtime dependency rather than replacing one blocked conversation with another");
+assert(supportInstructor.includes("source/time") && supportInstructor.includes("admin success is not learner proof"), "Retain private evidence provenance and separate admin observation from learner authorization");
+assert(supportDeck.includes("Microsoft Entra Suite") && supportDeck.includes("not all new or exclusive to E7") && supportDeck.includes("compare-copilot-e3-e5-e7"), "Show current sourced E7 value without misrepresenting existing E5 security");
+assert(supportDeck.includes("license does not configure controls") && supportDeck.includes("owner must confirm"), "Do not confuse licensing or a slide's request with configured policy or owner approval");
 assert(supportDeck.includes("When prompted:") && handoffSlide.includes("same support agent"), "Preserve the same-agent Module 1 handoff and instructor-led lab launch");
 const labHtml1 = buildView({ module: 1, role: "learner" }).html;
 assert(labHtml1.includes('data-key="r3-open"') && labHtml1.includes("search=Project%20Beacon%20Relay"), "Module 1 lab must contain the working prepared-record shortcut");

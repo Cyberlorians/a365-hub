@@ -1,8 +1,11 @@
 # Secure AI Agents Workshop
 
-**Current delivery decision - November 30, 2026:** instructor-led workshop with
+**Current delivery decision - December 1, 2026:** instructor-led workshop with
 guided hands-on labs. Module 1 is the completed teaching reference; Module 2 follows
-its student slides, numbered labs and separate instructor-deck pattern. See the
+its student slides, numbered lab and separate instructor-deck pattern. Preserve
+Module 1 and its labs. Module 2 now compares a proposed business-use boundary with
+real Agent 365 registry evidence, not a chat/build or another Module 1 portal tour.
+Both earlier mail and two-prompt support conversation designs are superseded. See the
 [current grounding guide](README.md) and [Module 2 package](../slides/module-02/README.md).
 The dated outline and alignment assessments below are retained as history, not a
 request to rewrite the completed Module 1.
@@ -45,11 +48,34 @@ agent does, who owns it, what it can access, and where evidence should appear.
 
 ### 2. Meet Your Business Agent
 
-Work with a sample business agent to complete an approved task. Document its purpose,
-owner, tools, data, acting identity, and expected behavior, establishing a baseline
-before investigating misuse.
+**Current approved correction:** Technical name **Establish the Approved Agent
+Baseline**. Compare a proposed small IT pilot's Windows startup-advice boundary with
+the registry evidence for the same synthetic Workshop IT Support Agent. The request
+uses the approved public troubleshooting guide and does not approve ticket creation,
+email sending or device changes. It is author-written training intent, not an
+authorized/deployed pilot or proven technical control.
 
-**Takeaway:** An agent passport and a record of normal, approved activity.
+Watch the instructor's Agent 365 review on slide 4, then do the ONLY six-step guided
+lab on slide 5: account/registry, proposed request, Details, reported Data & tools/
+Permissions, Activity/optional Security list, oral conclusion. Return to slide 6.
+Exactly eight slides; **23 teaching/demo/discussion + 12 practice = 35 minutes**.
+No Copilot Studio/Preview, chat, prompts/model calls, runtime expense, purchase or edits.
+
+**Takeaway:** One oral "baseline/not yet verified" conclusion, observed fact, gap and
+next responsible owner/check. No passport, worksheet or mandatory written submission.
+Missing metadata is unknown, not no access. Actual actor/grants/runtime success remain
+unverified unless shown/tested later. Module 3 traces identity/grants; Module 4 handles
+actual approval/lifecycle changes. Do not repeat Relay risk.
+
+Use standing AI Reader or an authorized live read-only presenter. Full Data & tools
+visibility is not guaranteed for AI Reader; no broader roles or bypasses. Label
+prior/synthetic examples and never count them as current live learner completion.
+Fresh learner completion/timing and revised public-page verification remain gates.
+
+E7 includes E5 + Microsoft Copilot + full Entra Suite + Agent 365. E5 already has
+advanced Defender/Purview protections; Agent 365 is not in base E5. Demonstrate
+inventory/accountability and next-action value, not automatic controls or measured
+savings. Exact entitlements and additional runtime costs need separate assessment.
 
 ### 3. Understand Agent Identity
 

@@ -13,7 +13,7 @@ Use the [admin runbook](../../docs/07-module-01-admin-runbook.md) and
 | Presenter recovery | Authorized live view for the same checks; report learner access failure |
 | Teaching visuals | Original workshop visuals only; shared course screenshots are reference-only and not redistributed; old Agent ID scenarios image remains rights-unconfirmed |
 | Onboarding | Actual form/workflow/email/TAP/CA behavior and private support/cleanup |
-| Module 2 | Same support agent; separate credit capacity, actual replies/sources and scoped learner chat access preflight; registry access is not chat permission |
+| Module 2 | Same support record; read-only Agent 365 baseline review with actual learner visibility or a labeled live presenter view; no chat, maker or runtime-credit prerequisite |
 
 Use admin.microsoft.com > Agents > All agents > Registry > Total agents > search
 Project Beacon Relay > Enter > Project Beacon Relay Agent. Avoid the faulty Agents

@@ -1,19 +1,36 @@
 # A365 Hub: Secure AI Adoption Master Plan
 
-**Updated:** November 30, 2026 (Modules 1-2 support-agent decision).
-**Status:** Published Module 1-2 content drafts and full curriculum plan; not a completed or tenant-validated workshop.
+**Updated:** December 1, 2026 (approved Module 1-to-2 Agent 365 correction).
+**Status:** Existing public Module 1-2 drafts; approved registry correction in source. Revised build/public/browser verification is separate, not a completed or tenant-validated workshop.
 **Priority:** Finish Modules 1-2 first; keep the complete customer story planned.
 
-**Current delivery overrides the earlier mail design below.** Preserve Module 1;
-Module 2 now uses the same Workshop IT Support Agent for one guided conversation:
-ask for startup help, ask for simpler words, inspect actual sources and explain a
-fact/gap/owner. No mail runtime, recipient, passport form or new build is required.
+**Current delivery overrides both earlier mail and support-conversation designs.**
+Preserve Module 1 and all its labs. Module 2, **Meet Your Business Agent** (technical
+name: **Establish the Approved Agent Baseline**), uses the same synthetic Workshop IT
+Support Agent for one read-only **Agent 365 registry comparison**: proposed business-use
+boundary versus actual reported evidence, then one oral baseline/not yet verified
+conclusion with observed fact, gap and next owner/check. No passport, worksheet or
+mandatory written submission. No Copilot Studio/Preview, chat, prompts/model calls,
+build, mail/ticket/device action, configuration change, runtime expense or purchase.
 See [current grounding](../grounding/README.md) and the
-[support-agent admin runbook](08-module-02-admin-runbook.md).
-The shared instructor test failed with `EnforcementUsageCredits`; no answer/citation
-or learner access was verified. Sections describing mail deployment and receipt are
-retained historical design, **not current class instructions or release criteria**.
-Later-module action scenarios still need independent selection and proof.
+[read-only admin runbook](08-module-02-admin-runbook.md).
+Exactly eight slides: slide 4 demonstration, ONLY six-step lab on slide 5, return
+to slide 6. **23 teaching/demo/discussion + 12 practice = 35 total minutes**, not additive.
+Do not repeat Module 1's tour/Relay risk or perform Module 4 approval/lifecycle changes.
+
+Standing AI Reader or an authorized live read-only presenter; full Data & tools access
+is documented for AI Administrator/Global Administrator, not guaranteed for AI Reader.
+Missing record/tab/access must be reported; stop hands-on or follow the live presenter
+without broadening roles. Prior-run/synthetic examples never count as current live
+learner completion. The December 1 admin registry check is recorded in the runbook/
+handoff; fresh learner
+visibility/completion and independent timing remain unverified here.
+
+Historical instructor Build observations and `EnforcementUsageCredits` belong to the
+removed chat route, not a current gate. Sections describing mail deployment/receipt
+are retained historical design, **not current instructions or release criteria**.
+Actual actor, effective grants and runtime success remain unknown unless separately
+shown/tested later. Later-module action scenarios need independent selection and proof.
 
 This is the current curriculum and delivery plan, replacing the older six-module
 and multiple-build proposals. [Module 1](../slides/module-01/README.md) and
@@ -28,26 +45,26 @@ and multiple-build proposals. [Module 1](../slides/module-01/README.md) and
 | Module | Learner walkthrough | Admin walkthrough |
 |---|---|---|
 | 1 | [Introductory prepared-record review](../labs/module-01-security-foundation.md) | [Presenter/admin runbook](07-module-01-admin-runbook.md) |
-| 2 | [One support conversation: ask, simplify, check](../labs/module-02-business-agent.md) | [Capacity, scoped chat access and rehearsal](08-module-02-admin-runbook.md) |
+| 2 | [Meet Your Business Agent: proposed use versus registry facts](../labs/module-02-business-agent.md) | [Read-only/presenter mode, actual visibility and rehearsal](08-module-02-admin-runbook.md) |
 
 Guide authoring and browser checks do not constitute live tenant or independent
 facilitator validation. No test accounts, deployments, model calls, mail, or fake
 security telemetry were created to produce these guides.
 
-**Deployment package:** Modules 1-2 now also include
+**Retained deployment package, not the current Module 2 prerequisite:** existing
 [run-scoped account/TAP scripts](../scripts/New-WorkshopUsers.ps1),
 [pinned source/app initialization](../scripts/Initialize-Workshop.ps1),
 [non-destructive runtime/UI deployment](../scripts/Deploy-Workshop.ps1), and
-[infrastructure templates](../labs/workshop/). The admin guides provide executable
-commands; learner guides follow the actual sign-in/draft/send/check path.
+[infrastructure templates](../labs/workshop/). Mail/runtime deployment commands and
+the old sign-in/draft/send/check path are historical optional references.
 Compilation/offline tests are not live tenant proof. No claims of tested mail,
 downstream observability, policy enforcement, or independent timing are added.
 
 **Review-first gate:** Publication is for content review, not hands-on readiness.
 No test users, tenant fixtures, GBB scenarios, or tenant automation were executed.
-The user requested executable deployment; operators still approve their environment,
-grants, cost, and run scope before provisioning.
-Runtime proof gates the final hands-on release, not creation of an untested draft.
+Operators still approve environment, grants, cost and run scope before any future
+provisioning. Module 2's current release gate is actual registry visibility/recovery
+and rehearsal, not runtime proof or a licensing purchase.
 Per-module synthetic-data/automation considerations are recorded in Section 16.
 The existing local onboarding edits and extracted GBB material are not modified or published.
 
@@ -78,7 +95,7 @@ evidence. Correlate identity, runtime/tool, data, and applicable network signals
 
 | Customer outcome | What the workshop demonstrates |
 |---|---|
-| Useful AI work | One approved business-agent task with a clear operating boundary |
+| Useful AI work | A proposed business-use boundary compared with evidence; later execution is validated separately |
 | Accountable agents | Actual identities, sponsors/owners, effective authority, and lifecycle decisions |
 | Protected information | A supported data-control decision and evidence of what happened |
 | Connected defense | Attribution, investigation, scoped response, and verification across the required evidence planes |
@@ -87,13 +104,21 @@ evidence. Correlate identity, runtime/tool, data, and applicable network signals
 **Engagement motion:** workshop -> readiness assessment -> scoped pilot -> licensing
 decision -> broader adoption.
 
-E7 connects E5 capabilities, Microsoft 365 Copilot, Entra Suite, and Agent 365.
-Demonstrate the risk/control gap before discussing which entitlements close it.
-Compare existing subscriptions and eligible add-on alternatives. Basic DLP, ordinary
-XDR, and ISOC are not all uniquely E7 capabilities. Azure usage and additional ingestion,
-retention, capacity, and platform costs need separate assessment.
+The [current official comparison](https://learn.microsoft.com/copilot/plan/compare-copilot-e3-e5-e7)
+states that E7 includes **E5 + Microsoft Copilot + full Microsoft Entra Suite +
+Microsoft Agent 365**. E5 already has advanced Defender/Purview protections;
+Agent 365 is not included in base E5. Show value through one inventory/accountability
+view, visible metadata/gaps and the next accountable action, then deeper Entra control,
+Purview data and Defender investigation. Licensing does not automatically configure
+controls, cover every agent, grant unlimited runtime credits or prove measured savings.
+Compare current entitlements and eligible alternatives. Additional runtime, Azure,
+ingestion, retention and capacity costs need separate assessment; this read-only
+exercise needs no runtime expense or purchase.
 
-## 2. What the current review actually found
+## 2. Historical baseline review findings
+
+This dated baseline is retained for provenance, not instructions to rework Module 1
+or use the retired mail runtime. Current delivery is defined above and in Sections 4-6/16.
 
 The pre-publication A365 Hub baseline reviewed was `ccf6fcdb0648d20be427aacdc3edd18817b687af`
 (July 17, 2026), rechecked October 29. The local checkout is older:
@@ -131,10 +156,11 @@ A decision may be an approval, restriction, correction, containment, or pilot go
 Every module does not need a live attack. Successful task execution alone is not proof
 that an agent is secure.
 
-Use one consistent customer case throughout the day. Initially there are two explicit
-technical targets: the toolkit business agent, and a separate GBB-supported AI-workload
-security fixture. Do not join their evidence or describe them as the same agent without
-verified identifiers. A later single-target lab is an improvement, not an assumed fact.
+Use one consistent customer case throughout the day. Modules 1-2 reuse the existing
+synthetic Workshop IT Support Agent; Relay is the separate Module 1 staged-risk record,
+not reviewed again in Module 2. Later toolkit/GBB action and security fixtures require
+separate selection/proof. Do not join their evidence or describe them as the same
+agent without verified identifiers.
 
 ### Five Entra control pillars
 
@@ -155,12 +181,12 @@ protections. They complement runtime protection and Purview data controls.
 |---|---|---|
 | Cloud-Architekt Agent Identities chapter | Dual attack surfaces, identity/authority model, ownership/privilege risks, permission blast radius, LOAT, detection and mitigation questions | A privileged compromise, every attack path, or untested queries presented as deployable detections |
 | Microsoft Learn | Product definitions, supported controls, roles, schemas, prerequisites, licensing, limitations | A claim that documented features are enabled in our tenant |
-| Stefano's `stefanpems/a365-lab-toolkit` | Prepared ACA-OBO candidate, shared UI, documented internal-mail task, selected governance cases, observability guidance | Whole Demo Builder, all agent variants, or learner infrastructure installation |
+| Stefano's `stefanpems/a365-lab-toolkit` | Retained optional mail/runtime reference; selected later governance/observability candidates require separate proof | Current Module 2 prerequisite, whole Demo Builder, all agent variants or learner infrastructure installation |
 | Approved local GBB material | Selected SDK explanation, one AI-workload scenario, useful hunting progression/evidence, optional AWS extension | Internal enrollment steps, credential-publication workflows, full SDK/AWS deployments in Module 2 |
 | Blue16 Secure AI Explained | Inspiration for an original control explanation | Copied code/artwork or unverified preview claims |
 | Blue16 ISOC Explained | Business/technical explanation, integrated protection loop, data paths, eligibility and cost-question patterns | A new explainer application, copied calculator/quiz, or roadmap/pricing treated as current entitlement |
 | Existing A365 Hub | Onboarding, Module 1 delivery shell, security research, facilitation and CTF direction | The old module numbering or four-build agenda as additional mandatory content |
-| New A365 Hub authoring | Customer instructions, actual-actor passport, supported control tests, evidence records, answers/reset, scoring, adoption assessment | Unsupported demonstrations made to look successful |
+| New A365 Hub authoring | Proposed business boundary, oral fact/gap/next-owner close; later supported control tests, evidence, answers/reset, scoring and adoption assessment | A mandatory Module 1-2 passport or unsupported demonstrations made to look successful |
 
 Microsoft Learn is the product-behavior authority. The playbook is the threat-model
 and defensive-design spine. Its examples still require implementation validation.
@@ -176,7 +202,7 @@ comparison does not add four deployments or make cross-cloud setup mandatory.
 | Module | Minutes | Playbook anchor / customer focus | Activity and output | Planned state |
 |---|---:|---|---|---|
 | 1. See It. Control It. Protect It. | 25 | C1 dual attack surfaces and responsibilities | One customer case, five-pillar control map, one agent review, three-minute readiness check | Reworked content draft published; review and rehearse next |
-| 2. Establish the Approved Agent Baseline | 35 | Useful advice versus actions and actual access | Same support agent: two-message conversation, actual source check, fact/gap/owner | Eight slides, one guided lab; instructor test credit-blocked; learner access pending |
+| 2. Establish the Approved Agent Baseline (Meet Your Business Agent) | 35 | Proposed normal use versus actual registry evidence and missing proof | Same synthetic support agent; six-step read-only comparison; oral baseline/not yet verified, fact/gap/next owner | Eight slides, ONLY lab on slide 5, return to 6; 23 teach/demo/discuss + 12 practice; fresh learner/timing and revised public-page checks pending |
 | 3. Understand Identity, Authority, and Blast Radius | 35 | C1 objects, flows, inheritance, consent | Actual authority diagram and allowed/denied-operation explanation | Plan now; author after baseline |
 | 4. Govern Creators, Access, and Lifecycle | 40 | C1 management privilege, ownership, sponsorship | One access/ownership review and supported approval/expiry/lifecycle decision | Plan now; validate selected case later |
 | 5. Protect Data and Record Control Evidence | 40 | C1 data/tool impact under valid authority | One supported DLP comparison and owned Compliance Manager improvement action | New exercise to validate |
@@ -214,8 +240,9 @@ data, and operational evidence.
   of the story.
 - **Control:** Introduce management, governance, security and business value, with
   Agent 365, Entra, Purview and Defender responsibilities and coverage boundaries.
-- **Activity:** Use generic illustrative IT support, then read-only review of the
-  existing Project Beacon Relay Agent. All learner steps stay inside this workshop;
+- **Activity:** Preserve generic illustrative IT support, then read-only review of
+  the existing Workshop IT Support Agent plus the separate staged-risk Relay record.
+  All learner steps stay inside this workshop;
   no Academy, build, chat or knowledge test. Authority/misuse depth stays later.
 - **Evidence/output:** Orally explain an observed fact, a gap and accountable next
   check. No required copying, worksheet or submission.
@@ -237,24 +264,45 @@ Detailed completion work is specified in Section 6.
 
 ### Module 2: Establish the Approved Agent Baseline - 35 minutes
 
-**Playbook focus:** C1 actual authority and legitimate tool use before evaluating LOAT.
+**Customer-facing title:** Meet Your Business Agent.
+**Playbook focus:** C1 accountability and the gap between intended use and actual authority.
 
-- **Risk:** A useful action can succeed without proving that permissions, oversight,
-  tool boundaries, and observability are adequate.
-- **Control:** Assigned lab identity, owner-approved authenticated scoped chat access,
-  adequate credit capacity and an advice-only training boundary.
-- **Activity:** Watch the instructor, then one guided lab: ask for simple startup
-  help, ask for simpler wording and inspect a source if shown. Read only; no repairs.
-- **Evidence/output:** Actual replies or exact error, source relevance if shown,
-  one observed fact, one gap and an accountable next check. Notes optional.
-- **Decision:** Define approved behavior and a deviation that would need investigation.
-- **Sources:** C1, T1, T3, L1, L12, L18-L19.
+- **Risk:** A plausible business request or reassuring registry label can be mistaken
+  for authorized deployment, technical enforcement or successful execution.
+- **Control:** Assigned standing AI Reader or authorized live read-only presenter;
+  compare proposed startup-advice use with actual registry metadata. No changes.
+- **Activity:** Instructor demonstrates on slide 4; ONLY guided lab on slide 5:
+  account/registry, proposed request, Details owner/platform/status, reported Data &
+  tools/Permissions, Activity/optional reported Security list, oral close/return to 6.
+- **Evidence/output:** One oral "baseline/not yet verified" conclusion with observed
+  fact, gap and next responsible owner/check. Missing/hidden metadata is unknown,
+  not no access. No passport, worksheet or mandatory written submission.
+- **Decision:** State normal/intended use and missing proof, not pilot approval or
+  technical-security certification. Actual actor/grants/runtime success stay unknown
+  unless separately shown/tested later.
+- **Sources:** C1, L1 (including registry/details), L7; current Module 2 source map.
 
-Use the same support agent reviewed in Module 1, not the separate Relay risk record.
-No ticket tool is configured; ticket creation is a possible future action discussed
-for Module 3. Current instructor Preview is credit-blocked; do not invent responses,
-citations, tool calls or successful learner access. The current admin runbook
-supersedes Section 7's historical mail implementation plan.
+The author-written request proposes Windows startup advice from an approved public
+guide, with no ticket/email/device changes approved. It does not deploy/authorize the
+pilot or establish a technical control. Usage is not a trace, policy test or value
+proof; reported protection is not a passed test. The next check belongs to the agent
+owner for purpose/source/accountability or the identity administrator for actor/grants.
+Module 3 traces identity/grants; Module 4 performs approval/lifecycle changes;
+5 data, 6 risk, 7 investigation and 8 adoption remain later.
+
+Exactly eight slides, **23 teach/demo/discuss + 12 practice = 35 minutes**, not
+additive. Same synthetic support agent, not another Module 1 tour or Relay risk review.
+Use Total agents > search Workshop IT Support > press Enter > exact support record.
+Full Data & tools visibility is not guaranteed for AI Reader. Missing record/tab/access:
+report it and stop hands-on or follow the live presenter; no broader roles or bypasses.
+Prior-run/synthetic examples never count as current live learner completion.
+
+E7 value is visible inventory/accountability -> metadata/gap -> next accountable
+action, then deeper Entra, Purview and Defender work. No automatic controls, universal
+coverage or measured ROI is claimed. Exact entitlements/runtime costs are assessed
+separately; this read-only exercise needs no runtime expense, prompts/model calls,
+Copilot Studio/Preview, chat, build or purchase. The earlier mail and two-prompt
+conversation designs are superseded; their historical credit gate does not apply.
 
 ### Module 3: Understand Identity, Authority, and Blast Radius - 35 minutes
 
@@ -403,17 +451,22 @@ control/evidence gaps, actual entitlements and costs, and one owned improvement 
 Sentinel's Azure-to-Defender portal transition is separate from ISOC preview enrollment;
 Microsoft currently states Azure-portal support ends after March 31, 2027.
 
-## 6. Finish Module 1: revise, align, rehearse
+## 6. Preserve Module 1 and correct the Module 2 handoff
+
+Module 1 is the completed teaching reference: retain 17 slides, 12-minute onboarding,
+25-minute core, three labs and their existing steps. This correction does not reopen
+the introduction or ask learners to review Relay again in Module 2. Live learner
+visibility and independent rehearsal still require actual validation.
 
 ### Keep / change / defer
 
 | Keep | Change now | Defer |
 |---|---|---|
-| Existing self-contained HTML and controls | Reframe the opening around secure AI adoption and the playbook's dual attack surfaces | New frontend framework or separate explainer application |
-| Five onboarding slides plus twelve core slides | Keep onboarding's 12-minute plan separate from the 25-minute core; qualify TAP/CA using actual tests | Full workload-authentication deep dive |
-| Observe/govern/secure and four review questions | Introduce management/governance/security/business value, then conceptual observability | Full GSA/TLS/ISOC onboarding |
-| Purpose, people, reach and evidence questions | Review one existing Relay record read-only; missing metadata stays unknown | Agent use/tests and optional maker build belong in Module 2 |
-| Existing notes/handout/source-map structure | Update all numbering, sources, timing, recovery prompts, and transitions | Branding/export perfection as a release blocker |
+| Existing self-contained HTML, controls and teaching content | Only the Module 2 handoff where needed; no redesign of Module 1 | New frontend framework or separate explainer application |
+| Five onboarding slides plus twelve core slides | Preserve 12-minute onboarding and 25-minute core; do not change its labs | Full workload-authentication deep dive |
+| Observe/govern/secure, four review questions and conceptual observability | Carry the existing fact/gap into a distinct Module 2 comparison, not another tour | Full GSA/TLS/ISOC onboarding |
+| Support-agent review and separate Relay staged-risk check | Compare the support record with proposed use only in Module 2; no repeat Relay risk | Module 3 actual identity/grants; Module 4 approval/lifecycle changes |
+| Existing notes/handout/source-map and oral-close pattern | Module 2 also uses one oral baseline/not yet verified, fact/gap/next owner | Runtime tests and optional maker work outside this core slice |
 
 ### Current introductory core sequence, slides 6-17
 
@@ -464,17 +517,24 @@ Core slide minutes remain [1,3,1,3,1,3,5,1.5,1,1.5,3,1]; onboarding is 12 minute
 Lab 1 three access steps + Lab 2 one sign-in check + Lab 3 six steps = eleven learner
 screens, with no duration labels. Rehearse find/owner/reach/risk/Activity/oral next check.
 Fresh learner registry access, required staged risk and independent timing remain gates.
-Using/testing and any optional maker build belong in Module 2. Its current mail
-runtime/content is unchanged; no replacement sample or optional path is claimed deployed.
+Module 2 now compares a proposed business-use boundary with real registry evidence,
+not using/testing/building the agent. Its six-step lab is launched only on slide 5
+after the slide 4 demonstration and returns to slide 6. The mail and later two-prompt
+conversation designs are superseded; no runtime/credit/chat prerequisite applies.
+An author-written proposed request is not an authorized/deployed pilot or technical
+control. Missing metadata stays unknown, and actual actor/grants/runtime success stay
+unverified unless independently shown/tested later.
 
-### Files to update during implementation
+### Preserved Module 1 package
 
-These Module 1 references now reflect the approved introductory simplification; publication,
-content review, fresh-learner checks and independent rehearsal remain outstanding.
+The prior implementation map below describes the established package. It is not a
+new instruction to rework Module 1 for the registry correction. Preserve content/labs;
+only a necessary Module 2 handoff clarification may change. Fresh-learner checks
+and independent rehearsal remain gates.
 
-| File in `slides/module-01/` | Required update |
+| File in `slides/module-01/` | Established responsibility |
 |---|---|
-| `index.html` | Apply the revised core sequence; preserve entry/navigation/accessibility behavior |
+| `index.html` | Existing core sequence and entry/navigation/accessibility behavior |
 | `slides.md` | Match the HTML's actual slide content and numbering |
 | `speaker-notes.md` | Match the 25-minute core, separated onboarding, new talking points, check, and transition |
 | `exercise.md` | Oral observed-fact/gap/accountable-next-check discussion; no worksheet or submission |
@@ -485,15 +545,17 @@ content review, fresh-learner checks and independent rehearsal remain outstandin
 | `sources.md` | Preserve research provenance; distinguish four-pillar/observability grounding from later Academy references |
 | `README.md` | Correct duration, objectives, next-module numbering, and readiness status |
 
-Module 1 is complete only after source/HTML/notes agree, the check has an answer key,
+Module 1 delivery readiness requires source/HTML/notes agreement, an oral check answer key,
 the required presentation mode is tested, and a second facilitator rehearses the core
-within 25 minutes. A clearly labeled screenshot-led introduction can ship before the
-Module 2 runtime, but it is not evidence that the combined hands-on workshop is ready.
+within 25 minutes. A clearly labeled prior-run introduction is not evidence of fresh
+learner completion or combined hands-on readiness. Module 2 needs actual registry
+visibility/recovery and rehearsal, not a working runtime.
 
 ## 7. Historical mail implementation plan (superseded for Module 2)
 
 The following preserves the earlier design only. Do not execute it for the current
-support-agent course. Use the current module package and admin runbook linked above.
+Agent 365 registry course. The subsequent two-prompt support conversation is also
+superseded. Use the current module package and read-only admin runbook linked above.
 
 ### Scope freeze
 
@@ -591,21 +653,21 @@ fabricate a join or imply a stale event belongs to the current learner action.
 ### Critical path and parallel work
 
 **Review drafts -> user content review -> approved lab/data/automation preparation ->
-safe working task/identity/evidence proof -> finalized learner package ->
+actual registry visibility/recovery proof -> finalized learner package ->
 fresh-account tests -> independent rehearsal -> approved publication.**
 
-Drafting Module 1 and Module 2 happens before provisioning. Following approval,
-Module 1 revisions can run in parallel with runtime proof. Do not hold a ready
-introduction for completion of the full day. Do not label Module 2 hands-on-ready
-before its gates pass.
+The registry correction is approved; preserve Module 1 while aligning Module 2.
+No new provisioning or runtime task is required. Do not hold the first slice for the
+full day or call learner hands-on ready before actual visibility/recovery and timing
+pass. The table retains work-stream names, with current registry criteria below.
 
 | Work item | Owner role | Depends on | Completion evidence |
 |---|---|---|---|
-| P0-00 Review the reworked Module 1 and rough Module 2 drafts | User + curriculum lead | Review copies | Content feedback and explicit approval to move to preparation planning |
+| P0-00 Review Module 1-to-2 correction | User + curriculum lead | Review copies | Approved Agent 365 comparison contract; preserve Module 1/labs |
 | P0-01 Freeze the story, numbering, task, and scoped preparation plan | Curriculum lead + lab owner | P0-00 | Approved environment, test-user/data needs, automation scope, costs, and cleanup |
-| P0-02 Prepare the approved fixtures and prove runtime/task/authority/evidence | Platform/lab owner | P0-01 | Recorded results for Section 7 gates; explicit blockers |
-| P0-03 Align Module 1 package | Content owner | P0-01 | Revised HTML/source/notes/handout/check; current sources |
-| P0-04 Finalize Module 2 package | Content owner | P0-02 | Seven-file package follows the proven path, not assumed behavior |
+| P0-02 Verify the existing support registry record and read-only evidence | Platform/lab owner | P0-01 | Actual source/time/mode, visible fields and missing metadata; no runtime or Section 7 mail gate |
+| P0-03 Preserve Module 1 package | Content owner | P0-01 | Existing slides/labs/timing intact; only necessary Module 2 handoff clarification |
+| P0-04 Finalize Module 2 package | Content owner | P0-02 | Eight-slide comparison, six-action ONLY lab on slide 5, return to 6, notes/guides/source map aligned with observed visibility |
 | P0-05 Extend one Pages pipeline and module navigation | Repository maintainer | P0-03, P0-04 | Both modules accessible; existing Module 1 entry remains valid |
 | P0-06 Test fresh learners, failures, evidence, and reset | Lab owner + reviewer | P0-02, P0-04 | Two fresh-account records and explicit recovery outcomes |
 | P0-07 Rehearse the combined slice independently | Second facilitator | P0-03, P0-04, P0-05, P0-06 | 60 instructional minutes plus separate onboarding; no hidden steps |
@@ -615,10 +677,10 @@ before its gates pass.
 
 | When | Target |
 |---|---|
-| Now: October 29 | Deliver the reworked Module 1, rough Module 2, learner guide, and data/automation considerations for review |
-| After content review | Incorporate feedback and approve the isolated test-user/fixture/automation preparation plan |
-| After preparation approval | Create the initial test user and scoped fixtures; prove the actual task/authority/evidence while finalizing Module 1 |
-| Once proof passes | Finalize Module 2; test fresh learners, errors, and reset |
+| Current approved correction | Preserve Module 1/labs; align Module 2 with the Agent 365 comparison |
+| Registry preflight | December 1 admin registry check recorded in the runbook/handoff; retain actual source/time/mode and gaps without inferring runtime or learner proof |
+| Learner preflight | Test fresh standing AI Reader accounts and authorized live presenter recovery without broader roles |
+| Once visibility/recovery is known | Finalize Module 2 against actual observations; retain unknown actor/grants/runtime success |
 | Next available independent rehearsal | Confirm timing and completion gates; publish only the approved release mode |
 
 The previous October 30/November 3 fast-path estimates are superseded by this explicit
@@ -632,13 +694,14 @@ No deadline overrides approval or completion gates.
 |---|---|
 | R0: public content draft (current) | Module 1-2 slides and supporting documents published for review; no runtime or delivery-readiness claim |
 | R1: Module 1 introduction | Aligned and rehearsed introduction; live/screenshot mode clearly stated |
-| R2: Modules 1-2 hands-on | Real approved task, actual authority/evidence, safe preparation, two fresh accounts, independent rehearsal, working publication |
+| R2: Modules 1-2 hands-on | Current live read-only registry comparison, honest missing proof, two fresh AI Reader accounts, safe presenter recovery, independent rehearsal and working publication; no runtime/approval claim |
 | R2-demo: facilitated preview | Clearly labeled demonstration/recording from a real validated run; not learner hands-on completion |
 | R3: complete core day | Every Module 3-8 activity, evidence, role, control, answer, and reset validated and rehearsed |
 | R4: advanced variants | Separately validated SDK, AWS, deeper identity, GSA, Sentinel, or automation extensions |
 
-If no real validated runtime/recording exists, release R1 or an explicitly conceptual
-walkthrough, not a fabricated successful Module 2 demonstration.
+If live registry access is blocked, use an authorized live read-only presenter or
+explicitly labeled prior/synthetic discussion. A presenter/prior/example view does
+not prove current learner completion. Do not fabricate a successful Module 2 review.
 
 ## 9. What stays off the first-release critical path
 
@@ -672,7 +735,11 @@ has its own licensing, role, cost, and validation plan.
 
 ## 11. Repository and publication alignment
 
-The current publication aligns the core module packages and curriculum documents below. Live preparation, tests, and remaining modules are still gated.
+The source correction aligns the active Module 2 package and curriculum documents.
+Generated/public pages and browser checks are verified separately; live learner
+readiness, timing and remaining modules are still gated. The broader table below
+also retains historical alignment work, not permission to change the user's agenda
+or rework Module 1 in this correction.
 
 | Surface | Required reconciliation |
 |---|---|
@@ -682,7 +749,7 @@ The current publication aligns the core module packages and curriculum documents
 | `grounding/sources.md` and proposed `grounding/integration-map.md` | Record source revision, role, rights, module mapping, and validation status |
 | Proposed `docs/06-customer-learning-plan.md` | Repository home for the approved master plan after implementation work is authorized |
 | Module 1 package | Apply Section 6 consistently across HTML, source, notes, handout, exercise, and guides |
-| Module 2 package and learner guide | Create only the complete first-release package in Section 7 |
+| Module 2 package and learner guide | Current Section 5 definition and read-only admin runbook; Section 7 mail and subsequent conversation designs are superseded |
 | `.github/workflows/module-01-pages.yml` | Generalize the existing single pipeline to include Module 2 paths/assets; avoid competing root deployments |
 | Onboarding/deployment documents | Preserve local edits; reconcile actual TAP, CA, licensing, access, and cleanup behavior before claiming operational readiness |
 | `detections/README.md` and later query assets | Replace assumed `AIAgents` references with validated current schemas; document engines, prerequisites, results, and tuning |
@@ -706,16 +773,16 @@ behavior or hands-on delivery readiness.
 | Check | Expected outcome |
 |---|---|
 | Module 1 content parity | HTML/source/notes/handout state the same story and module numbering |
-| Module 1 knowledge check | Four-point answer key; target at least 3/4 including correct dual-plane explanation |
+| Module 1 knowledge check | Preserve the oral observed-fact/gap/accountable-next-check pattern; no worksheet/submission added |
 | Module 1 facilitation | Second facilitator delivers core within 25 minutes without learner admin roles |
 | Onboarding | Real event form/email/lab identity/TAP tested; CA and access behavior observed, not universally promised |
-| Module 2 runtime | Correct approved environment; healthy runtime plus actual inference |
-| Module 2 action | Approved internal recipient receives the intended message from the expected signed-in user |
-| Module 2 attribution | Actual actor and identifier types match the selected route; no autonomous/agent-user assumption |
-| Module 2 evidence | Current versus preseeded evidence clearly labeled; real downstream path verified before claiming it works |
+| Module 2 comparison | Proposed advice-only business boundary compared with actual support-agent registry metadata; no deployment/approval or technical-control claim |
+| Module 2 lab | ONLY lab on slide 5 after live slide 4 demo; six actions, 12 minutes inside 35 total; return to slide 6; oral baseline/not yet verified, fact/gap/next owner |
+| Module 2 attribution | Actual actor/effective grants/runtime success remain unknown unless separately shown/tested later; Module 3 investigates identity/grants |
+| Module 2 evidence | Source/time/mode and missing record/tab/access recorded honestly; usage not trace/policy test/value; reported protection not a passed test |
 | Fresh learners | Two fresh accounts complete without the author's cached tokens or undocumented setup |
-| Failure recovery | Expired authentication, tool/permission failure, inference failure, and delayed/missing telemetry produce explicit recovery, not false success |
-| Retry/reset | No unnoticed duplicate actions or unintended residual grants/resources; document actual rollback/cleanup responsibility |
+| Failure recovery | Wrong account or missing record/tab/access leads to report, stopped hands-on or authorized live read-only presenter; no role expansion/bypass; prior/examples not current learner completion |
+| Retry/reset | Close only event-owned sessions through approved account lifecycle; no shared-agent/source/configuration/license/capacity deletion |
 | Safe access | No broad admin roles for attendees, unauthorized consent changes, published credentials, or personal/production content |
 | Presentation UX | Keyboard, notes/help, browser zoom/contrast, deep links, offline/print behavior, and cross-module navigation checked |
 | Publishing | Existing Module 1 entry still works; Module 2 subpath and assets load through one Pages release |
@@ -783,13 +850,13 @@ The immutable public source links below preserve traceability. Private/local ref
 | G4 | [Approved GBB AWS guide](../grounding/integration-map.md#gbb-access-and-reuse) | Optional connection/activity track; IAM/mock checks do not prove a live connection |
 | B1 | [Blue16 Secure AI Explained](https://blue16.nl/secure-ai-explainer.html#why) | Original teaching inspiration, not copied code/graphics or product authority |
 | B2 | [Blue16 ISOC Explained](https://blue16.nl/isoc-explainer.html) | Operating-model, data-path, eligibility/assessment patterns; preserve phase/pricing distinctions |
-| L1 | [Agent 365 overview](https://learn.microsoft.com/microsoft-agent-365/overview) and [getting started](https://learn.microsoft.com/microsoft-agent-365/get-started) | Observe/govern/secure and platform prerequisites |
+| L1 | [Agent 365 overview](https://learn.microsoft.com/microsoft-agent-365/overview), [getting started](https://learn.microsoft.com/microsoft-agent-365/get-started), [registry](https://learn.microsoft.com/microsoft-agent-365/admin/agent-registry-overview) and [agent details](https://learn.microsoft.com/microsoft-agent-365/admin/agent-details) | Observe/govern/secure and platform prerequisites; December 1 registry/details review: platform-reported metadata, variable tabs, full Data & tools access documented for AI Administrator/Global Administrator, not guaranteed for AI Reader |
 | L2 | [Entra Agent ID concepts](https://learn.microsoft.com/entra/agent-id/key-concepts) | Identity objects and authority concepts |
 | L3 | [Manage agent identities](https://learn.microsoft.com/entra/agent-id/manage-agent-identities-admin) | Management, roles, permissions, lifecycle |
 | L4 | [Purview for Agent 365](https://learn.microsoft.com/purview/ai-agent-365) | Supported data/compliance controls and generated-label limitation |
 | L5 | [Defender AI inventory](https://learn.microsoft.com/defender-xdr/security-for-ai/ai-agent-inventory) | Current inventory guidance and platform/context dependence |
 | L6 | [Agent detection/investigation](https://learn.microsoft.com/defender-xdr/security-for-ai/ai-agent-detection-protection) | Supported preview detection and evidence paths |
-| L7 | [E3/E5/E7 comparison](https://learn.microsoft.com/microsoft-365/copilot/compare-copilot-e3-e5-e7), [Agent 365 service description](https://learn.microsoft.com/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365), and [transition guidance](https://learn.microsoft.com/defender-xdr/security-for-ai/transition-agent-security-to-agent-365) | Entitlements/value assessment, not generic upgrade advice |
+| L7 | [Current E3/E5/E7 comparison](https://learn.microsoft.com/copilot/plan/compare-copilot-e3-e5-e7), [Agent 365 service description](https://learn.microsoft.com/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365), and [transition guidance](https://learn.microsoft.com/defender-xdr/security-for-ai/transition-agent-security-to-agent-365) | December 1 comparison review: E7 = E5 + Microsoft Copilot + full Entra Suite + Agent 365; base E5 already has advanced Defender/Purview protections but not Agent 365. Assess exact entitlements; no automatic configuration or measured ROI |
 | L8 | [Agent in a Day](https://learn.microsoft.com/training/paths/agents-online-workshop/) | Optional maker track, not extra required builds |
 | L9 | [Sentinel billing](https://learn.microsoft.com/azure/sentinel/billing) | Separate usage/cost planning |
 | L10 | [ISOC overview](https://learn.microsoft.com/defender-xdr/isoc-overview) | Preview eligibility, workspace requirements, supported operating model |
@@ -819,22 +886,29 @@ executed for this plan.
 
 ## 15. Immediate implementation recommendation
 
-1. Review the standalone Module 1-2 presentation, built-in notes, and rough learner guide.
-2. Incorporate feedback and freeze the first-release story/task.
-3. Agree the environment, initial test user, fake-data fixtures, optional automation, cost, and cleanup.
-4. After approval, prove the instructor-owned task while applying Module 1 feedback.
-5. Finalize Module 2 from the observed path; test fresh learners and rehearse independently.
-6. Publish only after approval and gates pass; build Modules 3-8 against the same case.
+1. Preserve Module 1's completed teaching structure and all labs.
+2. Align the approved Module 2 eight-slide registry comparison, one six-action lab,
+   oral close, source map and separate instructor deck.
+3. Retain the December 1 admin registry check's actual source/time/mode
+   and missing metadata without inventing actor/grants/runtime success.
+4. Test fresh standing AI Reader accounts and authorized live read-only presenter
+   recovery. No broader roles, bypasses, provisioning, chat or runtime expense.
+5. Independently rehearse the Module 1-to-2 transition and 35-minute budget.
+6. Verify build/browser/public pages separately and publish only the supported release
+   mode; Modules 3-8 remain planned.
 
 **The immediate goal is not eight completed modules. It is two genuinely teachable
 modules, with the whole eight-module security/adoption story already coherent.**
 
 ## 16. Per-module data and automation preparation
 
-**Status: design considerations only. Nothing here has been deployed or run.**
-The draft's fictional brief is author-written review content, not populated tenant
-data, model output, or security evidence. Review content first; approve exact lab
-resources, access, and automation separately before provisioning.
+**Status: current Module 2 correction plus later-module design considerations.**
+The existing support agent is reused; this plan does not create a new tenant fixture.
+The proposed business request is author-written training intent, not an authorized
+pilot, populated business transaction, model output or proven technical control.
+Prior admin observations do not prove current registry/learner visibility. Fresh live
+registry check is recorded in the runbook/handoff; fresh learner completion/timing remain
+unverified. Approve any future resources/access/automation separately before provisioning.
 
 Start with one isolated test user after approval, then test two fresh learners before
 delivery. Do not create a separate tenant, agent, or simulator for each module when an
@@ -843,7 +917,7 @@ approved shared fixture can satisfy the lesson.
 | Module | Later fixture/evidence needed | Proposed automation, only if needed | Scope/cost prerequisites | Reset / manual alternative |
 |---|---|---|---|---|
 | 1 | One actual agent review or labeled prior-run view; event access if onboarding is delivered | No generator required. Reuse the approved Module 2 agent. Enable the event onboarding route only after its own approval/testing | Presenter read access; actual tenant/roles/licenses. No learner admin roles | Sanitized verified screenshot works for an introduction. Fictional cards must stay labeled. No runtime changes needed for content review |
-| 2 | Same support agent, approved public source, credits and separately tested learner chat route | Reuse the existing agent; exact two supplied questions. No new build, mail deployment or fake events | Authorized capacity/budget and scoped authenticated channel/sharing; no learner maker/admin roles | Check actual replies, source relevance and exact errors; close event-owned sessions/access without deleting shared agents |
+| 2 | Same synthetic support agent; author-written proposed advice-only request versus actual Details, reported Data & tools/Permissions, Activity and optional Security list | None needed. Reuse existing registry record; no agent build, chat, prompts/model calls, mail/ticket/device action or fake telemetry | Standing AI Reader or authorized live read-only presenter. Full Data & tools access not guaranteed for AI Reader; no broader roles/bypass. No runtime expense/purchase; assess exact entitlements and future runtime costs separately | Six-action ONLY lab on slide 5, return to 6; oral baseline/not yet verified, fact/gap/next owner. Missing metadata unknown, usage not trace/test/value. Stop hands-on or follow live presenter on missing access; labeled prior/examples not current completion. Close only event-owned sessions |
 | 3 | Actual object relationships, typed identifiers, grants/permissions, and one allowed/denied operation | Optional bounded read-only inventory/grant export after API/role review | Read access only where possible; actual IDs kept in restricted records. No broad scope expansion for convenience | Instructor capture or sanitized prior-run diagram. Reset only a specifically approved test change; do not invent IDs/joins |
 | 4 | One supported sponsor/owner/access-package case, approval/lifecycle state, and before/after evidence | Optional scoped governance fixture setup after role/feature review; prepare a real prior state if expiry cannot occur within class | Governance entitlement, protected test group/resource/package, authorized approver, verified effect | Remove only run-created assignments/packages or restore the documented prior state. A labeled prior run can replace live expiry; expiry does not prove all access is gone |
 | 5 | Synthetic restricted document/message, approved test pattern/label if needed, one supported DLP policy, owned improvement-action record | Optional scoped content/policy preparation; do not enable tenant-wide rules. Compliance Manager action may be prepared manually | Purview roles/license, supported workload, test-only policy scope, approved content-viewing/retention. Verify audit/warn/block separately | Remove run-created content/policy assignments or restore exact prior scope. Use a labeled verified test record if live enforcement is unavailable; a synthetic example is not control proof |
@@ -851,29 +925,33 @@ approved shared fixture can satisfy the lesson.
 | 7 | Actual queryable signals, source/engine/key mapping, response authorization, and retest/reset evidence | Bounded read-only evidence capture can help. Do not automatically execute generated playbooks, change tuning, or fabricate rows in security tables | Applicable Defender/Sentinel/read roles; connector/workspace/ingestion/retention costs and supported response scope | Static verified case pack/manual investigation is acceptable when labeled. Actual containment is instructor-controlled; restore only the affected approved target |
 | 8 | Four flags, answer key, preceding validated evidence, and pilot worksheet | None required. Optional scoring only after content/rehearsal proves useful | No additional cloud platform required for static scoring; use restricted evidence where necessary | Reset local answers/worksheet. Do not deploy a scoreboard as a hidden prerequisite |
 
-### Fixture agents by module and learner-built agents (draft decision, November 23, 2026)
+### Fixture agents by module and learner-built agents (current Module 2 override)
 
-Nothing here has been provisioned. Hydrating the tenant and building the Module 8
-capture-the-flag stay blocked until the open decisions below are answered.
+No new fixture has been provisioned for this correction. Reuse the existing support
+agent for Module 2. Later tenant hydration/Module 8 capture-the-flag remain separately
+gated; earlier fixture assumptions below are not current actor/grant/runtime proof.
 
 | Fixture agent | Used in | Why |
 |---|---|---|
-| Workshop IT Support Agent (Copilot Studio; one public knowledge source, no write tools) | Modules 1 and 5 | Only record with real Data & tools, and it matches the slide story |
+| Workshop IT Support Agent (existing synthetic fixture; prior admin view reported a public source/no configured write tools) | Modules 1-2; possible Module 5 subject to separate proof | Same agent, new Module 2 comparison objective. Learners stay in Agent 365, not the authoring product. Recheck actual reported metadata; do not infer effective grants or complete tool isolation |
 | Project Beacon Mail Agent (retired optional route, not current Module 2) | Possible later action extension, subject to separate approval/proof | Existing toolkit retained; no current readiness or later-module dependency is implied |
 | Project Beacon Relay Agent (staged High risk) | Modules 1, 6, 7, 8 | The flagged identity; never used as a useful runtime |
 | Microsoft Researcher | Contrast only | In the workshop tenant it has no knowledge, tools or owner and cannot be edited, owned or flagged, so it cannot carry a flag |
 
-**Capture-the-flag fit:** the four planned flags (actor and accountability, authority or
-control gap, evidence or a justified coverage gap, scoped response) need identities with
-permissions and activity, so they run on the Beacon agents, not the Copilot Studio agent
-(which currently has no Entra agent ID or permissions). Keep the answer key static and
-label every artifact `synthetic example`, `verified prior run`, `current run` or `missing`.
+**Capture-the-flag fit (later design, not Module 2 proof):** the four planned flags
+(actor/accountability, authority/control gap, evidence/justified coverage gap, scoped
+response) need validated identities, permissions and activity. Earlier Beacon-agent
+selection and support-agent identity assumptions must be rechecked before Module 8.
+A missing registry identity/permission field does not prove no identity or access.
+Keep the eventual answer key static and label every artifact `synthetic example`,
+`verified prior run`, `current run` or `missing`.
 
 **Learner-built agents:** not in the core path. Learners hold read-only AI Reader, building
 needs a maker license, an environment and Copilot credits, the shared registry already
 holds hundreds of agents, and a learner-built agent cannot be scored against one answer
-key. Offer it only as an optional, instructor-gated Module 2 extension or take-home, using
-the Copilot Studio quickstart with a per-learner name prefix and a cleanup step.
+key. There is **no Module 2 maker extension in this correction**. Any later optional
+maker track or take-home has separate approval, naming, permissions, cost and cleanup;
+it is not a class prerequisite or part of the 35-minute module.
 
 **Open decisions before any hydration:**
 
@@ -881,7 +959,7 @@ the Copilot Studio quickstart with a per-learner name prefix and a cleanup step.
    different (US government cloud) tenant than the commercial admin-center session, so
    confirm the target before running any `a365` or setup command.
 2. Name the workshop-owned account that owns the support agent and the Beacon agents.
-3. Decide whether the learner-built agent stays an optional extension or is cut.
+3. Keep learner builds outside core Module 2; separately approve any later maker track.
 4. Read-only inventory of the tenant's current licenses, Purview, Defender and Entra
    governance state first, then a previewed hydration list for approval, per the common
    contract below.

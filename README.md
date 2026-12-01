@@ -6,8 +6,10 @@ An open, attack-informed security workshop connecting Microsoft Entra, Agent 365
 Microsoft Purview, and Defender / integrated security operations.
 
 **Current project map:** [Grounding and agreed delivery](grounding/README.md).
-Module 1 remains the completed teaching reference; Module 2 follows its student
-slides, guided labs and separate instructor-deck pattern. See the
+Module 1 and its labs remain the completed teaching reference. Module 2, **Meet Your
+Business Agent** (technical name: Establish the Approved Agent Baseline), follows its
+student slides, guided lab and separate instructor-deck pattern in **Agent 365**, not
+Copilot Studio. The approved correction is being aligned and verified; see the
 [current handoff](docs/10-status-and-handoff.md) for validation and remaining gates.
 
 **A correctly authenticated agent can still be manipulated into misusing legitimate
@@ -19,25 +21,28 @@ in the Cloud-Architekt Agent Identities chapter and grounded in Microsoft Learn.
 | Module | Public presentation | Supporting material | Status |
 |---|---|---|---|
 | 1. See It. Control It. Protect It. | [Open Module 1](https://cyberlorians.github.io/a365-hub/#slide-6) | [Package and notes](slides/module-01/README.md) | Reworked content draft: 25-minute core; five separate onboarding slides |
-| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [lab](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Same support agent as Module 1; eight teaching slides, one guided conversation lab; instructor Preview currently credit-blocked |
+| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [lab](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Meet Your Business Agent: eight slides, one read-only Agent 365 comparison lab; fresh learner/timing and revised public-page verification pending |
 
 These are **separate, independently addressable slide decks**, not a combined local
 review file. Press **N** for per-slide presenter notes. Use the module links in either
 deck to switch presentations. Each HTML file also works offline for its own slides.
 
 > Public course publication is not a hands-on readiness claim or tenant-agent
-> publication. The November 30 instructor-account test reached the support agent
-> but failed with `EnforcementUsageCredits`. No answer or citation was verified.
-> No tenant configuration, sharing, permissions or billing was changed.
-> Learner chat access still needs its own preflight.
+> publication. Prior administrator observations are not fresh learner proof.
+> The December 1 admin registry check is recorded in the handoff; learner AI Reader
+> visibility/completion and independent timing remain unverified here.
+> The historical `EnforcementUsageCredits` error was on the removed chat path,
+> not a prerequisite for this read-only exercise.
 
 ## Deploy and run Modules 1-2
 
 Each module has **two separate decks**, both in the original blue style:
 
-Module 2 is an **instructor-led workshop with one guided hands-on lab**: explain and
-demonstrate, practice, then review evidence together. Its proposed 35-minute budget
-includes all teaching and labs; it is not a self-paced agent-building course.
+Module 2 is an **instructor-led workshop with one guided read-only lab**: compare a
+proposed business-use boundary with real registry evidence, then state intended normal
+use and missing proof. Its proposed **23 teaching/demo/discussion + 12 practice = 35
+minutes** includes the ONLY lab on slide 5, after the slide 4 demonstration; return to
+slide 6. It is not a self-paced agent-building course or a second Module 1 portal tour.
 
 **Student deck** (the main page, safe to project and share):
 1. **Slides** - the teaching slides. After the lessons that need practice, a
@@ -62,15 +67,21 @@ Start here:
 2. **Instructor:** [Module 2 instructor deck](https://cyberlorians.github.io/a365-hub/module-02/instructor/).
 3. **Learners:** [Module 1 slides](https://cyberlorians.github.io/a365-hub/#slide-1) and
    [Module 2 slides](https://cyberlorians.github.io/a365-hub/module-02/#slide-1), using the
-   instructor-provided account and tested support-agent chat link. If live access
-   is blocked, discuss the labeled classroom example without claiming live completion.
+   instructor-provided account and standing AI Reader access. If record/tab/access
+   is blocked, report it and stop hands-on or follow the authorized presenter's live
+   read-only view. A labeled prior-run/synthetic example is not current live completion.
 
 Module 1 keeps its existing account/sign-in/registry flow. Module 2 uses the same
-support agent: ask for simple laptop help, ask for simpler words, then check the
-answer and any source shown. No mail runtime, recipient mailbox, new Azure/model
-deployment, passport form or learner build. Students read only and do not perform repairs.
-See the [current admin runbook](docs/08-module-02-admin-runbook.md) for capacity and
-separately scoped learner chat access. Existing [deployment files](labs/workshop/)
+synthetic Workshop IT Support Agent: compare a proposed startup-advice boundary with
+Details, reported Data & tools/Permissions and Activity, optionally the reported Security
+list. Do not review Relay risk again. Say one oral "baseline/not yet verified"
+conclusion with observed fact, gap and next owner/check; no passport, worksheet or
+mandatory written submission. No chat, Copilot Studio/Preview, prompts/model calls,
+mail/ticket operation, device change, build, configuration edit, credit allocation
+or purchase. Full Data & tools visibility is not guaranteed for AI Reader; never
+broaden learner roles. See the [current admin runbook](docs/08-module-02-admin-runbook.md)
+for read-only/presenter mode and honest missing-metadata recovery.
+Existing [deployment files](labs/workshop/)
 and [scripts](scripts/) are retained for the [optional retired mail exercise](labs/module-02-mail-reference.md),
 not required for this class.
 
@@ -100,10 +111,12 @@ tenant/attendee information. No Copy button executes code or stores attendee dat
 > staged Relay risk showed High / compromised in the agent's Security > Risk details.
 > The registry risk-count filter returned no agents; Lab 3 uses the working profile route.
 > Fresh-learner visibility of those details still needs validation. Module 2's
-> shared instructor Preview showed a Ready Windows source and no configured action
-> tools, but the exact question was credit-blocked. Both replies, citations and
-> real learner-channel access remain unverified. Instructor scripts have not been
-> rehearsed with a live class.
+> prior instructor Build view showed a Ready Windows source and no configured action
+> tools, but its chat question was credit-blocked. Those are historical admin
+> observations for a superseded route, not current registry or learner proof.
+> The December 1 admin registry check is recorded separately; fresh learner completion and
+> independent timing remain unverified. Instructor scripts have not been rehearsed
+> with a live class.
 
 Module 1 uses generic illustrative IT support, not a deployed sample claim.
 Slides 7-9 explain what an agent does, why its access matters and what proves its
@@ -119,9 +132,13 @@ of the support agent plus the flagged Relay record: eleven learner screens. Lab 
 and returns to slide 12; learners orally explain a fact, gap and accountable next
 check. Missing required staged profile risk is unresolved, not complete; blank
 metadata is unknown and Activity is not full traces/security/audit evidence.
-Module 2 now continues with the same support agent for advice only. Module 1's
-structure, timing and labs are preserved; capability clarification, activity caveats
-and the handoff are aligned. A future ticket tool needs separate approval and proof.
+Module 2 continues with the same support agent, comparing intended advice-only use
+with reported evidence. The author-written request is proposed training intent, not
+a deployed/authorized pilot or technical-control proof. Missing metadata is unknown,
+not no access. Actual actor, effective grants and runtime success remain unknown
+unless separately shown/tested later. Module 1's structure, timing and labs are
+preserved. Module 3 traces identity/grants; Module 4 handles actual approval/lifecycle
+changes. A future ticket tool needs separate approval and proof.
 
 The Markdown guides remain a plain-text reference and the source of every copy-and-run
 snippet used in the slides (a check fails if they drift):
@@ -147,7 +164,7 @@ four Agent ID scenario lenses. The table below retains current technical package
 | # | Module | Learner output | Minutes |
 |---|---|---|---:|
 | 1 | See It. Control It. Protect It. | Registry review and discussion | 25 |
-| 2 | Establish the Approved Agent Baseline | Same support agent: ask, simplify, check source; fact/gap/owner | 35 |
+| 2 | Establish the Approved Agent Baseline | Meet Your Business Agent: proposed use versus registry facts; oral baseline/not yet verified, fact/gap/next owner | 35 |
 | 3 | Understand Identity, Authority, and Blast Radius | Authority diagram and justified boundary | 35 |
 | 4 | Govern Creators, Access, and Lifecycle | Ownership/access/lifecycle decision | 40 |
 | 5 | Protect Data and Record Control Evidence | Supported DLP result and owned Compliance Manager action | 40 |
@@ -177,13 +194,15 @@ instructor budget is 12 onboarding + 25 core minutes, subject to rehearsal.
 
 - **Cloud-Architekt Agent Identities:** security spine in all eight modules.
 - **Microsoft Learn:** supported behavior, roles, schemas, licensing, prerequisites, and limits.
-- **Stefano's a365-lab-toolkit:** candidate shared UI/runtime and documented internal-mail task.
+- **Stefano's a365-lab-toolkit:** retained optional mail-runtime reference, not current Module 2.
 - **Approved GBB material:** selected setup explanation, AI-workload cases, and hunting patterns.
 - **Blue16 explainers:** inspiration for original secure-AI/ISOC explanations, not copied implementation.
-- **New A365 Hub authoring:** customer activities, passports, evidence records, answer keys, reset, and pilot assessment.
+- **New A365 Hub authoring:** proposed-use comparison, oral fact/gap/next-owner close,
+  and later evidence records, answer keys, reset and pilot assessment; no mandatory
+  Module 1-2 passport or worksheet.
 
-The original anatomy module becomes **Module 3**. The first new Module 2 establishes
-approved behavior before later modules investigate misuse. The maker-heavy
+The original anatomy module becomes **Module 3**. Module 2 establishes intended normal
+use and missing proof before later modules investigate actual authority and misuse. The maker-heavy
 "Agent in a Day" path is an optional extension, not four extra builds in the core day.
 
 ## Safety and readiness
@@ -194,14 +213,20 @@ proof that the current event deployment works. Local operational notes report
 cleanup disabled. Verify actual state, expiry, roles, CA, licensing, and teardown;
 do not enable account-age deletion as a shortcut.
 
-The candidate Mail task uses delegated-user authority; its sample name does not prove
+The retired optional Mail task uses delegated-user authority; its sample name does not prove
 OAuth OBO. Its documented setup includes a blueprint secret and powerful instructor
 consents. Do not promise secretless workload authentication or proven least privilege.
 TAP-based attendee onboarding is a different authentication claim.
 
-E7 is a connected value/entitlement discussion after identifying the gap. Basic DLP,
-ordinary XDR, and ISOC are not all E7-exclusive. Additional Azure, ingestion, retention,
-and capacity costs require assessment.
+The [official E7 comparison](https://learn.microsoft.com/copilot/plan/compare-copilot-e3-e5-e7)
+states that E7 includes **E5 + Microsoft Copilot + full Microsoft Entra Suite +
+Microsoft Agent 365**. E5 already has advanced Defender/Purview protections;
+Agent 365 is not included in base E5. Show value through one inventory/accountability
+view, visible metadata/gaps and the next accountable action, then deeper Entra control,
+Purview data and Defender investigation. Licensing does not automatically configure
+controls, cover every agent, grant unlimited runtime credits or prove savings.
+Exact entitlements and additional runtime/Azure/ingestion/retention/capacity costs need
+separate assessment; no runtime expense is required for this read-only exercise.
 
 No raw GBB extraction, credentials, tenant IDs, attendee data, or third-party assets
 without confirmed reuse rights belong in this repository.

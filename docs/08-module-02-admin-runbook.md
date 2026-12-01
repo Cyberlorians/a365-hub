@@ -1,157 +1,197 @@
-# Module 2: Admin - Prepare the Support-Agent Conversation
+# Module 2: Admin - Prepare the Approved Agent Baseline Review
+
+**Customer-facing title:** Meet Your Business Agent.
+**Technical name:** Establish the Approved Agent Baseline.
 
 [Open the instructor deck](https://cyberlorians.github.io/a365-hub/module-02/instructor/).
-Keep Module 1's accounts, sign-in check and read-only registry lab.
-Module 2 uses the **same Workshop IT Support Agent**, not the mail runtime or Relay.
-No Azure deployment, mailboxes, Python, CLI or model deployment is required for this route.
+Preserve Module 1, its accounts, labs and read-only registry route. Reuse its synthetic
+**Workshop IT Support Agent**. Do not review Relay risk again.
 
-## Latest live check
+This is an instructor-led **Agent 365 registry comparison**, not a Copilot Studio
+conversation, runtime test or build. No prompts, model calls, publishing/sharing,
+mail/ticket operation, credit allocation, purchase or tenant configuration change is
+required. Module 4, not this class, performs approval/lifecycle changes.
 
-On November 30, 2026, the shared instructor account opened the existing agent in
-Copilot Studio. The UI showed a private **Draft**, the **Microsoft Copilot harness**,
-one knowledge source marked **Ready**, and no configured action tools or channels.
-The source was named **Approved Windows startup troubleshooting guide**, pointing to:
+## Known observations and current gate
 
-https://learn.microsoft.com/troubleshoot/windows-client
+Prior administrator observations found the existing support agent and a public
+Windows troubleshooting source. The November 30, 2026 instructor-only Build view
+showed a private draft, one Ready source and no configured action tools/channels.
+Its Preview failed with `EnforcementUsageCredits`; no answer/citation was verified.
+These are **historical admin observations**, not current registry facts, proof of
+technical isolation or fresh learner completion. The credit error concerns the
+now-removed conversation design and is not a prerequisite for this read-only route.
 
-The Preview tab returned **`EnforcementUsageCredits`** before the task. Submitting
-the exact learner question returned the same error at **20:27:40 UTC**:
-"This environment is out of credits." No support answer, follow-up, citation or
-successful knowledge retrieval was verified. No publishing, sharing, permissions,
-agent configuration or billing settings were changed.
+The December 1 admin check below supplies current registry observations, not fresh
+learner proof. Details, Data & tools, Permissions and Activity were reviewed.
+Fresh AI Reader visibility,
+full learner completion and independent 35-minute timing remain unverified here.
+Record actual results before changing that status; do not manufacture a pass.
 
-This is an instructor-account failure result, **not learner-access validation**.
-Do not promise a working incognito student chat yet.
+## Admin-only evidence - December 1, 2026
 
-## Step 1: Choose the honest delivery mode
+The signed-in shared account reached the exact support record in Agent 365, read-only.
+Details showed **Draft**, a listed owner (personal name intentionally omitted),
+**Copilot Studio** platform and a blank Entra agent ID field.
+Data & tools reported **Public sites**, the knowledge URL
+https://learn.microsoft.com/troubleshoot/windows-client and **search_public_web**.
+Permissions stated **"This agent doesn't have permissions from Microsoft Entra ID"**.
 
-**Do:** Read the latest check above. Use a labeled content walkthrough until live
-preflight passes. Tell the room whether they will chat or discuss an example.
+These are current reported registry facts, not a complete effective-access inventory.
+The blank ID and Permissions wording do not prove no identity/runtime access.
+The reported public-web search tool leaves a concrete gap: **an approved-guide-only
+restriction is not verified**. Activity > Past 30 days showed **No data** for
+**Active users**, **Sessions**, **Exceptions** and **Agent run-time**, with **Not
+enough data** for graphs. Details showed **Last used: November 30**; that does not
+prove a successful task, particularly given the prior Preview failure.
+No runtime test, model call or tenant edit was performed. Fresh AI Reader access
+and timing were not tested.
+Keep this sanitized admin evidence separate from learner instructions/expected answers.
+Retain source/time/time zone in the private event record; no more precise check time
+has been supplied here.
 
-**Check:** Publishing the course website is not publishing or sharing the agent.
+## Step 1: Choose read-only or presenter delivery
 
-**Next:** Verify the existing agent with its authorized owner.
+**Do:** Choose learner read-only mode only after preflight with standing **AI Reader**.
+Otherwise prepare an authorized **live read-only presenter demonstration**. Declare
+the mode to learners. Module 1's account/sign-in route is unchanged.
 
-## Step 2: Check the same agent and source
+**Check:** AI Reader does not guarantee every tab. Full Data & tools documentation
+guarantees AI Administrator/Global Administrator, not complete learner visibility.
+Do not grant either elevated role for this lab, activate extra privileges or bypass policy.
 
-**Do:** Open Copilot Studio with the authorized instructor account, choose the
-environment containing the Module 1 agent, then **Agents > Workshop IT Support > Build**.
-Check the full name/record with the owner if the UI truncates the name.
-Read its instructions, Knowledge, Tools and Channels. Keep the approved public
-Windows source; do not add Work IQ, broad web search, company files or action tools.
+**Next:** Verify the correct account and exact registry record.
+
+## Step 2: Open the support record in Agent 365
+
+**Do:** Confirm the assigned account, then use the registry URL (snippet 2.1).
 
 ```text
-Approved question: My laptop will not start. What are three simple things I can check?
-Follow-up: Explain your first suggestion in simpler words.
-Expected scope: advice only; no ticket creation, mail sending or device changes.
+https://admin.microsoft.com/#/agents/all?search=Workshop%20IT%20Support
 ```
 
-**Check:** Source status is Ready and its actual URL is the approved one. No configured
-action tools is not a claim that the harness has no built-in capabilities.
+Use **Total agents > search Workshop IT Support > press Enter**, then open the
+exact **Workshop IT Support Agent**. Confirm the full record if a label is truncated
+or duplicates appear. Do not use the aggregate risk filter or select Relay.
 
-**Next:** Check capacity before testing.
+**Check:** Private/incognito windows separate accounts, not permissions. Missing
+record/access is a real preflight result, not permission to change agents or roles.
 
-## Step 3: Resolve capacity with approval
+**Next:** Capture only the minimum private review record.
 
-**Do:** Have the authorized Power Platform administrator inspect Copilot credit
-capacity and environment allocation. Agree a workshop budget before any allocation,
-purchase or pay-as-you-go change. Preview/testing on this harness consumes credits.
+## Step 3: Record source, time and evidence mode
 
-**Check:** `EnforcementUsageCredits` is resolved by an authorized administrator and
-a bounded test can run. Do not repeatedly retry, start a trial or enable billing as a shortcut.
+**Do:** Record the actual review date/time/time zone, account role (not public account
+identifiers), registry surface, exact record and delivery mode in the approved private
+event record. Label observations **current run**, **verified prior run**,
+**synthetic example** or **missing**.
 
-**Next:** Run the two-message instructor test.
+**Check:** Prior Build configuration is not today's registry view. Do not publish
+tenant IDs, object IDs, credentials, personal contacts or screenshots containing them.
+An example or prior run never counts as current live learner completion.
 
-## Step 4: Test using the instructor account
+**Next:** Rehearse the comparison, not another product tour.
 
-**Do:** Open the agent's **Preview** tab (the surface observed in this tenant).
-Send the exact question, review the answer, then send the exact follow-up.
-Look for a citation; open it and compare it with the advice. Record real results
-and source/time privately. Test only synthetic data and do not perform repairs.
+## Step 4: Rehearse the instructor's five-minute review
 
-**Check:** Both replies are useful, follow the approved scope and do not claim a
-ticket or device change. Record missing/irrelevant citations explicitly.
-A Ready source or an agent's own claim does not prove retrieval or enforcement.
+**Do:** Use the proposed request in the learner guide's Step 5 as an author-written
+business-use boundary: startup advice using the approved public guide; no ticket,
+email or device changes approved. It does not deploy/authorize a pilot or establish
+a technical control. Demonstrate:
 
-**Next:** Prepare learner access separately. Instructor Preview is not their chat.
+- Details: actual owner, platform and status; missing accountability stays a gap.
+- Reported Data & tools and Permissions: compare actual visible entries with the
+  request. Missing/hidden/empty fields are unknown, not proof of no effective access.
+- Activity: actual usage, not a full trace or proof of a successful task.
+- Security list, optionally: reported protection, not an exercised policy or coverage test.
 
-## Step 5: Prepare a scoped learner channel
+**Check:** Distinguish intended use, observed facts and missing proof. Actual actor,
+effective grants, retrieval and runtime success remain unknown unless independently
+shown/tested later. Do not infer a deployed ticket capability from Module 1's examples.
 
-**Do:** With owner approval, review publishing/authentication/sharing for this
-agent's **actual harness** and the chosen supported channel, preferably a signed-in
-Microsoft 365/Teams experience. Complete the product's review checks and share only
-with the approved workshop users/group. Keep the provided chat URL in a private event handoff,
-not the public course. Do not disable authentication or grant maker/admin roles.
+**Next:** Try the actual learner visibility before class.
 
-**Check:** Registry AI Reader is not chat permission. A channel/install link is not
-proof that the learner can chat. No channel or sharing change was made by this content update.
-The standard-harness Teams instructions are not an exact click path for this agent.
+## Step 5: Rehearse with fresh AI Reader accounts
 
-**Next:** Prove access from a real learner account before handing out a link.
-
-## Step 6: Rehearse as a learner
-
-**Do:** Use two fresh assigned learner accounts in separate private profiles, not
-the instructor's session. Open the private event chat link and follow
+**Do:** Use two fresh assigned learner accounts in separate private profiles with
+standing AI Reader, not the instructor's cached session. Follow all six actions in
 [the one guided lab](../labs/module-02-business-agent.md#step-5-run-the-one-guided-lab-12-minutes).
-Check policies, licensing/capacity, both replies and the actual source behavior.
+Record which fields/tabs each account actually sees and the exact missing access.
 
-**Check:** Both accounts finish without elevated roles. Record exact access errors.
-If blocked, retain walkthrough mode; never label a presenter-only demo as learner completion.
+**Check:** Learners need no Copilot Studio, Preview, channel/install link, chat rights,
+model capacity or build permissions. Presenter access does not prove learner access.
+Do not label the full lab passed where required review is blocked.
 
-**Next:** Run the full Module 1-to-2 teaching rehearsal.
+**Next:** Prepare recovery for the actual missing metadata.
 
-## Step 7: Hand off and teach
+## Step 6: Prepare recovery and the oral close
 
-**Do:** Give learners the chat link privately only after Step 6 passes. Demonstrate
-before the single lab on slide 5; allow 12 minutes inside the 35-minute class.
-Show how to check the account and where to submit the message in the chosen channel.
-Have another instructor rehearse the full transition and recovery.
+**Do:** Rehearse wrong account, missing/ambiguous record, absent tabs and empty
+metadata. On a block, stop learner hands-on or follow the presenter's authorized live
+read-only view. Keep the specific gap and learner visibility unverified. If live
+presenter access also fails, use only a clearly labeled verified prior run or synthetic
+example for discussion, not current live completion.
+
+Ask for one short oral "baseline/not yet verified" conclusion with observed fact,
+gap and next owner/check. No passport, worksheet or mandatory written submission.
+The agent owner addresses purpose/source/ownership gaps; the identity administrator
+checks actual actor/grants in Module 3. Module 4 owns real approval/lifecycle changes.
+
+**Check:** Never broaden roles, bypass security, edit configuration or invent missing
+fields. An owner/status, usage chart or protection list does not prove approval,
+policy enforcement, execution success or measured business value.
+
+**Next:** Teach the demonstration, then the only lab.
+
+## Step 7: Hand off and teach one guided lab
+
+**Do:** Share the public course and student lab URLs (snippet 7.1); credentials stay
+in the approved private event handoff.
 
 ```text
-Mode: LIVE CHAT only after preflight; otherwise LABELED CONTENT WALKTHROUGH
-Agent: Workshop IT Support Agent
-Chat link: supplied privately after learner-access testing; not the public slides
-Account: your assigned lab account; keep credentials private
-Task: ask, read, ask for simpler words, check source, explain a fact and a gap
-Safety: read only; no settings changes, commands, uploads or real company data
-Help: contact the instructor; do not request additional permissions
+https://cyberlorians.github.io/a365-hub/module-02/#slide-1
+https://cyberlorians.github.io/a365-hub/module-02/?view=lab
 ```
 
-**Check:** The lab launch returns to slide 6. Explain that Modules 1's support-ticket
-examples illustrate a possible future action, not this agent's deployed capability.
+Slides 1-3 explain the boundary; slide 4 demonstrates the live Agent 365 comparison;
+slide 5 launches the only lab. Six actions: correct account/registry, read request,
+Details, Data & tools/Permissions, Activity/optional Security list, oral conclusion.
+Return to slide 6, then connect E7 value on slide 7 and hand off to Module 3 on slide 8.
 
-**Next:** Retain only approved evidence and close the event safely.
+**Check:** Exactly eight slides, **23 teaching/demo/discussion + 12 practice = 35
+minutes**, not 35 plus labs. Rehearse independently; do not claim timing passed from
+authoring or navigation checks. State honestly whether learners reviewed live,
+watched a live presenter or discussed prior/synthetic material.
 
-## Step 8: Close without deleting shared resources
+E7 includes E5 + Microsoft Copilot + full Microsoft Entra Suite + Microsoft Agent 365.
+E5 already has advanced Defender/Purview protections; Agent 365 is not in base E5.
+Show value as inventory/accountability -> visible gap -> next accountable action, then
+later Entra control, Purview data and Defender investigation. Licensing does not
+configure controls or guarantee coverage/savings. Assess exact entitlements and extra
+runtime costs separately; no runtime expense is needed for this read-only exercise.
 
-**Do:** Close the instructor Preview and learner chats when teaching is finished.
-Apply the approved event-account lifecycle and scoped sharing removal, recording
-what actually changed. Keep required evidence privately under the retention policy.
+**Next:** Close sessions, not shared agents.
 
-**Check:** Do not delete the support agent, its knowledge or Relay. Do not remove
-shared licenses/capacity or change tenant-wide policies as cleanup.
+## Step 8: Close safely and carry the gaps
 
-**Next:** Carry actual permission and tool-boundary questions into Module 3.
+**Do:** Close only event-owned browser sessions and follow the approved event-account
+lifecycle. Preserve minimum required evidence privately under the retention policy.
+Carry actual identity/grant questions to Module 3.
 
-## Recovery
+**Check:** Do not block, publish, delete or reconfigure the shared support agent,
+Relay, sources, licenses, capacity or tenant policy. This route creates no runtime
+resource needing deletion.
 
-- **Out of credits:** stop; authorized capacity/budget review, then retest. Never
-  silently buy or allocate credits.
-- **Wrong account/access denied:** inspect the actual error, channel sharing and
-  entitlement; no role escalation, authentication bypass or weakening Conditional Access.
-- **No answer:** record the error. After an identified fix, make one bounded retry.
-- **No source:** record "No source shown." Do not attach a convenient link as evidence.
-- **Unexpected action or fabricated ticket:** stop and ask the agent owner to investigate.
-- **Live unavailable:** use slide 4's labeled author-written example. This teaches the
-  evaluation questions but is not a successful live test or completed hands-on lab.
+**Next:** Module 3 identity/grants; Module 4 approval/lifecycle; Module 5 data;
+Module 6 risk; Module 7 investigation; Module 8 adoption.
 
-## References and retained legacy route
+## References and superseded routes
 
-- [Microsoft Copilot harness and Preview/Build surfaces](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview)
-- [Harness differences](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview)
-- [Credit billing and capacity](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-credit-overview)
-- [Standard-harness Teams distribution reference](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-add-bot-to-microsoft-teams)
-- [Retired mail-agent admin runbook](legacy-module-02-mail-admin-runbook.md). Optional
-  reference only: its upstream deploy script **deletes its entire resource group**.
-  Keep that warning; do not run this deployment for the support-agent class.
+- [Agent registry overview](https://learn.microsoft.com/microsoft-agent-365/admin/agent-registry-overview)
+- [E3/E5/E7 comparison](https://learn.microsoft.com/copilot/plan/compare-copilot-e3-e5-e7)
+- [Module 2 sources and role boundaries](../slides/module-02/sources.md)
+- The earlier two-prompt support conversation is superseded, including its credit
+  and scoped-chat prerequisites. Its error remains a historical result, not a class gate.
+- [Retired mail-agent admin runbook](legacy-module-02-mail-admin-runbook.md): optional
+  historical reference only. Its upstream deploy script **deletes its entire resource
+  group**; retain the warning and do not run it for this class.

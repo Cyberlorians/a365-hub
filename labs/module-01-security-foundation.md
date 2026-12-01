@@ -119,9 +119,9 @@ see [How Agent 365 monitors and manages agents](https://learn.microsoft.com/en-u
 and the [Explore Microsoft Agent 365 learning path](https://learn.microsoft.com/en-us/training/paths/agent-365-solutions/)
 on Microsoft Learn. Neither is part of the workshop.
 
-**Check:** Module 2 uses this same support agent for advice only, not ticket
-creation or a separate mail exercise. Registry access is not chat access; the
-instructor must preflight capacity and the real learner chat route separately.
+**Check:** Module 2 uses this same support record to compare intended normal use
+with actual Agent 365 evidence. No chat, ticket creation, separate mail exercise
+or runtime credits are needed. Read-only visibility still requires preflight.
 
 **Next:** [Module 2 walkthrough](module-02-business-agent.md), when released.
 

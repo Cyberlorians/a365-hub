@@ -125,8 +125,8 @@ unresolved issue.
 
 ## Slide 17 - Establish normal before investigating abnormal
 
-**1 minute.** Continue with the same support agent for advice only, not a new
-mail task or ticket creation. Module 2 needs credits, both actual replies and
-separately tested learner chat access. Instructor Preview is currently blocked by
-EnforcementUsageCredits. Use a labeled example if unresolved, not live completion.
-Fresh learner access and timing still need independent rehearsal.
+**1 minute.** Continue with the same support record for a read-only Agent 365
+baseline review. Compare the proposed job with reported owner, data/tools,
+permissions and activity. No chat, maker portal or runtime credit dependency.
+Label actual learner review versus the instructor's live view. Fresh learner
+access and timing still need independent rehearsal. Module 3 traces authority.

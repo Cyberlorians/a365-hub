@@ -150,10 +150,10 @@ live view or report unresolved access/setup; do not call the check complete.
 
 ## Slide 17 - Establish normal before investigating abnormal
 
-Continue with the same support agent in Module 2: ask for laptop advice, ask for
-simpler wording and check the answer. No ticket tool or new build. Registry access
-is not chat access; credits and a scoped learner channel need separate preflight.
-If blocked, use a labeled example, not a claim of completed live chat.
+Continue with the same support agent record in Module 2: compare the proposed
+business job and allowed-use boundary with actual Agent 365 evidence. State what
+is reported and what remains unverified. Stay read-only in the admin center:
+no chat, new build or runtime credits. Module 3 traces identity and authority.
 
 ## Sources and scope
 

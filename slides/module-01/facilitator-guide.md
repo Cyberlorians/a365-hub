@@ -21,7 +21,8 @@ keep attack mechanics for later. Keep the visual
 five-area Entra control map and connected security-operations response sequence
 in Module 1; they were not moved into Module 2. Slide 8 uses an original
 needed-versus-unrelated-access comparison, not source-course screenshots or artwork.
-Module 2 uses/tests an actual agent; Modules 3-7 configure and investigate.
+Module 2 compares intended normal use with the actual Agent 365 record; deeper
+authority, governance, control and investigation work belongs in Modules 3-7.
 
 ## Before class
 
@@ -72,6 +73,6 @@ No required copying, worksheet, submission, student changes or extra portals.
 | Empty Activity | State a coverage gap; inventory usage is not full execution/security/audit evidence |
 | Overrun | Reduce narration, not required checks; record actual rehearsal time |
 
-Module 2 continues with the same support agent for advice only, not the mail task.
-Its capacity and learner chat route have a separate preflight; current instructor
-Preview is credit-blocked. No chat/build requirement is added to Module 1.
+Module 2 continues with the same support record for a read-only business baseline,
+not chat or mail. Preflight actual registry visibility and label presenter-led
+review if needed. No runtime credits or Copilot Studio learner access is needed.

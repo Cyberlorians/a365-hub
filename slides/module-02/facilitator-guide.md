@@ -1,67 +1,86 @@
 # Module 2 facilitator guide
 
+**Meet Your Business Agent** is the customer-facing title of **Establish the Approved
+Agent Baseline**. Follow the [admin runbook](../../docs/08-module-02-admin-runbook.md).
+Preserve Module 1's slides, labs, timing and onboarding. Reuse its synthetic Workshop
+IT Support Agent; do not repeat its registry tour or the Relay staged-risk review.
+
 ## Prepare before teaching
 
-Follow the [support-agent admin runbook](../../docs/08-module-02-admin-runbook.md).
-Keep Module 1's 17-slide structure, onboarding and registry review.
-Use the same support agent; Relay remains a separate staged-risk record.
-Do not deploy the legacy mail runtime or create mailboxes for this module.
+- Stay in Agent 365 in the Microsoft 365 admin center. No Copilot Studio, Preview,
+  prompts, model calls, runtime deployment, channel sharing, credits or purchase.
+- Rehearse the exact support record using **Total agents > search Workshop IT Support
+  > press Enter**. Record source, time/time zone and mode privately, without public IDs.
+- Test two fresh standing AI Reader accounts. Full Data & tools access is documented
+  for AI Administrator/Global Administrator, not guaranteed for AI Reader. Never
+  broaden learner roles to make the view match.
+- Prepare an authorized **live read-only presenter view** for missing record/tab/access.
+  Keep the learner's blocked visibility honest. If live demonstration is unavailable,
+  label verified prior-run/synthetic examples and do not count current completion.
+- Prior admin observations and the historical chat credit error are not current
+  registry or learner proof. Fresh learner completion and 35-minute timing are
+  unverified until actually rehearsed.
 
-**Current blocker:** instructor Preview and the supplied question failed with
-`EnforcementUsageCredits` on November 30, 2026. Knowledge Ready does not prove a
-working answer. The private draft has not been published/shared by this update.
-Resolve capacity with authorized budget approval, then test both prompts and actual
-source behavior. Separately test a scoped authenticated channel with two fresh
-learner accounts. AI Reader and incognito are not chat authorization.
+## Lead one simple comparison
 
-## How to lead the class
+1. **Slides 1-3, 8 minutes:** Same agent, new objective. Explain the proposed startup-
+   advice boundary and distinguish intended use, observed facts and missing proof.
+   The author-written request does not deploy/authorize the pilot or enforce policy.
+2. **Slide 4, 5 minutes:** Demonstrate first, in Agent 365. Confirm account and exact
+   record. Compare Details owner/platform/status, reported Data & tools/Permissions
+   and Activity with the request. Security list is optional; no risk deep dive.
+3. **Slide 5, 12 minutes:** Launch the ONLY lab. Coach six actions: account/registry;
+   read proposed request; Details; Data & tools/Permissions; Activity/optional Security;
+   oral conclusion/return. Use standing AI Reader or the live read-only presenter.
+   Do not send a prompt, grant roles, edit, block, publish or delete anything.
+4. **Slide 6, 4 minutes:** Ask for one short "baseline/not yet verified" conclusion
+   with one observed fact, gap and next responsible owner/check. Notes optional;
+   no passport, worksheet, grading or written submission.
+5. **Slide 7, 3 minutes:** Make Agent 365/E7 value visible: inventory/accountability,
+   visible metadata/gap, next accountable action. E7 includes E5 + Microsoft Copilot
+   + full Entra Suite + Agent 365. E5 already has advanced Defender/Purview protections;
+   Agent 365 is not included in base E5. Connect later Entra control, Purview data and
+   Defender investigation. No automatic controls, blanket coverage or ROI promise.
+6. **Slide 8, 3 minutes:** Carry actual actor/grant questions to Module 3. Module 4
+   approval/lifecycle, 5 data, 6 risk, 7 investigation and 8 adoption remain later.
 
-1. **Slides 1-3:** Explain the same-agent connection, simple laptop situation and
-   advice-versus-action boundary. Learners listen, not type.
-2. **Slide 4:** Demonstrate first. Show the correct account/agent, question, reply,
-   follow-up and a real source if shown. If blocked, explicitly use the slide's
-   author-written example, not a fabricated live transcript.
-3. **Slide 5:** Launch the one 12-minute Lab 1. Provide the tested chat link privately.
-   The six screens cover open, ask, read, follow-up, source and explain/return.
-   Students do not enter Copilot Studio, build anything or change device settings.
-4. **Slides 6-7:** Discuss usefulness, clarity, sources, one fact and one gap.
-   No passport form, grading or written submission. Optional private notes.
-5. **Slide 8:** Ask what a future ticket tool would need. Carry identity and
-   permission questions into Module 3 without adding a tool now.
+**23 teaching/demo/discussion + 12 guided practice = 35 total**, not additive.
+The lab returns to slide 6. Recovery should not silently expand the class or its scope.
 
-Total **23 teaching/demo/discussion + 12 practice = 35 proposed minutes**.
-Access recovery is not a reason to double the planned class time.
+## Evidence and oral answer key
 
-## Completion and evidence
+- **Intended normal use:** proposed startup advice from the approved public guide;
+  ticket creation, email sending and device changes are not approved.
+- **Observed fact:** an actual owner/status/source/tool/permission/usage field that
+  was visible in the reviewed record; do not supply a field the learner could not see.
+- **Gap:** missing accountability, hidden metadata, untraced actual actor/effective
+  grants or untested enforcement/runtime behavior.
+- **Next check:** agent owner for purpose/source/accountability; identity administrator
+  for actor/grants in Module 3. Actual approval/lifecycle changes wait for Module 4.
 
-Live completion requires both actual replies reviewed, source checked if shown,
-and an honest fact/gap explanation. Missing citations stay missing. A failed
-question or absent chat link is blocked, not complete. Labeled-example discussion
-is a valid teaching fallback, not successful live testing.
+The proposed baseline is not a technical-security pass. Empty metadata is unknown,
+not no access. A source listing is not retrieval; Activity is usage, not an execution
+trace, policy test or measured value. A Security protection list is reported coverage,
+not proof a policy blocked anything. Actual actor, effective grants and runtime success
+remain unknown unless shown/tested later.
 
-Keep the instructor's actual source/time and evidence mode (current run, verified
-prior run, author-written example, missing) private. A configured knowledge source,
-valid sign-in, reply and security-policy test prove different things.
-No source citation, full tracing, repaired laptop, ticket creation, tested DLP or
-Defender alert is promised.
+Label evidence **current run**, **verified prior run**, **synthetic example** or
+**missing**. Record whether each learner performed a current live review, watched
+live presenter-only content or discussed a prior/example view. Do not award learner
+hands-on completion for a presenter-only, prior-run or synthetic review.
 
-## Recovery
+## Recovery and close
 
-- No credits: stop, record the exact error, ask the authorized admin to review
-  capacity and approved budget. Never enable billing automatically.
-- Access denied: check account, entitlement and scoped sharing. Do not grant
-  maker/admin, disable authentication or weaken Conditional Access.
-- No reply: record the error. After an identified fix, allow one bounded retry.
-- No source: say "No source shown." Do not invent a citation.
-- Unexpected action/ticket claim: stop and ask the support-agent owner to investigate.
-- No live route: use the clearly labeled example and preserve the blocked outcome.
+- Wrong account: use the assigned profile. Incognito separates accounts, not rights.
+- Missing/ambiguous record: ask the instructor to verify the exact support record.
+  Do not substitute Relay or another similarly named agent.
+- Hidden/empty metadata: state the specific unknown; stop hands-on or follow the
+  authorized presenter's live read-only demonstration. No role escalation or bypass.
+- Presenter also blocked: labeled prior/synthetic discussion only, not current live
+  completion. Keep the unresolved access gap for the lab owner.
+- No runtime credits: irrelevant to this registry path. Do not open the removed chat
+  path, buy capacity or enable billing as a recovery.
 
-## Expected discussion
-
-"It answered" is different from "it fixed the laptop."
-"The source is configured" is different from "this answer used that source."
-"It gave useful advice" is different from "its permissions are safe."
-Ticket creation would need an approved tool, access and evidence in the real service desk.
-
-Close only event-owned sessions/access through the approved lifecycle.
-Do not delete the support agent, knowledge, Relay, shared licenses or capacity.
+Assess exact entitlements and any future runtime costs separately; this exercise
+needs no runtime expense. Close only event-owned sessions through the approved
+account lifecycle. Do not delete shared agents, sources, licenses or capacity.

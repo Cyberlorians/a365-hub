@@ -5,6 +5,44 @@ consolidated project map, start with the [grounding guide](README.md).
 The product-source review dates below remain historical; consolidation is not a
 fresh verification of Microsoft product behavior.
 
+## Current Module 2 correction - December 1, 2026
+
+The earlier mail and two-prompt support conversation designs are **superseded**.
+**Meet Your Business Agent** (technical name: **Establish the Approved Agent Baseline**)
+compares an author-written proposed advice-only boundary with the real registry
+record for Module 1's synthetic Workshop IT Support Agent. Preserve Module 1/labs;
+do not repeat its tour or Relay risk and do not perform Module 4 approval/lifecycle changes.
+Exactly eight slides, ONLY lab on slide 5 after a live slide 4 demonstration, return
+to slide 6; **23 teaching/demo/discussion + 12 practice = 35 total**.
+
+| Current source, reviewed December 1 | Use and boundary |
+|---|---|
+| [Agent registry overview](https://learn.microsoft.com/microsoft-agent-365/admin/agent-registry-overview) | Central inventory/accountability and exact record selection; not runtime/approval or all-agent coverage proof |
+| [Agent details and Data & tools](https://learn.microsoft.com/microsoft-agent-365/admin/agent-details#agent-data-and-tools) | Platform-reported metadata. Full Data & tools access is documented for AI Administrator/Global Administrator, not guaranteed for AI Reader. Empty metadata can be unconfigured, unsupported or unsynced; it is not proof of no access |
+| [Current E3/E5/E7 comparison](https://learn.microsoft.com/copilot/plan/compare-copilot-e3-e5-e7) | E7 includes E5 + Microsoft Copilot + full Entra Suite + Agent 365. E5 already has advanced Defender/Purview protections; Agent 365 is not in base E5. Exact entitlement/product terms still need assessment |
+| [Module 2 source/evidence map](../slides/module-02/sources.md) | Distinguishes official documentation, author-written training intent, prior admin observations and missing live learner proof |
+
+Use standing AI Reader or an authorized **live read-only presenter view**. Missing
+record/tab/access must be reported; stop hands-on or follow the live presenter
+without broadening roles. Prior-run/synthetic examples never count as current live
+learner completion. Say one oral baseline/not yet verified conclusion with observed
+fact, gap and next owner/check; no passport, worksheet or written submission.
+
+The proposed request does not deploy/authorize a pilot or prove a technical control.
+Actual actor, effective grants and runtime success remain unknown unless shown/tested
+later. Usage is not a trace, policy test or measured value; reported protection is not
+a passed control test. Value is inventory/accountability -> visible gap -> next action,
+then deeper Entra control, Purview data and Defender investigation.
+
+The historical `EnforcementUsageCredits` error is from the removed chat path, not a
+current prerequisite. No Copilot Studio/Preview, chat, prompts/model calls, runtime
+expense or purchase is needed. No automatic controls, unlimited runtime, universal
+coverage or measured ROI is claimed. Assess additional runtime costs separately.
+The December 1 admin registry check is recorded in the runbook/handoff; fresh learner completion and timing
+remain unverified in this documentation update.
+
+## Historical baseline source register
+
 **Updated November 21, 2026.** Product behavior comes from Microsoft Learn.
 The Cloud-Architekt Agent Identities chapter is the required security spine in every
 module. A reviewed source does not prove a deployment, entitlement, or reuse permission.
@@ -101,7 +139,7 @@ management, governance, security and business-value lenses in the supplied scree
 | Module | Placement | Scope |
 |---|---|---|
 | 1: See It. Control It. Protect It. | After explaining agent capabilities and least privilege through one support job; teach concrete evidence before naming observability concepts | Check the actual ticket, recorded tool steps and reliability across requests. No Foundry setup, evaluator configuration or external lab |
-| 2: Meet Your Business Agent | Approved-task/result check | Compare an actual answer/action with the expected result and available evidence; use the selected runtime's supported test view, not an assumed Foundry dashboard |
+| 2: Meet Your Business Agent | Proposed-use versus registry-evidence check | Compare intended advice-only use with platform-reported metadata and state missing proof; no runtime test, trace or evaluator is required |
 | 6: Recognize Risky AI Behavior | Quality/safety versus suspicious behavior | A poor answer, an evaluator score and a security detection are different evidence; adversarial testing stays approved and isolated |
 | 7: Investigate and Contain | Runtime/tool evidence in the investigation timeline | Correlate validated traces with identity and data/security evidence; use prepared, labeled evidence where live integration is absent |
 | 8: Prove It and Plan Adoption | Operational readiness and business value | Relate measured usage/performance/cost to an outcome; token counts alone do not establish value or total cost |

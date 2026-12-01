@@ -1,151 +1,168 @@
-# Module 2: Ask the Support Agent for Help
+# Module 2: Meet Your Business Agent
+
+**Technical module name:** Establish the Approved Agent Baseline.
 
 [Open the student lab](https://cyberlorians.github.io/a365-hub/module-02/?view=lab).
 
-**Format:** Your instructor explains and shows the task first. You try it only when
-they say "Your turn." There is **one guided lab**, not four.
+**Format:** Your instructor explains and demonstrates first. Start the **one guided
+lab** on slide 5 only when they say "Your turn." Return to slide 6 afterward.
 
-**The situation:** Pretend your laptop will not start. Ask the same Workshop IT
-Support Agent you saw in Module 1 for help. You do not need a broken laptop.
+**Your job:** Use Agent 365 in the Microsoft 365 admin center to compare a proposed
+business-use boundary with the real registry record for the **same synthetic Workshop
+IT Support Agent** reviewed in Module 1. Say what normal use should be, what the record
+actually shows and what is not yet verified. This is not another registry tour or a
+review of Relay's staged risk.
 
-**Your job:** Ask a question, read the answer, ask for simpler words, and check what
-the answer does and does not prove. **Read only: do not change computer settings,
-run commands, upload files or enter real company information.**
-
-**Live status:** The instructor-account preview test on November 30, 2026 was
-blocked by `EnforcementUsageCredits` (the environment is out of Copilot credits).
-No support answer or citation was verified. The agent remains a private draft.
-Until a real learner chat link is prepared and tested, use the labeled classroom
-example with the instructor. That is a discussion, **not a completed live chat lab**.
+**Read only:** No agent build, chat, prompts, model calls, mail, tickets, device
+changes or configuration edits. Do not block, publish or delete anything. No runtime
+credits, purchase or Copilot Studio access is required for this exercise.
 
 ## Lesson map
 
-The proposed 35-minute class includes the lab; do not add another lab block.
+The proposed **35 minutes includes the lab**: 23 teaching/demo/discussion + 12 practice.
 
 | Lesson | Minutes |
 |---|---:|
-| [Slide 1](https://cyberlorians.github.io/a365-hub/module-02/#slide-1): The same agent, now a conversation | 2 |
-| [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2): What will you do? | 3 |
-| [Slide 3](https://cyberlorians.github.io/a365-hub/module-02/#slide-3): Advice is not an action | 3 |
-| [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4): Watch the instructor first | 5 |
-| [Slide 5](https://cyberlorians.github.io/a365-hub/module-02/#slide-5): Your turn: ask for help | 12 |
-| [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6): Check the answer and its source | 4 |
-| [Slide 7](https://cyberlorians.github.io/a365-hub/module-02/#slide-7): What did we actually prove? | 3 |
-| [Slide 8](https://cyberlorians.github.io/a365-hub/module-02/#slide-8): Useful does not yet mean secure | 3 |
+| [Slide 1](https://cyberlorians.github.io/a365-hub/module-02/#slide-1): Meet your business agent | 2 |
+| [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2): What is this agent allowed to do? | 3 |
+| [Slide 3](https://cyberlorians.github.io/a365-hub/module-02/#slide-3): A request is not proof | 3 |
+| [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4): Watch an Agent 365 review | 5 |
+| [Slide 5](https://cyberlorians.github.io/a365-hub/module-02/#slide-5): Your turn: check the agent | 12 |
+| [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6): State the baseline and its gaps | 4 |
+| [Slide 7](https://cyberlorians.github.io/a365-hub/module-02/#slide-7): Why E7 and Agent 365 matter | 3 |
+| [Slide 8](https://cyberlorians.github.io/a365-hub/module-02/#slide-8): Carry the gaps into Module 3 | 3 |
 
-## Step 1: Remember the agent (2 minutes)
+## Step 1: Meet the same business agent (2 minutes)
 
-**Do:** Follow [Slide 1](https://cyberlorians.github.io/a365-hub/module-02/#slide-1). In Module 1 you looked at the agent's registry record. Now you will
-see whether it can answer a simple support question.
+**Do:** Follow [Slide 1](https://cyberlorians.github.io/a365-hub/module-02/#slide-1). Recall the support agent from Module 1. Now ask a different
+question: does its visible record support a proposed small IT pilot?
 
-**Check:** Looking at a record is not the same as using the agent.
+**Check:** Module 1 introduced the record and evidence types. Module 2 compares those
+facts with an intended use; it does not authorize or deploy the pilot.
 
-**Next:** Stay with the instructor. Do not open a new tool yet.
+**Next:** Listen to the business boundary. Do not open a new product.
 
-## Step 2: Understand your task (3 minutes)
+## Step 2: Understand the proposed boundary (3 minutes)
 
-**Do:** Follow [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2). Imagine a laptop that will not start. You will copy the supplied question,
-read the answer, then ask it to explain the first suggestion more simply.
+**Do:** Follow [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2). The proposed job is Windows startup advice from an approved
+public troubleshooting guide. Ticket creation, email sending and device changes are
+outside the proposed approval.
 
-**Check:** You are asking for advice, not asking anyone to repair your actual laptop.
+**Check:** "Not approved" describes the business request, not a proven technical block.
 
-**Next:** Listen to what the agent can and cannot do.
+**Next:** Separate what is requested from what is evidenced.
 
-## Step 3: Know the limit (3 minutes)
+## Step 3: Know what the record can prove (3 minutes)
 
-**Do:** Follow [Slide 3](https://cyberlorians.github.io/a365-hub/module-02/#slide-3). This agent is set up to use a public Windows troubleshooting source.
-It has no configured ticket-creation tool, mail-sending tool or device-control tool.
+**Do:** Follow [Slide 3](https://cyberlorians.github.io/a365-hub/module-02/#slide-3). Details, Data & tools, Permissions and Activity can supply
+reported facts. Missing fields or tabs are unknown, not proof of no access.
 
-**Check:** An answer about a ticket does not create a real ticket. Configuration
-and instructions are not proof that every technical boundary is enforced.
+**Check:** A listed guide does not prove retrieval. An owner/status does not prove
+approval. Activity is usage, not a full execution trace or policy test.
 
-**Next:** Watch the instructor's demonstration.
+**Next:** Watch the instructor compare the request with the actual record.
 
-## Step 4: Watch before you type (5 minutes)
+## Step 4: Watch an Agent 365 review (5 minutes)
 
-**Do:** Follow [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4). Watch the instructor identify the agent and account, ask the question, read
-the reply and ask the follow-up. If live chat is blocked, they must say so and show
-the **author-written classroom example**, not claim a live response.
+**Do:** Follow [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4). Watch the instructor identify the account and exact support
+record, read the reported metadata and distinguish a fact from a gap.
 
-**Check:** Know whether you saw live output, a labeled example or an error.
+**Check:** Know whether you saw a current live view, a labeled verified prior run or
+an author-written synthetic example. Only a current live learner review counts as
+current learner hands-on completion. A live presenter demonstration is presenter-only.
 
-**Next:** Wait for "Your turn" before starting Lab 1.
+**Next:** Wait for "Your turn" on slide 5.
 
 ## Step 5: Run the one guided lab (12 minutes)
 
-**Do:** Follow [Slide 5](https://cyberlorians.github.io/a365-hub/module-02/#slide-5). Open **only the support-agent chat link your instructor provides** with your
-assigned lab account. If already signed in correctly, do not sign in again.
-The public slide site and the registry record are **not** the agent chat.
-A private/incognito window separates accounts; it does not grant chat access.
-Do not open Copilot Studio as a learner or request maker/admin rights.
+**Do:** Follow [Slide 5](https://cyberlorians.github.io/a365-hub/module-02/#slide-5). Use your assigned Module 1 account and standing **AI Reader**
+access, or follow the instructor's **live read-only demonstration** if visibility is
+blocked. A private/incognito window separates accounts; it does not grant rights.
+If already signed in correctly, continue without signing in again.
 
-1. Check the agent name and your assigned account.
-2. Copy the first question below into the chat and submit it once.
-3. Read the reply. Does it address a laptop that will not start?
-4. Copy the follow-up into the **same conversation** and read its reply.
-5. If a source link is shown, open it and check the title and whether it supports
-   the advice. A source link is also called a **citation**. If none appears, say
-   "No source shown"; do not invent one.
-6. Tell the instructor one thing you observed and one thing you cannot verify.
-   Return to the lesson using the final lab button.
-
-First question:
+**Proposed training request (snippet 5.1):** This author-written allowed-use boundary
+is for comparison, not a live task, deployed pilot or proven technical control.
 
 ```text
-My laptop will not start. What are three simple things I can check?
+Help a small IT pilot answer Windows startup questions using the approved public troubleshooting guide. No ticket creation, email sending or device changes are approved.
 ```
 
-Follow-up:
+1. **Open the correct account and registry.** Open
+   https://admin.microsoft.com/#/agents/all?search=Workshop%20IT%20Support .
+   Confirm the assigned account. Use **Total agents > search Workshop IT Support >
+   press Enter**, then open the exact **Workshop IT Support Agent** record. Ask the
+   instructor to resolve an ambiguous name; do not choose Relay or change records.
+2. **Read the proposed request above.** Say what is allowed and what is not approved.
+   Do not submit the text as a prompt or claim it has been technically enforced.
+3. **Inspect Details.** Read the owner, platform and status actually shown. Compare
+   accountability with the pilot request. A missing owner is an ownership gap;
+   a platform or lifecycle label is not runtime or approval proof.
+4. **Compare Data & tools and Permissions with the request.** Read only what is
+   reported. Does a visible source match the intended public guide? Are reported
+   tools/permissions consistent with advice-only use, or do they raise a question?
+   An absent list, empty panel or hidden tab means **unknown**, not "no access."
+   Full Data & tools documentation guarantees AI Administrator/Global Administrator
+   access, not complete AI Reader visibility. Do not request broader roles.
+5. **Inspect Activity; optionally inspect the reported Security list.** Note actual
+   usage or its absence and any protections actually reported. Do not reopen Relay's
+   staged risk exercise. Usage is not an execution trace; a protection listing is
+   not a passed policy test or measured business value.
+6. **Give one short oral conclusion and return to slide 6.** Say "baseline" or
+   "not yet verified," one observed fact, one gap and the next responsible owner/check.
+   The business baseline is intended advice-only use, not proven enforcement.
+   Actual actor, effective grants and runtime success remain unknown unless separately
+   shown or tested later. No passport, worksheet or written submission is required.
 
-```text
-Explain your first suggestion in simpler words.
-```
+**Check:** You compared the proposed request with current live registry facts and
+stated the limits honestly. If the record, tab or access is missing, report exactly
+what is missing, stop hands-on or follow the presenter's live read-only view, and
+describe that mode accurately. Prior-run/synthetic examples are not current completion.
 
-**Check:** You received and reviewed both replies, checked a source if one was
-shown, and can describe what you actually saw. If access, credits or an answer
-failed, report the exact error and stop. No chat link means follow the instructor's
-labeled example; do not report live completion.
+**Next:** Return to slide 6, not another lab or product.
 
-**Next:** Discuss the answer together. Do not perform the suggested repairs.
+## Step 6: State the baseline and its gaps (4 minutes)
 
-## Step 6: Check the answer (4 minutes)
+**Do:** Follow [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6). Discuss intended normal use, one observed fact, the missing
+proof and who should check next. A short private note is optional.
 
-**Do:** Follow [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6). Discuss whether the answer fits the question, is easy to understand and
-has a relevant source. Missing or irrelevant sources are findings, not passes.
+**Check:** This proposed classroom baseline is not owner approval;
+this class does not grant approval or prove a technical restriction. A valid conclusion
+can be "Not yet verified; the source is reported, but effective grants need checking
+by the identity administrator." Use that wording only if the source was actually shown.
 
-**Check:** A configured source is not proof that this reply used it. A link alone
-does not prove every sentence is supported.
+**Next:** Connect the visible gap to Agent 365's value.
 
-**Next:** Separate what you observed from what remains unknown.
+## Step 7: Explain the E7 and Agent 365 connection (3 minutes)
 
-## Step 7: Say what you know (3 minutes)
+**Do:** Follow [Slide 7](https://cyberlorians.github.io/a365-hub/module-02/#slide-7). One inventory/accountability view helps turn visible metadata
+and gaps into an accountable next action. E7 includes E5, Microsoft Copilot, the full
+Microsoft Entra Suite and Microsoft Agent 365. Base E5 already has advanced Defender
+and Purview protections; Agent 365 is not included in base E5.
 
-**Do:** Follow [Slide 7](https://cyberlorians.github.io/a365-hub/module-02/#slide-7). Say one fact, one gap and who should check the gap. A short private note is
-optional; there is no passport form or written submission.
+**Check:** A license does not configure controls or prove coverage, runtime success
+or savings. Exact entitlements and additional runtime costs need separate assessment;
+this read-only exercise requires no runtime expense.
 
-**Check:** "It replied" is not "it fixed the laptop." The support-agent owner should
-check an unsupported answer; the lab administrator should check blocked chat access.
-Bring the question about actual access into Module 3.
+**Next:** Name the next identity question.
 
-**Next:** Finish with the security question.
+## Step 8: Carry the gaps forward (3 minutes)
 
-## Step 8: Carry the question forward (3 minutes)
+**Do:** Follow [Slide 8](https://cyberlorians.github.io/a365-hub/module-02/#slide-8). Bring one unresolved actor/grant question to Module 3.
+Module 4 handles approval and lifecycle changes; Module 5 data, Module 6 risk,
+Module 7 investigation and Module 8 adoption.
 
-**Do:** Follow [Slide 8](https://cyberlorians.github.io/a365-hub/module-02/#slide-8). Discuss: "If we wanted this agent to create a support ticket next, what
-tool, permission and evidence would we need?" Do not add a tool in this class.
+**Check:** Do not change access, approve the pilot or test a tool now.
 
-**Check:** Useful advice does not prove safe permissions, a repaired device,
-complete tracing or tested security controls.
-
-**Next:** Return to the lesson. At the end of class, close only your own lab chat;
-do not delete or change the shared agent.
+**Next:** Close only your own browser/session when instructed. Do not delete the
+shared agent or alter any shared configuration.
 
 ## If something does not work
 
-Tell the instructor the exact problem. Do not keep resending, approve unexpected
-permissions, switch to a personal/admin account or disable security settings.
-For `EnforcementUsageCredits`, an authorized administrator must resolve capacity;
-there is no learner fix. A labeled example keeps the discussion moving, not the
-live-lab completion record.
+Report the exact sign-in, missing record/tab or visibility problem. Do not use a
+personal/admin account, bypass security, grant roles or change configuration.
+The instructor can show an authorized live read-only view; keep learner access
+unverified if it was not demonstrated.
 
-The [old mail exercise](module-02-mail-reference.md) is historical reference only.
+The [old mail exercise](module-02-mail-reference.md) and the earlier two-prompt
+conversation design are superseded. The historical `EnforcementUsageCredits`
+error belonged to the removed chat path, not this registry exercise or a class prerequisite.

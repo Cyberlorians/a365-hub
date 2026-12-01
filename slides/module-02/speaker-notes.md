@@ -1,64 +1,89 @@
 # Module 2 speaker notes
 
-Use the separate [instructor deck](https://cyberlorians.github.io/a365-hub/module-02/instructor/).
-Keep the completed Module 1 structure. Continue with the same support agent.
+Technical name: **Establish the Approved Agent Baseline**.
+Customer-facing title: **Meet Your Business Agent**.
+Use the [separate instructor deck](https://cyberlorians.github.io/a365-hub/module-02/instructor/).
+Keep Module 1 and its labs intact. Same synthetic support agent, not another Relay review.
 
-## Slide 1 - The same agent, now a conversation
+## Slide 1 - Meet your business agent (2 min)
 
-**2 minutes.** "We saw its record. Now we ask whether its answer is useful."
-Declare live chat or labeled content walkthrough. On November 30 the instructor's
-Preview and exact learner question returned `EnforcementUsageCredits`; no answer or
-citation was verified. Do not claim student access because an owner can open the maker.
+"Module 1 helped us see the record. Now we compare it with a business request."
+Explain the new outcome: intended normal use, observed fact, missing proof and next
+accountable check. Not another portal tour, live conversation or approval meeting.
+Declare learner read-only or authorized live presenter mode. Do not claim fresh
+learner/timing validation from prior admin observations or content publication.
 
-## Slide 2 - What will you do?
+## Slide 2 - What is this agent allowed to do? (3)
 
-**3 minutes.** "Just listen. Later you will copy these two questions."
-Read the pretend laptop situation, first question and simpler-words follow-up.
-Define the learner task before security concepts. Explain there is one lab after
-the demonstration, not four separate tasks. No broken laptop or invented prompt needed.
+"The proposed pilot would answer Windows startup questions from an approved public
+guide. It is not approved to create tickets, send email or change devices."
+This is the author's proposed training boundary, not proven policy or an authorization
+to deploy. The exact request appears in learner Step 5, snippet 5.1; do not ask learners
+to type a laptop question. They listen now and compare evidence in the one later lab.
 
-## Slide 3 - Advice is not an action
+## Slide 3 - A request is not proof (3)
 
-**3 minutes.** "An answer tells you something; a tool can change something."
-The real agent's Build view showed one Ready public source and no configured action
-tools. Do not generalize that to no harness capabilities or complete isolation.
-Module 1's ticket examples are future teaching stories. No ticket tool is deployed.
-Students read only; no repairs, settings changes, commands, uploads or real company data.
+Use three plain labels: intended use, observed fact, missing proof.
+"Not approved is not the same as technically blocked."
+An owner gives accountability, not authorization. Reported knowledge/tools and
+Permissions are useful metadata, not necessarily every effective grant or runtime path.
+Empty/hidden fields can reflect unsupported metadata, sync or visibility gaps.
+Do not conclude the agent has no identity/access. Actual actor and execution success
+stay unknown unless separately shown or tested in later work.
 
-## Slide 4 - Watch the instructor first
+## Slide 4 - Watch an Agent 365 review (5)
 
-**5 minutes.** Show the same agent and account; run the two exact questions if
-preflight has passed. Read real output and inspect actual citations if present.
-If blocked, say "This is an author-written classroom example, not a live answer."
-Use the clearly labeled wording illustration on the slide. It contains no retrieved
-source and must not be presented as a verified response. Students watch, not type.
+Demonstrate live in the Microsoft 365 admin center with the correct account. Open
+Total agents, search Workshop IT Support, press Enter, select the exact support
+record. Compare owner/platform/status, reported Data & tools/Permissions and Activity
+with the request; Security list is optional. Do not click action/configuration controls.
+Say what is actually shown, one gap and who checks next.
 
-## Slide 5 - Your turn: ask for help
+Explain that Data & tools is platform-reported metadata. Official full access is
+documented for AI Administrator/Global Administrator, not guaranteed for AI Reader.
+Do not elevate learners. Usage is not an execution trace; reported protection is not
+a policy test or measured value. Prior/synthetic views must be labeled and cannot
+stand in for current live learner completion. No review of Relay's staged risk.
 
-**12 minutes.** Launch Lab 1, the only guided lab. Use the private event chat link
-only after fresh-learner channel/sharing tests pass. Never provide the maker Preview
-link or grant maker/admin access to fix chat. Account already correct? Continue.
-Coach the six steps: open, ask, read, ask again, check source, explain/return.
-If blocked, record the error and use discussion mode without awarding live completion.
+## Slide 5 - Your turn: check the agent (12, includes the ONLY lab)
 
-## Slide 6 - Check the answer and its source
+Launch the six-step lab only now: account/registry; proposed request; Details;
+Data & tools/Permissions; Activity/optional Security list; oral conclusion/return.
+Keep learners inside the Agent 365 registry with assigned standing AI Reader.
+Incognito separates accounts, not permissions. Correct account already open? Continue.
+If the exact record/tab/access is missing, report that finding and stop hands-on or
+follow the authorized presenter's live read-only view. Keep learner access unverified.
+No role changes, bypasses, chat, prompts, model calls or configuration edits.
+Return to slide 6; no second lab and no required written submission.
 
-**4 minutes.** Ask whether it fits the question, is clear and has support.
-Define citation, then inspect relevance, not just whether a link opens.
-A configured source does not prove retrieval for this reply. No source shown
-stays missing. Do not attach a convenient Windows link as fabricated provenance.
+## Slide 6 - State the baseline and its gaps (4)
 
-## Slide 7 - What did we actually prove?
+Ask for one short oral statement: "Baseline/not yet verified; I observed [fact];
+[gap] needs [next owner/check]." Brackets are speaking cues, not required form fields.
+Use conditional examples only: if a source was reported, it supports the intended
+advice boundary, not proof it was used or cannot be bypassed.
+The agent owner checks purpose/source/accountability; the identity administrator
+checks actual actor and grants in Module 3. Do not approve the pilot or perform
+Module 4's access/lifecycle decisions here. Notes are optional, not a passport.
 
-**3 minutes.** Collect a fact, gap and accountable next check orally. No passport.
-The agent owner checks answer quality; the lab admin checks capacity/access.
-Keep source/time and current/prior/example/missing labels in your private test record.
-A chat result is not a full trace or proof of policy enforcement. Blocked means blocked.
+## Slide 7 - Why E7 and Agent 365 matter (3)
 
-## Slide 8 - Useful does not yet mean secure
+"We turned a visible fact or gap into an accountable next action in one inventory view."
+Connect that practical value to E7: E5 + Microsoft Copilot + full Microsoft Entra
+Suite + Microsoft Agent 365. E5 already supplies advanced Defender/Purview protections;
+Agent 365 is not included in base E5. Cite the current official comparison in sources.
+Then connect the later Entra control, Purview data and Defender investigation work.
+Do not promise automatic configuration, universal coverage, unlimited runtime credits,
+all protections E7-only or measured savings. Assess exact entitlements and extra
+runtime costs separately. This read-only lab needs no runtime expense or purchase.
 
-**3 minutes.** "What would change if it could create a real ticket?"
-Expected: an approved tool, permission scope and actual ticket/result evidence.
-Module 3 investigates identity and authority; do not add a tool or claim security
-tests here. Total 35 minutes including one 12-minute lab, not extra practice time.
-Fresh-learner access and independent timed rehearsal are still release gates.
+## Slide 8 - Carry the gaps into Module 3 (3)
+
+"Who actually acts, and what grants can that identity use?" Keep the unresolved
+question explicit rather than filling it from a platform label. Module 3 traces
+identity/grants; 4 approval/lifecycle; 5 data; 6 risk; 7 investigation; 8 adoption.
+Close only event-owned sessions, not shared agents.
+
+Total **23 teaching/demo/discussion + 12 guided practice = 35 minutes**, not additive.
+Independent timing and fresh AI Reader checks remain gates. The historical credit
+error belonged to the superseded chat path, not today's Agent 365 exercise.
