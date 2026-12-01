@@ -34,9 +34,10 @@ No passport, worksheet or mandatory written submission.
 ## What this documentation update establishes
 
 The learner/admin guides, Module 2 Markdown slide package and active planning/grounding
-overrides describe the registry route. Local build/browser validation passed as
-recorded below. **Publication: verification/deployment pending.** Local validation
-does not establish fresh learner completion, timed rehearsal or deployed public pages.
+overrides describe the registry route. Local build/browser validation and public
+deployment verification passed as recorded below. **Publication: published/verified
+as of December 1, 2026.** This does not establish fresh learner AI Reader completion,
+independent timed rehearsal or tested tenant/runtime controls.
 
 No code/HTML, tenant configuration, agent publishing/sharing, grants, consent or billing
 was changed by this documentation work. The user's unrelated full-day agenda changes
@@ -92,9 +93,9 @@ The December 1 read-only admin check also verified Module 1 Relay **Security > R
 4. Independently rehearse the Module 1-to-2 transition, exactly eight slides, six lab
    actions and return to slide 6 within 35 minutes. Fresh learner completion/timing
    remain unverified here; existing Module 1 live-visibility/rehearsal gates also remain.
-5. Complete deployment and public teaching/lab/instructor-page verification against
-   the locally validated source. Publication is not tenant-agent authorization
-   or proof of a hands-on-ready full eight-module workshop.
+
+Deployment and public-page verification passed as recorded below. Publication is
+not tenant-agent authorization or proof of a hands-on-ready full eight-module workshop.
 
 Missing/hidden metadata means unknown, not no access. Usage is not an execution trace,
 policy test or measured value. Reported protection is not a passed test. Actual actor,
@@ -125,9 +126,24 @@ runtime costs require separate assessment; no runtime expense is needed for this
 - Exact Module 1 comparison to HEAD found **15 of 17 teaching sections byte-identical**;
   only slide 7's capability clarification and slide 17's handoff changed.
 
-**Publication: verification/deployment pending.** These are local package/navigation
-results, not fresh learner AI Reader proof, a passed timed rehearsal or an
-eight-module hands-on-readiness claim.
+### Published content and public verification - December 1, 2026
+
+**Publication: published/verified.** As of this verification, course-content commit
+`2918425009c1fb782f98c43c2042bf1675b7e59b` is on `origin/main`.
+[Actions run 46688947921](https://github.com/Cyberlorians/a365-hub/actions/runs/46688947921)
+succeeded: automation, Bicep, build/regression and Pages. An initial artifact-index
+lookup failure was recovered by retrying the failed job.
+
+The public shared-browser actual-click flow passed: Module 1 slide 17 Continue ->
+Module 2 slides 1-5 -> Start Lab 1 -> all six steps with the supplied proposed request
+-> return to slide 6, **State the baseline and its gaps** -> E7 slide 7 ->
+Module 3 handoff on slide 8. The Module 2 instructor's **20 screens** and read-only
+preparation were confirmed, with zero page JavaScript errors.
+
+This records the verified course-content commit, not a future documentation commit.
+Publication and browser navigation do **not** prove fresh learner AI Reader access,
+independent timed rehearsal, tenant/runtime control enforcement or eight-module
+hands-on readiness. Those learner/timing gates remain unproven.
 
 From the root, the maintainer runs:
 
