@@ -40,17 +40,18 @@ approved job/source boundary into actual identity/access; Module 4 approval/life
 ## What this documentation update establishes
 
 The learner/admin guides, Module 2 Markdown slide package and active planning/grounding
-overrides implement the sharpened operator/source-boundary story. **New content
-implementation: pending final browser/deployment verification by the parent.**
+overrides implement the sharpened operator/source-boundary story. **Sharpening:
+published and tested December 1, 2026**, including the public browser/deployment
+verification recorded below.
 The prior release's dated validation/publication evidence below is retained as history,
-not proof that this sharpened content is deployed. Fresh learner AI Reader completion,
+separate from the sharpened release. Fresh learner AI Reader authorization/completion,
 independent timed rehearsal and tested tenant/runtime controls remain unverified.
 
 The parent reports HTML/JS implementation of the eight agreed titles and preservation
 of all six lab keys in the revised order: `s1-purpose`, `s1-open`, `s1-boundary`,
 `s1-evidence`, `s1-owner`, `s1-return` (job -> Data & tools -> source comparison ->
-needed check -> owner -> handoff). This is an implementation report, not final
-browser/deployment verification.
+needed check -> owner -> handoff). The public actual-click lab flow verified this
+order and the return to slide 6, as recorded below.
 
 The authored slide 2 user line is "My Windows laptop will not start. What should I
 check first?" Expected helpful reply: "Make sure the power cable is connected. If it
@@ -139,8 +140,9 @@ are included in this sanitized record.
    actions and return to slide 6 within 35 minutes. Fresh learner completion/timing
    remain unverified here; existing Module 1 live-visibility/rehearsal gates also remain.
 
-Final sharpened-content browser/deployment verification remains the parent's gate.
-The prior release's verification passed as dated below. Publication is
+Sharpened-content browser/deployment verification passed as recorded below.
+Fresh AI Reader authorization and independent 35-minute timing remain unverified.
+Publication is
 not tenant-agent authorization or proof of a hands-on-ready full eight-module workshop.
 
 Missing/hidden metadata means unknown, not no access. Usage is not an execution trace,
@@ -160,6 +162,64 @@ and Defender work. No automatic control configuration, universal agent coverage,
 unlimited credits or measured ROI is claimed. Exact entitlements and additional
 runtime costs require separate assessment; no runtime expense is needed for this lab.
 Later measure helpful answers, time per request and cost; none was measured here.
+
+## Sharpened release publication and verification - December 1, 2026
+
+**Published and tested.** Sharpened content commit
+`30db1b5a45b09f468af3efb31263e6c4648461be` is publicly deployed through follow-up
+deployment repair commit `1e68a1e9da27b837c6d8da49165c31c4333d8d33`.
+[Actions run 46709296975](https://github.com/Cyberlorians/a365-hub/actions/runs/46709296975)
+succeeded on the repaired workflow's first attempt. Automation, Bicep compilation
+and build/check jobs were green.
+
+Two content-release deployment attempts in
+[run 46708655596](https://github.com/Cyberlorians/a365-hub/actions/runs/46708655596)
+encountered artifact-index lag. The repair adds a bounded artifact-metadata
+availability check before deployment: up to **12 checks at 5-second intervals**,
+explicit failure if metadata remains unavailable, and read-only Actions metadata
+permission. Actual Bash syntax and a positive real-metadata case were validated.
+A mocked missing-metadata case failed after exactly 12 checks; API errors failed
+immediately. This is deployment recovery, not a tenant-agent/runtime change.
+
+### Public shared-browser verification
+
+The parent completed the actual-click flow on December 1:
+
+- Module 1 slide 17 **Continue** opened Module 2. The useful authored support example,
+  owner/builder/operator distinction and source-boundary case were present.
+- Slide 5 actually launched **Check one source boundary**. **Next** traversed
+  `s1-purpose` -> `s1-open` -> `s1-boundary` -> `s1-evidence` -> `s1-owner` ->
+  `s1-return`, preserving all six keys in the agreed order.
+- The final lab link actually returned to slide 6, with data-title **Explain the gap
+  and next step** and visible heading **Leave the owner a clear next check.**
+- E7 on slide 7 and the Module 3 handoff on slide 8 were verified. The Module 2
+  instructor deck had **20 screens** and no required learner copying or submission.
+- All six public routes returned **HTTP 200**, with the expected screen counts
+  below and no page JavaScript errors.
+
+| Public route | Expected screens |
+|---|---:|
+| [Module 1 teaching](https://cyberlorians.github.io/a365-hub/#slide-1) | 17 |
+| [Module 1 labs](https://cyberlorians.github.io/a365-hub/?view=lab) | 11 |
+| [Module 1 instructor](https://cyberlorians.github.io/a365-hub/instructor/) | 42 |
+| [Module 2 teaching](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | 8 |
+| [Module 2 lab](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | 7 |
+| [Module 2 instructor](https://cyberlorians.github.io/a365-hub/module-02/instructor/) | 20 |
+
+### Local validation and remaining boundaries
+
+The parent recorded **105 responsive checks** passing and build/check passing against
+the exact staged **20-file tree**. Rendered Module 1 teaching and instructor outputs
+were byte-identical to the earlier baseline. Original supplied source decks were
+untouched and unpublished.
+
+The approximately 12:50 EST shared-administrator metadata recheck remains as recorded
+above: windows-client, Public sites and search_public_web were reconfirmed, but the
+full URL was not freshly reverified. No tenant/runtime writes were performed.
+Content publication, navigation and administrator visibility do **not** establish fresh
+learner AI Reader authorization/completion, independent 35-minute timing, guide-only
+enforcement, successful runtime or measured savings. Those gates remain unverified.
+Modules 3-8 remain planned, not complete teaching packages.
 
 ## Prior release build and publication evidence (dated history)
 
