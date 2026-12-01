@@ -1,6 +1,6 @@
 # Status and handoff
 
-Updated December 1, 2026 for the approved Module 1-to-2 correction.
+Updated December 1, 2026 for the Module 2 operator/source-boundary sharpening.
 
 ## Current route
 
@@ -14,30 +14,55 @@ three labs and six-step registry review. Preserve those labs and the separate Re
 staged-risk exercise; do not review Relay again in Module 2.
 
 Module 2's technical name remains **Establish the Approved Agent Baseline**.
-Its distinct task is to compare a proposed business-use boundary with real Agent 365
-registry evidence for the same synthetic Workshop IT Support Agent. It is not another
+Its distinct task is to act as an operator: match a useful support job to its source/
+tool boundary and assign an actionable next check for the same synthetic Workshop
+IT Support Agent. It is not another
 portal tour, runtime test or Module 4 approval/lifecycle exercise.
 
-Exactly eight slides: Meet your business agent; What is this agent allowed to do?;
-A request is not proof; Watch an Agent 365 review; Your turn: check the agent;
-State the baseline and its gaps; Why E7 and Agent 365 matter; Carry the gaps into Module 3.
+Exactly eight slides: Meet your business agent (2); Watch a normal support task (4);
+Your job: check the fit (3); Find the gap that matters (5); Your turn: check one source
+boundary (12); Explain the gap and next step (3); Why E7 and Agent 365 matter (3);
+Carry the gaps into Module 3 (3).
 **23 teaching/demo/discussion + 12 guided practice = 35 minutes**, not additive.
-Slide 4 demonstrates; slide 5 contains the ONLY six-step lab; return to slide 6.
+Slide 2 shows **AUTHORED WORKED EXAMPLE**, read by the instructor; slide 4 is a focused
+live Data & tools comparison. Slide 5 contains the ONLY six-step lab, **Check one
+source boundary**; return to slide 6.
 
 The author-written request proposes Windows startup advice from an approved public
 guide, with no ticket/email/device changes approved. It is not a deployed/authorized
-pilot or proven technical restriction. Learners compare Details, reported Data &
-tools/Permissions and Activity, optionally the reported Security list, then give one
-oral "baseline/not yet verified" conclusion with observed fact, gap and next owner/check.
-No passport, worksheet or mandatory written submission.
+pilot or proven technical restriction. Six actions: read supplied job/limits; same
+record/Data & tools; compare actual knowledge/tool boundary; concrete follow-up;
+Details > Owner/team to receive it; oral **Job + Saw + Need + Next owner/check**.
+No mandatory Activity/Permissions/Security detours, passport, worksheet, quiz or submission.
+Owner is not necessarily builder or actual actor. Module 3 carries the same proposed
+approved job/source boundary into actual identity/access; Module 4 approval/lifecycle later.
 
 ## What this documentation update establishes
 
 The learner/admin guides, Module 2 Markdown slide package and active planning/grounding
-overrides describe the registry route. Local build/browser validation and public
-deployment verification passed as recorded below. **Publication: published/verified
-as of December 1, 2026.** This does not establish fresh learner AI Reader completion,
-independent timed rehearsal or tested tenant/runtime controls.
+overrides implement the sharpened operator/source-boundary story. **New content
+implementation: pending final browser/deployment verification by the parent.**
+The prior release's dated validation/publication evidence below is retained as history,
+not proof that this sharpened content is deployed. Fresh learner AI Reader completion,
+independent timed rehearsal and tested tenant/runtime controls remain unverified.
+
+The parent reports HTML/JS implementation of the eight agreed titles and preservation
+of all six lab keys in the revised order: `s1-purpose`, `s1-open`, `s1-boundary`,
+`s1-evidence`, `s1-owner`, `s1-return` (job -> Data & tools -> source comparison ->
+needed check -> owner -> handoff). This is an implementation report, not final
+browser/deployment verification.
+
+The authored slide 2 user line is "My Windows laptop will not start. What should I
+check first?" Expected helpful reply: "Make sure the power cable is connected. If it
+still will not start, contact IT support." Not a live agent answer, recording,
+retrieval result or tenant evidence. Instructor reads it; learners do not type/chat/test.
+It illustrates proposed usefulness (quick, safe first step); no successful runtime
+or measured savings is claimed.
+
+Reference-only supplied accelerator grounding: **02. Observability.pptx**, slides
+5-6, 21-25 and 54; **01. Kickoff.pptx**, slides 15-20; **08. Closeout.pptx**, slides 9-10.
+Borrow presenter-led L200 roles, operator decisions, outcomes and staged adoption,
+not text/artwork/whole slides or every portal/builder setup. Originals are not redistributed.
 
 No code/HTML, tenant configuration, agent publishing/sharing, grants, consent or billing
 was changed by this documentation work. The user's unrelated full-day agenda changes
@@ -66,17 +91,37 @@ edits or model calls. Details reported **Draft**, a listed owner (name omitted),
 from Microsoft Entra ID"**.
 
 This is the actual reported tab state, not proof of no effective/runtime access.
-The reported public-web tool means **the proposed approved-guide-only restriction
-is not verified**. The blank ID is not a no-identity/no-access finding.
+A listed guide does not establish guide-only enforcement. The reported public-web
+tool raises **"What restricts web search?"**, not proof of an outside search or policy
+violation. Owner/builder should verify supported configuration and arrange a scoped
+test before the pilot; instructions alone are not verified enforcement.
+If no fresh presenter view is available, label these **December 1 prior admin
+observations**, not current learner evidence. Other fields can legitimately differ;
+use actual facts, never fabricate a tool, screenshot or transcript.
+The blank ID is not a no-identity/no-access finding.
 Activity > Past 30 days showed **No data** for **Active users**, **Sessions**,
 **Exceptions** and **Agent run-time**, with **Not enough data** for graphs.
 Details showed **Last used: November 30**; that does not prove a successful task
 and must not override the historical Preview failure. Fresh learner AI Reader and
 timing are untested.
 This sanitized admin evidence is not a prescriptive student answer key. A precise
-timestamp/time zone was not supplied; retain those privately when recorded.
+timestamp/time zone was not supplied for that earlier check; retain those privately
+when recorded.
 
 The December 1 read-only admin check also verified Module 1 Relay **Security > Risk details: High / The agent is compromised.**; no writes occurred and fresh learner visibility remains unverified.
+
+### Fresh administrator recheck - December 1, approximately 12:50 EST (UTC-05:00)
+
+The parent reloaded the shared administrator Agent 365 support record and reopened
+**Data & tools**. Sanitized presence checks confirmed **windows-client**,
+**Public sites** and **search_public_web** again; no tenant writes occurred.
+The full source URL was not present in the panel's `innerText`.
+https://learn.microsoft.com/troubleshoot/windows-client therefore remains an
+**earlier December 1 verified fact**, not a freshly reverified URL. The recheck did
+not refresh earlier Details, Permissions or Activity observations or establish
+guide-only enforcement, retrieval, successful runtime or learner completion.
+Fresh AI Reader visibility remains untested. No personal names or tenant identifiers
+are included in this sanitized record.
 
 ## Remaining live-delivery gates
 
@@ -94,7 +139,8 @@ The December 1 read-only admin check also verified Module 1 Relay **Security > R
    actions and return to slide 6 within 35 minutes. Fresh learner completion/timing
    remain unverified here; existing Module 1 live-visibility/rehearsal gates also remain.
 
-Deployment and public-page verification passed as recorded below. Publication is
+Final sharpened-content browser/deployment verification remains the parent's gate.
+The prior release's verification passed as dated below. Publication is
 not tenant-agent authorization or proof of a hands-on-ready full eight-module workshop.
 
 Missing/hidden metadata means unknown, not no access. Usage is not an execution trace,
@@ -108,13 +154,14 @@ later. Module 3 traces identity/grants; 4 approval/lifecycle; 5 data; 6 risk;
 The [official comparison](https://learn.microsoft.com/copilot/plan/compare-copilot-e3-e5-e7)
 states that E7 includes E5 + Microsoft Copilot + full Microsoft Entra Suite +
 Microsoft Agent 365. E5 already has advanced Defender/Purview protections; Agent 365
-is not included in base E5. Show value through one inventory/accountability view,
-visible metadata/gaps and the next accountable action, then deeper Entra, Purview
+is not included in base E5. Show **Observe, Govern, Secure** as find record -> owned
+gap -> next control check, then deeper Entra, Purview
 and Defender work. No automatic control configuration, universal agent coverage,
 unlimited credits or measured ROI is claimed. Exact entitlements and additional
 runtime costs require separate assessment; no runtime expense is needed for this lab.
+Later measure helpful answers, time per request and cost; none was measured here.
 
-## Build and publication handoff
+## Prior release build and publication evidence (dated history)
 
 ### Local validation - December 1, 2026
 
@@ -128,7 +175,7 @@ runtime costs require separate assessment; no runtime expense is needed for this
 
 ### Published content and public verification - December 1, 2026
 
-**Publication: published/verified.** As of this verification, course-content commit
+**Prior release publication: published/verified.** As of this verification, course-content commit
 `2918425009c1fb782f98c43c2042bf1675b7e59b` is on `origin/main`.
 [Actions run 46688947921](https://github.com/Cyberlorians/a365-hub/actions/runs/46688947921)
 succeeded: automation, Bicep, build/regression and Pages. An initial artifact-index

@@ -3,8 +3,9 @@
 **Current delivery decision - December 1, 2026:** instructor-led workshop with
 guided hands-on labs. Module 1 is the completed teaching reference; Module 2 follows
 its student slides, numbered lab and separate instructor-deck pattern. Preserve
-Module 1 and its labs. Module 2 now compares a proposed business-use boundary with
-real Agent 365 registry evidence, not a chat/build or another Module 1 portal tour.
+Module 1 and its labs. Module 2 now puts learners in the operator role: match a useful
+support job to its source/tool boundary and assign an owned next check, not a chat/
+build or another Module 1 portal tour.
 Both earlier mail and two-prompt support conversation designs are superseded. See the
 [current grounding guide](README.md) and [Module 2 package](../slides/module-02/README.md).
 The dated outline and alignment assessments below are retained as history, not a
@@ -49,33 +50,66 @@ agent does, who owns it, what it can access, and where evidence should appear.
 ### 2. Meet Your Business Agent
 
 **Current approved correction:** Technical name **Establish the Approved Agent
-Baseline**. Compare a proposed small IT pilot's Windows startup-advice boundary with
-the registry evidence for the same synthetic Workshop IT Support Agent. The request
+Baseline**. Act as an operator matching a useful Windows startup-advice job to actual
+knowledge/tools for the same synthetic Workshop IT Support Agent. The request
 uses the approved public troubleshooting guide and does not approve ticket creation,
 email sending or device changes. It is author-written training intent, not an
 authorized/deployed pilot or proven technical control.
 
-Watch the instructor's Agent 365 review on slide 4, then do the ONLY six-step guided
-lab on slide 5: account/registry, proposed request, Details, reported Data & tools/
-Permissions, Activity/optional Security list, oral conclusion. Return to slide 6.
+Slide 2 shows **AUTHORED WORKED EXAMPLE**: user "My Windows laptop will not start.
+What should I check first?"; expected helpful reply "Make sure the power cable is
+connected. If it still will not start, contact IT support." Instructor reads it;
+learners do not type/chat/test. Not a live agent answer, recording, retrieval result
+or tenant evidence. Proposed usefulness is a quick, safe first step, not runtime proof.
+User wants help; builder connects sources/tools; operator checks fit with the
+owner-confirmed job. Supplied training intent awaits that confirmation.
+
+Watch the focused live Data & tools comparison on slide 4: same agent and owner,
+actual knowledge/tools against guide-only boundary. Then do the ONLY six-step lab,
+**Check one source boundary**, on slide 5: supplied job/limits; same record/Data &
+tools; actual knowledge/tool comparison; concrete follow-up; Details > Owner/team;
+oral handoff. No mandatory Activity/Permissions/Security tour. Return to slide 6.
 Exactly eight slides; **23 teaching/demo/discussion + 12 practice = 35 minutes**.
 No Copilot Studio/Preview, chat, prompts/model calls, runtime expense, purchase or edits.
 
-**Takeaway:** One oral "baseline/not yet verified" conclusion, observed fact, gap and
-next responsible owner/check. No passport, worksheet or mandatory written submission.
+Eight lessons: Meet your business agent (2); Watch a normal support task (4); Your job:
+check the fit (3); Find the gap that matters (5); Your turn: check one source boundary
+(12); Explain the gap and next step (3); Why E7 and Agent 365 matter (3); Carry the gaps
+into Module 3 (3).
+
+If no fresh presenter view, label **December 1 prior admin observation**: Public sites;
+https://learn.microsoft.com/troubleshoot/windows-client; search_public_web. Not current
+learner evidence. Listing a guide does not establish guide-only enforcement; a
+public-web tool raises a question, not proof of outside searching or policy violation.
+Ask owner/builder to verify supported configuration and arrange a scoped test before
+the pilot; do not assume instructions enforce it. Owner receives the follow-up, not
+necessarily builds or acts. Other fields may differ; use actual facts, never invented
+tools, screenshots or transcripts.
+
+**Takeaway:** One actionable oral **Job + Saw + Need + Next owner/check** handoff.
+No passport, worksheet, quiz or submission.
 Missing metadata is unknown, not no access. Actual actor/grants/runtime success remain
-unverified unless shown/tested later. Module 3 traces identity/grants; Module 4 handles
+unverified unless shown/tested later. Carry the same proposed approved job/source
+boundary into Module 3 actual identity/access; Module 4 handles
 actual approval/lifecycle changes. Do not repeat Relay risk.
 
 Use standing AI Reader or an authorized live read-only presenter. Full Data & tools
 visibility is not guaranteed for AI Reader; no broader roles or bypasses. Label
 prior/synthetic examples and never count them as current live learner completion.
-Fresh learner completion/timing and revised public-page verification remain gates.
+Fresh learner completion/timing remain unverified. Final sharpened-content browser/
+deployment verification is pending with the parent; prior release evidence is history.
 
 E7 includes E5 + Microsoft Copilot + full Entra Suite + Agent 365. E5 already has
 advanced Defender/Purview protections; Agent 365 is not in base E5. Demonstrate
-inventory/accountability and next-action value, not automatic controls or measured
-savings. Exact entitlements and additional runtime costs need separate assessment.
+**Observe, Govern, Secure:** find record -> owned gap -> next control check, not
+automatic controls, all-agent coverage or unlimited runtime. Later measure helpful
+answers, time per request and cost; no measured savings or ROI.
+Exact entitlements and additional runtime costs need separate assessment.
+
+Reference-only supplied presenter-led L200 accelerator: **02. Observability.pptx**,
+slides 5-6, 21-25 and 54; **01. Kickoff.pptx**, slides 15-20; **08. Closeout.pptx**,
+slides 9-10. Original role/operator/outcome teaching, not copied text/artwork/whole
+slides, every portal or builder setup. Originals are not redistributed.
 
 ### 3. Understand Agent Identity
 

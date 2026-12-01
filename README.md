@@ -9,7 +9,8 @@ Microsoft Purview, and Defender / integrated security operations.
 Module 1 and its labs remain the completed teaching reference. Module 2, **Meet Your
 Business Agent** (technical name: Establish the Approved Agent Baseline), follows its
 student slides, guided lab and separate instructor-deck pattern in **Agent 365**, not
-Copilot Studio. The approved correction is being aligned and verified; see the
+Copilot Studio. Module 2 sharpens the operator/source-boundary story using original
+role/outcome teaching; final browser/deployment verification is pending. See the
 [current handoff](docs/10-status-and-handoff.md) for validation and remaining gates.
 
 **A correctly authenticated agent can still be manipulated into misusing legitimate
@@ -21,7 +22,7 @@ in the Cloud-Architekt Agent Identities chapter and grounded in Microsoft Learn.
 | Module | Public presentation | Supporting material | Status |
 |---|---|---|---|
 | 1. See It. Control It. Protect It. | [Open Module 1](https://cyberlorians.github.io/a365-hub/#slide-6) | [Package and notes](slides/module-01/README.md) | Reworked content draft: 25-minute core; five separate onboarding slides |
-| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [lab](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Meet Your Business Agent: eight slides, one read-only Agent 365 comparison lab; fresh learner/timing and revised public-page verification pending |
+| 2. Establish the Approved Agent Baseline | [Open Module 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-1) | [Package and notes](slides/module-02/README.md), [lab](https://cyberlorians.github.io/a365-hub/module-02/?view=lab) | Meet Your Business Agent: eight slides, one read-only Check one source boundary lab; final browser/deployment verification and fresh learner/timing pending |
 
 These are **separate, independently addressable slide decks**, not a combined local
 review file. Press **N** for per-slide presenter notes. Use the module links in either
@@ -39,8 +40,8 @@ deck to switch presentations. Each HTML file also works offline for its own slid
 Each module has **two separate decks**, both in the original blue style:
 
 Module 2 is an **instructor-led workshop with one guided read-only lab**: compare a
-proposed business-use boundary with real registry evidence, then state intended normal
-use and missing proof. Its proposed **23 teaching/demo/discussion + 12 practice = 35
+useful support task with its reported knowledge/tools, then assign an actionable next
+check. Its proposed **23 teaching/demo/discussion + 12 practice = 35
 minutes** includes the ONLY lab on slide 5, after the slide 4 demonstration; return to
 slide 6. It is not a self-paced agent-building course or a second Module 1 portal tour.
 
@@ -72,15 +73,48 @@ Start here:
    read-only view. A labeled prior-run/synthetic example is not current live completion.
 
 Module 1 keeps its existing account/sign-in/registry flow. Module 2 uses the same
-synthetic Workshop IT Support Agent: compare a proposed startup-advice boundary with
-Details, reported Data & tools/Permissions and Activity, optionally the reported Security
-list. Do not review Relay risk again. Say one oral "baseline/not yet verified"
-conclusion with observed fact, gap and next owner/check; no passport, worksheet or
-mandatory written submission. No chat, Copilot Studio/Preview, prompts/model calls,
+synthetic Workshop IT Support Agent. **Check one source boundary** has six actions:
+read supplied job/limits; same record/Data & tools; compare actual knowledge/tool
+boundary; concrete follow-up; Details > Owner/team; oral **Job + Saw + Need + Next
+owner/check**. Reuse sign-in/search only if needed. No mandatory Activity/Permissions/
+Security tour or Relay review. No passport, worksheet, quiz or submission.
+No chat, Copilot Studio/Preview, prompts/model calls,
 mail/ticket operation, device change, build, configuration edit, credit allocation
 or purchase. Full Data & tools visibility is not guaranteed for AI Reader; never
 broaden learner roles. See the [current admin runbook](docs/08-module-02-admin-runbook.md)
 for read-only/presenter mode and honest missing-metadata recovery.
+
+The eight Module 2 lessons are **Meet your business agent (2); Watch a normal support
+task (4); Your job: check the fit (3); Find the gap that matters (5); Your turn: check
+one source boundary (12); Explain the gap and next step (3); Why E7 and Agent 365
+matter (3); Carry the gaps into Module 3 (3)**. Slide 2 shows **AUTHORED WORKED EXAMPLE**,
+not a live agent answer, recording, retrieval result or tenant evidence. Instructor
+reads it; learners do not type/chat/test. No successful runtime is claimed.
+The user wants help, the builder connects sources/tools, and the operator checks
+whether these fit the owner-confirmed job. Proposed usefulness is a quick, safe first step.
+
+The proposed boundary stays Windows startup advice from the approved public guide
+only; no tickets/email/device changes. Slide 4 is a focused live Data & tools
+comparison. If unavailable, label **December 1 prior admin observation**: Public sites;
+https://learn.microsoft.com/troubleshoot/windows-client; search_public_web. Not
+current learner evidence; other fields may differ. Listing a guide does not establish
+guide-only enforcement. A public-web tool raises a question, not proof it searched
+elsewhere or violated policy. Ask owner/builder to verify supported configuration and
+arrange a scoped test before the pilot; do not assume instructions enforce it.
+Details owner/team receives the follow-up, not necessarily builds or acts.
+Use actual facts, never invented tools/screenshots/transcripts. Carry the same job/
+source boundary into Module 3 actual identity/access; Module 4 approval/lifecycle later.
+
+**Observe, Govern, Secure:** Agent 365 helps find record -> owned gap -> next control
+check. E7 = E5 + Microsoft Copilot + full Entra Suite + Agent 365; E5 already has advanced
+Defender/Purview protections. License alone is not configured controls, all-agent
+coverage or unlimited runtime. Later measure helpful answers, time per request and
+cost, not invented ROI. Exact entitlements/runtime costs remain separate.
+The supplied presenter-led L200 accelerator informs original role/operator/outcome
+teaching: reference-only **02. Observability.pptx**, slides 5-6, 21-25 and 54;
+**01. Kickoff.pptx**, slides 15-20; **08. Closeout.pptx**, slides 9-10.
+No copied text/artwork/whole slides, redistributed originals, every-portal tour or builder setup.
+
 Existing [deployment files](labs/workshop/)
 and [scripts](scripts/) are retained for the [optional retired mail exercise](labs/module-02-mail-reference.md),
 not required for this class.
@@ -164,7 +198,7 @@ four Agent ID scenario lenses. The table below retains current technical package
 | # | Module | Learner output | Minutes |
 |---|---|---|---:|
 | 1 | See It. Control It. Protect It. | Registry review and discussion | 25 |
-| 2 | Establish the Approved Agent Baseline | Meet Your Business Agent: proposed use versus registry facts; oral baseline/not yet verified, fact/gap/next owner | 35 |
+| 2 | Establish the Approved Agent Baseline | Meet Your Business Agent: Check one source boundary; oral Job + Saw + Need + Next owner/check | 35 |
 | 3 | Understand Identity, Authority, and Blast Radius | Authority diagram and justified boundary | 35 |
 | 4 | Govern Creators, Access, and Lifecycle | Ownership/access/lifecycle decision | 40 |
 | 5 | Protect Data and Record Control Evidence | Supported DLP result and owned Compliance Manager action | 40 |

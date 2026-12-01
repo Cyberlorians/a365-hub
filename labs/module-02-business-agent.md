@@ -7,11 +7,10 @@
 **Format:** Your instructor explains and demonstrates first. Start the **one guided
 lab** on slide 5 only when they say "Your turn." Return to slide 6 afterward.
 
-**Your job:** Use Agent 365 in the Microsoft 365 admin center to compare a proposed
-business-use boundary with the real registry record for the **same synthetic Workshop
-IT Support Agent** reviewed in Module 1. Say what normal use should be, what the record
-actually shows and what is not yet verified. This is not another registry tour or a
-review of Relay's staged risk.
+**Your job:** Act as an operator: match a useful support task to its reported source
+and tool boundary, then assign one actionable next check. Use Agent 365 in the
+Microsoft 365 admin center and the **same synthetic Workshop IT Support Agent**
+found in Module 1. This is not another tabs tour or Relay risk review.
 
 **Read only:** No agent build, chat, prompts, model calls, mail, tickets, device
 changes or configuration edits. Do not block, publish or delete anything. No runtime
@@ -24,58 +23,72 @@ The proposed **35 minutes includes the lab**: 23 teaching/demo/discussion + 12 p
 | Lesson | Minutes |
 |---|---:|
 | [Slide 1](https://cyberlorians.github.io/a365-hub/module-02/#slide-1): Meet your business agent | 2 |
-| [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2): What is this agent allowed to do? | 3 |
-| [Slide 3](https://cyberlorians.github.io/a365-hub/module-02/#slide-3): A request is not proof | 3 |
-| [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4): Watch an Agent 365 review | 5 |
-| [Slide 5](https://cyberlorians.github.io/a365-hub/module-02/#slide-5): Your turn: check the agent | 12 |
-| [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6): State the baseline and its gaps | 4 |
+| [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2): Watch a normal support task | 4 |
+| [Slide 3](https://cyberlorians.github.io/a365-hub/module-02/#slide-3): Your job: check the fit | 3 |
+| [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4): Find the gap that matters | 5 |
+| [Slide 5](https://cyberlorians.github.io/a365-hub/module-02/#slide-5): Your turn: check one source boundary | 12 |
+| [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6): Explain the gap and next step | 3 |
 | [Slide 7](https://cyberlorians.github.io/a365-hub/module-02/#slide-7): Why E7 and Agent 365 matter | 3 |
 | [Slide 8](https://cyberlorians.github.io/a365-hub/module-02/#slide-8): Carry the gaps into Module 3 | 3 |
 
-## Step 1: Meet the same business agent (2 minutes)
+## Step 1: Meet your business agent (2 minutes)
 
-**Do:** Follow [Slide 1](https://cyberlorians.github.io/a365-hub/module-02/#slide-1). Recall the support agent from Module 1. Now ask a different
-question: does its visible record support a proposed small IT pilot?
+**Do:** Follow [Slide 1](../slides/module-02/index.html#slide-1). Module 1 found agents.
+Now ask whether the same support agent's reported sources/tools fit a useful job.
 
-**Check:** Module 1 introduced the record and evidence types. Module 2 compares those
-facts with an intended use; it does not authorize or deploy the pilot.
+**Check:** Your operator outcome is an owned gap and next check, not another
+inventory tour or authorization to deploy a pilot.
 
-**Next:** Listen to the business boundary. Do not open a new product.
+**Next:** Watch the instructor read a worked example. Do not open a new product.
 
-## Step 2: Understand the proposed boundary (3 minutes)
+## Step 2: Watch a normal support task (4 minutes)
 
-**Do:** Follow [Slide 2](https://cyberlorians.github.io/a365-hub/module-02/#slide-2). The proposed job is Windows startup advice from an approved
-public troubleshooting guide. Ticket creation, email sending and device changes are
-outside the proposed approval.
+**Do:** Follow [Slide 2](../slides/module-02/index.html#slide-2). Listen; do not type,
+chat or test. **AUTHORED WORKED EXAMPLE**:
 
-**Check:** "Not approved" describes the business request, not a proven technical block.
+User: "My Windows laptop will not start. What should I check first?"
 
-**Next:** Separate what is requested from what is evidenced.
+Expected helpful reply: "Make sure the power cable is connected. If it still will not start, contact IT support."
 
-## Step 3: Know what the record can prove (3 minutes)
+**Check:** This is not a live agent answer, recording, retrieval result or tenant
+evidence. It illustrates a proposed quick, safe first step, not successful runtime.
 
-**Do:** Follow [Slide 3](https://cyberlorians.github.io/a365-hub/module-02/#slide-3). Details, Data & tools, Permissions and Activity can supply
-reported facts. Missing fields or tabs are unknown, not proof of no access.
+**Next:** Ask who checks whether the setup fits that job.
 
-**Check:** A listed guide does not prove retrieval. An owner/status does not prove
-approval. Activity is usage, not a full execution trace or policy test.
+## Step 3: Your job: check the fit (3 minutes)
 
-**Next:** Watch the instructor compare the request with the actual record.
+**Do:** Follow [Slide 3](../slides/module-02/index.html#slide-3). The user wants help;
+the builder connects sources/tools; the operator asks whether they fit the
+owner-confirmed job. Our proposed boundary is startup advice using the approved
+public guide only; no tickets, email or device changes are approved.
 
-## Step 4: Watch an Agent 365 review (5 minutes)
+**Check:** The supplied request is training intent awaiting owner confirmation,
+not owner approval or an enforced restriction. A listed owner is not necessarily
+the builder or the identity that acts.
 
-**Do:** Follow [Slide 4](https://cyberlorians.github.io/a365-hub/module-02/#slide-4). Watch the instructor identify the account and exact support
-record, read the reported metadata and distinguish a fact from a gap.
+**Next:** Watch a focused source/tool comparison, not every tab.
 
-**Check:** Know whether you saw a current live view, a labeled verified prior run or
-an author-written synthetic example. Only a current live learner review counts as
-current learner hands-on completion. A live presenter demonstration is presenter-only.
+## Step 4: Find the gap that matters (5 minutes)
+
+**Do:** Follow [Slide 4](../slides/module-02/index.html#slide-4). The instructor confirms
+the same agent and owner, then compares **Data & tools** with the guide-only boundary.
+Read actual current knowledge and tools. If a fresh view cannot be shown, label the
+following **December 1 prior admin observation**, not current learner evidence:
+**Public sites**, knowledge URL https://learn.microsoft.com/troubleshoot/windows-client,
+tool **search_public_web**.
+
+**Check:** Listing the guide does not establish guide-only enforcement.
+If public-web search is reported, ask what restricts it; that tool name is not proof
+the agent searched elsewhere or violated policy. Other fields may legitimately differ.
+No fabricated screenshots/transcripts; use actual facts and label evidence mode.
 
 **Next:** Wait for "Your turn" on slide 5.
 
 ## Step 5: Run the one guided lab (12 minutes)
 
-**Do:** Follow [Slide 5](https://cyberlorians.github.io/a365-hub/module-02/#slide-5). Use your assigned Module 1 account and standing **AI Reader**
+**Lab title:** Check one source boundary
+
+**Do:** Follow [Slide 5](../slides/module-02/index.html#slide-5). Use your assigned Module 1 account and standing **AI Reader**
 access, or follow the instructor's **live read-only demonstration** if visibility is
 blocked. A private/incognito window separates accounts; it does not grant rights.
 If already signed in correctly, continue without signing in again.
@@ -87,67 +100,69 @@ is for comparison, not a live task, deployed pilot or proven technical control.
 Help a small IT pilot answer Windows startup questions using the approved public troubleshooting guide. No ticket creation, email sending or device changes are approved.
 ```
 
-1. **Open the correct account and registry.** Open
-   https://admin.microsoft.com/#/agents/all?search=Workshop%20IT%20Support .
-   Confirm the assigned account. Use **Total agents > search Workshop IT Support >
-   press Enter**, then open the exact **Workshop IT Support Agent** record. Ask the
-   instructor to resolve an ambiguous name; do not choose Relay or change records.
-2. **Read the proposed request above.** Say what is allowed and what is not approved.
-   Do not submit the text as a prompt or claim it has been technically enforced.
-3. **Inspect Details.** Read the owner, platform and status actually shown. Compare
-   accountability with the pilot request. A missing owner is an ownership gap;
-   a platform or lifecycle label is not runtime or approval proof.
-4. **Compare Data & tools and Permissions with the request.** Read only what is
-   reported. Does a visible source match the intended public guide? Are reported
-   tools/permissions consistent with advice-only use, or do they raise a question?
-   An absent list, empty panel or hidden tab means **unknown**, not "no access."
-   Full Data & tools documentation guarantees AI Administrator/Global Administrator
-   access, not complete AI Reader visibility. Do not request broader roles.
-5. **Inspect Activity; optionally inspect the reported Security list.** Note actual
-   usage or its absence and any protections actually reported. Do not reopen Relay's
-   staged risk exercise. Usage is not an execution trace; a protection listing is
-   not a passed policy test or measured business value.
-6. **Give one short oral conclusion and return to slide 6.** Say "baseline" or
-   "not yet verified," one observed fact, one gap and the next responsible owner/check.
-   The business baseline is intended advice-only use, not proven enforcement.
-   Actual actor, effective grants and runtime success remain unknown unless separately
-   shown or tested later. No passport, worksheet or written submission is required.
+1. **Read the supplied job and limits.** Say what is useful and what is not approved.
+   Do not submit the text as a prompt or treat instructions as technical enforcement.
+2. **Open the same record and Data & tools.** Reuse Module 1 sign-in/search only if
+   needed: https://admin.microsoft.com/#/agents/all?search=Workshop%20IT%20Support .
+   Use **Total agents > search Workshop IT Support > press Enter**, select the exact
+   **Workshop IT Support Agent**, then open **Data & tools**. Do not substitute Relay.
+3. **Compare actual knowledge/tools with the guide-only boundary.** Read what is
+   really shown, not the prior observation as an answer key. A listed guide alone
+   does not establish guide-only enforcement. A public-web tool, if present, raises
+   a question; it does not prove an outside search or policy violation.
+4. **State one concrete follow-up.** If public-web search is shown, ask "What restricts
+   web search to the approved guide?" Ask the owner/builder to verify supported
+   configuration and arrange a scoped test before a pilot; do not assume instructions
+   enforce it or run the test now. If the record differs, use its actual gap instead.
+5. **Confirm Details > Owner/team for the follow-up.** Identify who can receive it
+   and coordinate the next check. That owner is not necessarily the builder or actual
+   actor. Missing ownership is a concrete routing gap; do not invent a person.
+6. **Give the oral handoff and return to slide 6.** Say **"Job + Saw + Need + Next
+   owner/check"** using actual facts. No passport, worksheet, quiz, submission or edits.
 
-**Check:** You compared the proposed request with current live registry facts and
-stated the limits honestly. If the record, tab or access is missing, report exactly
+**Check:** You compared one source boundary and assigned an actionable next check.
+No mandatory Activity, Permissions or Security detour; those views are not task/control
+proof. Full Data & tools visibility is not guaranteed for AI Reader; never raise roles.
+If the record, tab or access is missing, report exactly
 what is missing, stop hands-on or follow the presenter's live read-only view, and
 describe that mode accurately. Prior-run/synthetic examples are not current completion.
 
 **Next:** Return to slide 6, not another lab or product.
 
-## Step 6: State the baseline and its gaps (4 minutes)
+## Step 6: Explain the gap and next step (3 minutes)
 
-**Do:** Follow [Slide 6](https://cyberlorians.github.io/a365-hub/module-02/#slide-6). Discuss intended normal use, one observed fact, the missing
-proof and who should check next. A short private note is optional.
+**Do:** Follow [Slide 6](../slides/module-02/index.html#slide-6). Give the short oral
+handoff: **Job + Saw + Need + Next owner/check**. For example, only if actually seen:
+"Startup advice from the approved guide only; I saw the guide and public-web tool;
+I need to know what restricts web search; the listed owner should coordinate a builder
+configuration check and scoped test before the pilot."
 
-**Check:** This proposed classroom baseline is not owner approval;
-this class does not grant approval or prove a technical restriction. A valid conclusion
-can be "Not yet verified; the source is reported, but effective grants need checking
-by the identity administrator." Use that wording only if the source was actually shown.
+**Check:** Say what needs checking and who receives it, not just "unknown."
+Use actual observations, including a visibility or ownership gap if that is all you
+saw. This does not approve the pilot, prove enforcement or establish runtime success.
 
 **Next:** Connect the visible gap to Agent 365's value.
 
 ## Step 7: Explain the E7 and Agent 365 connection (3 minutes)
 
-**Do:** Follow [Slide 7](https://cyberlorians.github.io/a365-hub/module-02/#slide-7). One inventory/accountability view helps turn visible metadata
-and gaps into an accountable next action. E7 includes E5, Microsoft Copilot, the full
+**Do:** Follow [Slide 7](../slides/module-02/index.html#slide-7). **Observe, Govern,
+Secure:** Agent 365 helps find the record -> name an owned gap -> assign the next
+control check. E7 includes E5, Microsoft Copilot, the full
 Microsoft Entra Suite and Microsoft Agent 365. Base E5 already has advanced Defender
 and Purview protections; Agent 365 is not included in base E5.
 
-**Check:** A license does not configure controls or prove coverage, runtime success
-or savings. Exact entitlements and additional runtime costs need separate assessment;
+**Check:** A license does not configure controls, cover every agent, grant unlimited
+runtime or prove savings. Later measure helpful answers, time per request and cost;
+no savings or ROI were measured here. Exact entitlements and runtime costs need assessment;
 this read-only exercise requires no runtime expense.
 
 **Next:** Name the next identity question.
 
 ## Step 8: Carry the gaps forward (3 minutes)
 
-**Do:** Follow [Slide 8](https://cyberlorians.github.io/a365-hub/module-02/#slide-8). Bring one unresolved actor/grant question to Module 3.
+**Do:** Follow [Slide 8](../slides/module-02/index.html#slide-8). Carry the same proposed
+approved job and source boundary into Module 3: which identity actually acts, and
+what can it access? Keep the source follow-up owned while checking actual identity/access.
 Module 4 handles approval and lifecycle changes; Module 5 data, Module 6 risk,
 Module 7 investigation and Module 8 adoption.
 

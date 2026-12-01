@@ -5,15 +5,39 @@ consolidated project map, start with the [grounding guide](README.md).
 The product-source review dates below remain historical; consolidation is not a
 fresh verification of Microsoft product behavior.
 
-## Current Module 2 correction - December 1, 2026
+## Current Module 2 operator/source-boundary story - December 1, 2026
 
 The earlier mail and two-prompt support conversation designs are **superseded**.
 **Meet Your Business Agent** (technical name: **Establish the Approved Agent Baseline**)
-compares an author-written proposed advice-only boundary with the real registry
-record for Module 1's synthetic Workshop IT Support Agent. Preserve Module 1/labs;
+puts learners in the operator role: match a useful support job to actual source/tool
+metadata for Module 1's synthetic Workshop IT Support Agent and assign an owned next
+check. Preserve Module 1/labs;
 do not repeat its tour or Relay risk and do not perform Module 4 approval/lifecycle changes.
 Exactly eight slides, ONLY lab on slide 5 after a live slide 4 demonstration, return
 to slide 6; **23 teaching/demo/discussion + 12 practice = 35 total**.
+
+Eight lessons: Meet your business agent (2); Watch a normal support task (4); Your
+job: check the fit (3); Find the gap that matters (5); Your turn: check one source
+boundary (12); Explain the gap and next step (3); Why E7 and Agent 365 matter (3);
+Carry the gaps into Module 3 (3). The lab title is **Check one source boundary**.
+Six actions: supplied job/limits; same record/Data & tools; actual knowledge/tool
+comparison; concrete follow-up; Details > Owner/team; oral **Job + Saw + Need +
+Next owner/check**. No mandatory Activity/Permissions/Security tour.
+
+Slide 2 is **AUTHORED WORKED EXAMPLE**, not a live agent answer, recording, retrieval
+result or tenant evidence. Instructor reads it; learners do not type/chat/test.
+User: "My Windows laptop will not start. What should I check first?"
+Expected helpful reply: "Make sure the power cable is connected. If it still will not start, contact IT support."
+Proposed usefulness is a quick, safe first step, not successful runtime.
+Slide 3 distinguishes user (wants help), builder (connects sources/tools) and operator
+(checks fit with owner-confirmed job); supplied intent awaits owner confirmation.
+
+Reference-only supplied accelerator: **02. Observability.pptx**, slides 5-6 (personas/
+control planes), 21-25 (user/builder/operator, risk-to-action, outcomes), 54 (staged
+adoption); **01. Kickoff.pptx**, slides 15-20; **08. Closeout.pptx**, slides 9-10.
+Use its presenter-led L200 roles/operator/outcomes approach in original teaching,
+not copied text/artwork/whole slides, every portal or builder setup. Originals are
+not redistributed or linked as tracked Markdown dependencies.
 
 | Current source, reviewed December 1 | Use and boundary |
 |---|---|
@@ -25,13 +49,24 @@ to slide 6; **23 teaching/demo/discussion + 12 practice = 35 total**.
 Use standing AI Reader or an authorized **live read-only presenter view**. Missing
 record/tab/access must be reported; stop hands-on or follow the live presenter
 without broadening roles. Prior-run/synthetic examples never count as current live
-learner completion. Say one oral baseline/not yet verified conclusion with observed
-fact, gap and next owner/check; no passport, worksheet or written submission.
+learner completion. Say **Job + Saw + Need + Next owner/check** with an actionable
+follow-up; no passport, worksheet, quiz or submission.
 
 The proposed request does not deploy/authorize a pilot or prove a technical control.
+It stays Windows startup advice from the approved public guide only, no tickets/
+email/device changes. On slide 4 confirm the same agent/owner and compare actual
+Data & tools. If no fresh presenter view, label **December 1 prior admin observation**:
+Public sites; https://learn.microsoft.com/troubleshoot/windows-client; search_public_web.
+Not current learner evidence. A guide listing does not establish guide-only enforcement.
+A public-web tool raises a question, not proof it searched elsewhere or violated policy.
+Ask owner/builder to verify supported configuration and arrange a scoped test before
+the pilot; instructions alone are not verified enforcement. Details owner/team receives
+the follow-up, not necessarily builds or acts. Use actual facts if different; no
+invented tools/screenshots/transcripts. Carry same job/source boundary into Module 3
+actual identity/access; Module 4 approval/lifecycle later.
 Actual actor, effective grants and runtime success remain unknown unless shown/tested
 later. Usage is not a trace, policy test or measured value; reported protection is not
-a passed control test. Value is inventory/accountability -> visible gap -> next action,
+a passed control test. **Observe, Govern, Secure:** find record -> owned gap -> next control check,
 then deeper Entra control, Purview data and Defender investigation.
 
 The historical `EnforcementUsageCredits` error is from the removed chat path, not a
@@ -40,6 +75,9 @@ expense or purchase is needed. No automatic controls, unlimited runtime, univers
 coverage or measured ROI is claimed. Assess additional runtime costs separately.
 The December 1 admin registry check is recorded in the runbook/handoff; fresh learner completion and timing
 remain unverified in this documentation update.
+Later measure helpful answers, time per request and cost, not claimed measured savings.
+Final sharpened-content browser/deployment verification by the parent is pending;
+prior release evidence in the handoff is dated history.
 
 ## Historical baseline source register
 

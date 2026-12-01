@@ -1,22 +1,57 @@
 # A365 Hub: Secure AI Adoption Master Plan
 
-**Updated:** December 1, 2026 (approved Module 1-to-2 Agent 365 correction).
-**Status:** Existing public Module 1-2 drafts; approved registry correction in source. Revised build/public/browser verification is separate, not a completed or tenant-validated workshop.
+**Updated:** December 1, 2026 (Module 2 operator/source-boundary sharpening).
+**Status:** Existing public Module 1-2 drafts; sharpened Module 2 documentation in source. Final browser/deployment verification by the parent is pending, not a completed or tenant-validated workshop.
 **Priority:** Finish Modules 1-2 first; keep the complete customer story planned.
 
 **Current delivery overrides both earlier mail and support-conversation designs.**
 Preserve Module 1 and all its labs. Module 2, **Meet Your Business Agent** (technical
 name: **Establish the Approved Agent Baseline**), uses the same synthetic Workshop IT
-Support Agent for one read-only **Agent 365 registry comparison**: proposed business-use
-boundary versus actual reported evidence, then one oral baseline/not yet verified
-conclusion with observed fact, gap and next owner/check. No passport, worksheet or
-mandatory written submission. No Copilot Studio/Preview, chat, prompts/model calls,
+Support Agent for one read-only **operator source-boundary check**: useful support
+job versus actual knowledge/tools, then an actionable oral **Job + Saw + Need +
+Next owner/check** handoff. No passport, worksheet, quiz or submission.
+No Copilot Studio/Preview, chat, prompts/model calls,
 build, mail/ticket/device action, configuration change, runtime expense or purchase.
 See [current grounding](../grounding/README.md) and the
 [read-only admin runbook](08-module-02-admin-runbook.md).
-Exactly eight slides: slide 4 demonstration, ONLY six-step lab on slide 5, return
+Exactly eight slides: Meet your business agent (2); Watch a normal support task (4);
+Your job: check the fit (3); Find the gap that matters (5); Your turn: check one source
+boundary (12); Explain the gap and next step (3); Why E7 and Agent 365 matter (3);
+Carry the gaps into Module 3 (3). Slide 4 is a focused live Data & tools comparison;
+the ONLY six-step lab, **Check one source boundary**, launches on slide 5 and returns
 to slide 6. **23 teaching/demo/discussion + 12 practice = 35 total minutes**, not additive.
 Do not repeat Module 1's tour/Relay risk or perform Module 4 approval/lifecycle changes.
+
+Slide 2 shows **AUTHORED WORKED EXAMPLE**: user "My Windows laptop will not start.
+What should I check first?"; expected helpful reply "Make sure the power cable is
+connected. If it still will not start, contact IT support." Instructor reads it;
+learners do not type/chat/test. Not a live agent answer, recording, retrieval result
+or tenant evidence. Proposed usefulness is a quick, safe first step; no successful
+runtime or measured savings. User wants help; builder connects sources/tools;
+operator checks fit with the owner-confirmed job. Supplied intent awaits owner confirmation.
+
+The proposed job stays Windows startup advice from the approved public guide only,
+no tickets/email/device changes. Lab actions: read supplied job/limits; same record/
+Data & tools; compare actual knowledge/tool boundary; concrete follow-up; Details >
+Owner/team; oral handoff. No mandatory Activity/Permissions/Security tour. If no fresh
+presenter view, label **December 1 prior admin observation**: Public sites;
+https://learn.microsoft.com/troubleshoot/windows-client; search_public_web. Not
+current learner evidence. A guide listing does not establish guide-only enforcement;
+a public-web tool raises a question, not proof it searched elsewhere or violated policy.
+Ask owner/builder to verify supported configuration and arrange a scoped test before
+the pilot; do not assume instructions enforce it. Owner receiving it is not necessarily
+builder or actor. Use actual facts if different; never invent tools or tenant evidence.
+Carry the same proposed approved job/source boundary into Module 3 actual identity/access.
+
+Reference-only supplied presenter-led L200 accelerator: **02. Observability.pptx**,
+slides 5-6, 21-25 and 54; **01. Kickoff.pptx**, slides 15-20; **08. Closeout.pptx**,
+slides 9-10. Use original role/operator/outcome teaching, not copied text/artwork/
+whole slides, every portal or builder setup. Originals are not redistributed.
+**Observe, Govern, Secure:** find record -> owned gap -> next control check.
+E7 = E5 + Microsoft Copilot + full Entra Suite + Agent 365; E5 already has advanced
+Defender/Purview protections. License alone is not configured controls, all-agent
+coverage or unlimited runtime. Later measure helpful answers, time per request and
+cost; do not invent ROI. Exact entitlements/runtime costs remain separate.
 
 Standing AI Reader or an authorized live read-only presenter; full Data & tools access
 is documented for AI Administrator/Global Administrator, not guaranteed for AI Reader.

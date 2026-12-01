@@ -339,7 +339,7 @@ export function buildModule(module) {
     student = student.split(from).join(to);
   }
   student = student
-    .replace(/<p class="draft">[\s\S]*?<\/p>/, `<p class="draft">${module === 2 ? "One instructor-led Agent 365 lab. Watch first, then review the agent when prompted. " : "Slides with a hands-on lab after each lesson. "}Use only the lab account you are given.</p>`)
+    .replace(/<p class="draft">[\s\S]*?<\/p>/, `<p class="draft">${module === 2 ? "One instructor-led Agent 365 lab. Watch the task example, then check one source boundary. " : "Slides with a hands-on lab after each lesson. "}Use only the lab account you are given.</p>`)
     .replace("<kbd>N</kbd>: presenter notes; <kbd>R</kbd>: preflight; ", "")
     .replace(/<p><strong>Review focus:<\/strong>[\s\S]*?<\/p>/, "")
     .replace(/Module (\d) content draft/, "Module $1")

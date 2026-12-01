@@ -312,20 +312,31 @@ const labHtml2 = buildView({ module: 2, role: "learner" }).html;
 assert(labHtml2.includes(esc(learnerGuide2["5.1"].code)), "Module 2 lab must contain the supplied business request exactly");
 assert.equal(learnerGuide2["5.1"].code, "Help a small IT pilot answer Windows startup questions using the approved public troubleshooting guide. No ticket creation, email sending or device changes are approved.");
 const supportSteps = labSlides(2);
-assert.deepEqual(labMeta(2).map(({ n, after, back, minutes }) => ({ n, after, back, minutes })), [{ n: 1, after: 5, back: 6, minutes: 12 }], "One guided lab follows the demonstration and returns to the baseline debrief");
-assert.deepEqual(supportSteps.map(step => step.key), ["s1-open", "s1-purpose", "s1-owner", "s1-boundary", "s1-evidence", "s1-return"]);
-assert(supportSteps[0].doItems.some(item => item.includes("do not repeat sign-in")), "Do not repeat onboarding for an already correct account");
-assert(supportSteps[0].link.href.includes("admin.microsoft.com") && supportSteps[0].link.href.includes("Workshop%20IT%20Support"), "The lab opens the actual same-agent registry route, not a runtime");
+assert.deepEqual(labMeta(2).map(({ n, after, back, minutes }) => ({ n, after, back, minutes })), [{ n: 1, after: 5, back: 6, minutes: 12 }], "One guided lab follows the demonstration and returns to the operator handoff");
+assert.deepEqual(supportSteps.map(step => step.key), ["s1-purpose", "s1-open", "s1-boundary", "s1-evidence", "s1-owner", "s1-return"], "Read the job, compare the source, identify the check, then route it to the owner");
+const openSupport = supportSteps.find(step => step.key === "s1-open");
+assert(openSupport.doItems.some(item => item.includes("do not repeat sign-in")), "Do not repeat onboarding for an already correct account");
+assert(openSupport.link.href.includes("admin.microsoft.com") && openSupport.link.href.includes("Workshop%20IT%20Support"), "The lab opens the actual same-agent registry route, not a runtime");
 assert(supportSteps.find(step => step.key === "s1-purpose").doneWhen.includes("not owner approval"), "A proposed request cannot masquerade as approval");
 assert(supportSteps.find(step => step.key === "s1-boundary").doneWhen.includes("does not prove no access"), "Do not treat a metadata gap as least-privilege proof");
 assert(supportSteps.find(step => step.key === "s1-evidence").doneWhen.includes("execution trace") && supportSteps.at(-1).doneWhen.includes("not current hands-on completion"), "Separate inventory evidence and presenter/prior-run modes from runtime and learner proof");
+assert(openSupport.doItems.some(item => item.includes("Data & tools")) &&
+  !supportSteps.some(step => step.doItems.some(item => /Open \*\*(?:Activity|Permissions|Security)\*\*/.test(item))), "Focus on the source boundary, not another required inventory/Activity tour");
+assert(supportSteps.find(step => step.key === "s1-evidence").doItems.some(item => item.includes("supported source configuration") && item.includes("scoped test")) &&
+  supportSteps.at(-1).doItems.some(item => item.includes("Job + Saw + Need + Next owner/check")), "Turn the finding into a specific, owned follow-up rather than generic unknowns");
 const delivery2 = teachingSlides(2);
 const instructor2 = instructorSlides(2);
-const story2 = buildModule(2).match(/<section class="slide" data-title="What is this agent allowed to do\?"[\s\S]*?<\/section>/)?.[0];
-assert(story2?.includes("proposed request") && story2.includes("not a deployed pilot"), "Explain the business request without claiming deployment or successful operation");
-for (const boundary of ["Create support tickets", "Send emails", "Change a computer"])
-  assert(story2.includes(boundary), "Explain the proposed job's excluded actions in plain language");
-assert(!story2.includes("Start Lab"), "Do not launch a lab before explaining the task");
+const supportDeck = buildModule(2);
+const story2 = supportDeck.match(/<section class="slide" data-title="Watch a normal support task"[\s\S]*?<\/section>/)?.[0];
+assert(story2?.includes("My Windows laptop will not start.") && story2.includes("Make sure the power cable is connected.") &&
+  story2.includes("Authored worked example, not a live answer or recording") && story2.includes("do not type"), "Show a useful task while keeping the authored example distinct from actual runtime evidence");
+const roles2 = supportDeck.match(/<section class="slide" data-title="Your job: check the fit"[\s\S]*?<\/section>/)?.[0];
+assert(roles2?.includes("Business owner") && roles2.includes("Builder") && roles2.includes("You: the operator") &&
+  roles2.includes("not a deployed pilot") && roles2.includes("No tickets, email or device changes"), "Teach operator responsibility against a proposed, limited job without claiming approval");
+const comparison2 = supportDeck.match(/<section class="slide" data-title="Find the gap that matters"[\s\S]*?<\/section>/)?.[0];
+assert(comparison2?.includes("windows-client") && comparison2.includes("search_public_web") &&
+  comparison2.includes("not current learner evidence") && comparison2.includes("does not establish that limit"), "Use the dated source/tool observation without claiming a tested restriction or current learner result");
+assert(!story2.includes("Start Lab") && !roles2.includes("Start Lab"), "Do not launch a lab before explaining the task");
 for (const match of read("slides/module-02/index.html").matchAll(/<section class="slide"[\s\S]*?<\/section>/g))
   assert(match[0].includes("What you are learning:") || match[0].includes("Your turn:"), "Module 2 must follow Module 1's plain-language takeaways");
 assert.equal(module2Delivery.reduce((sum, item) => sum + item.teach, 0), 23, "Module 2 teaching/demo/discussion budget");
@@ -339,7 +350,6 @@ for (const [index, delivery] of module2Delivery.entries()) {
   assert(instructor.doItems.some(item => item.includes("inside this")), "Instructor must not add lab minutes twice");
 }
 assert(labHtml2.includes("Not verified") && labHtml2.includes("No worksheet or passport form"), "Keep gaps honest and remove the unnecessary passport exercise");
-const supportDeck = buildModule(2);
 const supportInstructor = buildView({ module: 2, role: "instructor" }).html;
 for (const html of [supportDeck, labHtml2, supportInstructor]) {
   assert(!/Project Beacon Mail Agent|approved-real-internal-recipient|MAIL_TOKEN_MODE|Start Lab [234]|copilotstudio\.microsoft\.com|EnforcementUsageCredits|My laptop will not start\./.test(html), "No retired mail/chat route, runtime-credit gate or extra lab launches in active Module 2");

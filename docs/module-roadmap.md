@@ -6,7 +6,7 @@ the old six-module map. The original anatomy module moves to Module 3.
 | Module | Current deliverable | Remaining gate |
 |---|---|---|
 | [1. See It. Control It. Protect It.](../slides/module-01/README.md) | Preserved 17-slide teaching baseline: five onboarding + twelve core; three labs and six-step support/Relay registry review; oral fact/gap/next check | Fresh-learner/read-only visibility and independent 25-minute core rehearsal; do not rework its labs for Module 2 |
-| [2. Establish the Approved Agent Baseline](../slides/module-02/README.md) | Customer title: Meet Your Business Agent. Same synthetic support agent; eight slides, one six-step Agent 365 comparison lab; proposed boundary versus actual registry facts; oral baseline/not yet verified, fact/gap/next owner; December 1 admin registry check recorded separately | Fresh AI Reader visibility/completion, live presenter recovery, generated/public/browser checks and independent 35-minute timing remain unverified here |
+| [2. Establish the Approved Agent Baseline](../slides/module-02/README.md) | Customer title: Meet Your Business Agent. Same synthetic support agent; eight slides, one six-step Check one source boundary lab; useful job versus actual knowledge/tools; oral Job + Saw + Need + Next owner/check; December 1 admin observation recorded separately | Final browser/deployment verification by parent pending; fresh AI Reader visibility/completion, live presenter recovery and independent 35-minute timing remain unverified here |
 | 3. Identity, Authority, and Blast Radius | Playbook-aligned scope, output, source map, preparation needs; [four-scenario authority exercise](../grounding/reference-images.md#image-3---agent-id-scenarios) | Actual authority diagram, validated activity, image provenance/reuse approval before deck publication |
 | 4. Governance and Lifecycle | Playbook-aligned scope and governance-case design | Supported roles/entitlements, actual effect, reset |
 | 5. Data and Compliance Evidence | DLP/Compliance Manager activity design | Scoped supported policy/result, action record and evidence |
@@ -25,7 +25,7 @@ No tenant provisioning, test-user creation, GBB execution, or data generator dep
 was performed for the current publication. Automation candidates for all eight modules
 are recorded in the [master plan](06-customer-learning-plan.md#16-per-module-data-and-automation-preparation).
 
-The approved Module 2 correction is source authoring, not a new publication or tenant
+The sharpened Module 2 operator story is source authoring, not a new publication or tenant
 readiness claim. It is **23 teaching/demo/discussion + 12 practice = 35 total**, with
 slide 4 demonstration, ONLY lab on slide 5 and return to slide 6. Standing AI Reader
 or live read-only presenter; full Data & tools visibility is not guaranteed for learners.
@@ -34,9 +34,39 @@ as current live learner completion. No role expansion, edits, chat, runtime test
 purchase is required. The earlier mail/conversation designs and historical chat credit
 gate are superseded; preserve Module 1 and do not repeat Relay risk.
 
+Eight lessons: Meet your business agent (2); Watch a normal support task (4); Your
+job: check the fit (3); Find the gap that matters (5); Your turn: check one source
+boundary (12); Explain the gap and next step (3); Why E7 and Agent 365 matter (3);
+Carry the gaps into Module 3 (3). Slide 2 is **AUTHORED WORKED EXAMPLE**, not a live
+agent answer, recording, retrieval result or tenant evidence. Instructor reads it;
+learners do not type/chat/test. No successful runtime claim.
+User wants help; builder connects sources/tools; operator checks fit with the
+owner-confirmed job. Supplied intent awaits owner confirmation.
+
+The lab actions are supplied job/limits; same record/Data & tools; actual knowledge/
+tool comparison; concrete follow-up; Details > Owner/team; oral handoff. No mandatory
+Activity/Permissions/Security tour. Proposed Windows startup-advice/approved-public-
+guide-only boundary excludes tickets/email/device changes. If no fresh slide 4
+presenter view, label **December 1 prior admin observation**: Public sites;
+https://learn.microsoft.com/troubleshoot/windows-client; search_public_web.
+Not current learner evidence. A guide listing does not establish guide-only enforcement;
+a public-web tool is a question, not proof of outside searching or policy violation.
+Ask owner/builder to verify supported configuration and arrange a scoped test before
+the pilot; instructions alone are not verified enforcement. Owner receives the
+follow-up, not necessarily builds or acts. Use actual facts if different; no invented
+tool or tenant evidence. Carry same job/source boundary into Module 3 actual identity/
+access, then Module 4 approval/lifecycle.
+
+Reference-only supplied presenter-led L200 accelerator: **02. Observability.pptx**,
+slides 5-6, 21-25 and 54; **01. Kickoff.pptx**, slides 15-20; **08. Closeout.pptx**,
+slides 9-10. Original role/operator/outcome teaching, not copied text/artwork/whole
+slides, every portal or builder setup. Originals are not redistributed.
+
 E7 includes E5 + Microsoft Copilot + full Entra Suite + Agent 365; base E5 already
-has advanced Defender/Purview protections but not Agent 365. Show inventory/accountability
-and next-action value, not automatic controls or measured ROI. Exact entitlements and
+has advanced Defender/Purview protections but not Agent 365. Show **Observe, Govern,
+Secure** as find record -> owned gap -> next control check, not automatic controls,
+all-agent coverage, unlimited runtime or measured ROI. Later measure helpful answers,
+time per request and cost. Exact entitlements and
 extra runtime costs remain separately assessed; this registry lab needs no runtime expense.
 
 ## Platform state

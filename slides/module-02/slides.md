@@ -6,38 +6,50 @@ Workshop IT Support Agent. Do not repeat Module 1's registry tour or Relay risk 
 
 ## Slide 1 - Meet your business agent (2 min)
 
-Same support agent, new decision: does the visible record support a proposed business
-use? Describe normal/intended use, compare the evidence and name missing proof.
+Module 1 found agents. Now act as an operator: match a useful task to the reported
+source/tool boundary and assign an actionable next check.
 Stay in Agent 365 in the Microsoft 365 admin center. No build, chat or worksheet.
 
-## Slide 2 - What is this agent allowed to do? (3)
+## Slide 2 - Watch a normal support task (4)
 
-The proposed small IT pilot would provide Windows startup advice using an approved
-public troubleshooting guide. Ticket creation, email sending and device changes are
-not approved. This is an author-written proposed business boundary, not a deployed
-or already authorized pilot. Do not submit a prompt or change anything.
+**AUTHORED WORKED EXAMPLE** — instructor reads; learners do not type, chat or test.
 
-## Slide 3 - A request is not proof (3)
+User: "My Windows laptop will not start. What should I check first?"
 
-Keep three things separate: **intended use**, **observed registry facts**, **missing
-proof**. An owner/status is not an approval; a source listing is not retrieval.
-Reported tools/permissions are not complete effective grants. Missing or hidden
-metadata is unknown, not "no access." Actual actor and runtime success remain unverified.
+Expected helpful reply: "Make sure the power cable is connected. If it still will not start, contact IT support."
 
-## Slide 4 - Watch an Agent 365 review (5)
+This is not a live agent answer, recording, retrieval result or tenant evidence.
+Proposed usefulness: a quick, safe first step. No successful runtime or savings claim.
 
-Instructor demonstrates the exact support record, not Relay: Details owner/platform/
-status; reported Data & tools and Permissions compared with the request; Activity
-and optionally the reported Security list. State one fact, gap and next owner/check.
-Usage is not a trace or value proof; reported protection is not a policy test.
-Declare live presenter, verified prior run or synthetic example accurately.
+## Slide 3 - Your job: check the fit (3)
 
-## Slide 5 - Your turn: check the agent (12, includes the ONLY lab)
+**User:** wants help. **Builder:** connects sources/tools. **Operator:** checks whether
+they fit the owner-confirmed job. A listed owner is not necessarily the builder or actor.
 
-Launch the only six-step guided lab. Correct assigned account and registry; read the
-proposed request; inspect Details; compare reported Data & tools/Permissions; inspect
-Activity/optional Security list; give an oral "baseline/not yet verified" conclusion
-with observed fact, gap and next owner/check. Return to slide 6.
+Proposed boundary: Windows startup advice using the approved public troubleshooting
+guide only. No ticket creation, email sending or device changes approved. Training
+intent needs owner confirmation; "not approved" is not proof of a technical block.
+
+## Slide 4 - Find the gap that matters (5)
+
+Live presenter: confirm the same support agent and owner, then show **Data & tools**,
+not every tab. Compare actual knowledge/tools with the guide-only boundary.
+
+**December 1 prior admin observation** if a fresh view cannot be shown:
+**Public sites**; https://learn.microsoft.com/troubleshoot/windows-client;
+**search_public_web**. Not current learner evidence. Other fields may legitimately differ.
+
+A listed guide does not establish guide-only enforcement. A public-web tool raises
+"What restricts web search?"; it is not proof of an outside search or policy violation.
+Ask the owner/builder to verify supported configuration and arrange a scoped test
+before the pilot. Do not assume instructions enforce the boundary. No fabricated evidence.
+
+## Slide 5 - Your turn: check one source boundary (12, includes the ONLY lab)
+
+**Lab: Check one source boundary.** Six actions: read supplied job/limits; open the same
+record and Data & tools; compare actual knowledge/tools with the guide-only boundary;
+state one concrete follow-up; confirm Details > Owner/team; oral **Job + Saw + Need +
+Next owner/check** handoff. Return to slide 6.
 
 Use **Total agents > search Workshop IT Support > press Enter > exact support record**.
 Standing AI Reader or live read-only presenter view; incognito is account separation,
@@ -45,30 +57,37 @@ not rights. Full Data & tools visibility is not guaranteed for AI Reader. Missin
 record/tab/access: report it, stop hands-on or follow the live presenter; no role
 expansion. Prior-run/synthetic examples are not current learner completion.
 
-## Slide 6 - State the baseline and its gaps (4)
+No mandatory Activity, Permissions or Security detour and no changes or runtime tests.
+Use actual facts if the record differs; never invent a public-search tool.
 
-Normal/intended use is advice from the proposed approved public guide, not ticket,
-email or device actions. Say **baseline/not yet verified + observed fact + gap +
-next owner/check**. Use only facts actually visible. No passport or written submission.
-This statement does not approve/deploy the pilot or prove technical enforcement.
-Owner checks purpose/source gaps; identity administrator checks actor/grants next.
+## Slide 6 - Explain the gap and next step (3)
+
+**Job + Saw + Need + Next owner/check.** Conditional example, only if actually seen:
+"Startup advice from the approved guide only; I saw the guide and public-web tool;
+I need to know what restricts web search; the listed owner should coordinate the
+builder's supported-configuration check and a scoped test before the pilot."
+
+Make the next action concrete, not just "unknown." A missing tab/owner is an actionable
+visibility/routing gap. No passport, worksheet, quiz or submission; no pilot approval.
 
 ## Slide 7 - Why E7 and Agent 365 matter (3)
 
-One inventory/accountability view turns metadata and missing proof into a next
-accountable action. E7 includes **E5 + Microsoft Copilot + full Microsoft Entra Suite
+**Observe, Govern, Secure:** Agent 365 helps find the record -> name an owned gap ->
+assign the next control check. E7 includes **E5 + Microsoft Copilot + full Microsoft Entra Suite
 + Microsoft Agent 365**. E5 already has advanced Defender/Purview protections;
 Agent 365 is not included in base E5.
 
+Later measure helpful answers, time per request and cost, not invented ROI.
 Then go deeper: Entra control, Purview data, Defender investigation. Licensing does
-not configure controls, cover every agent or prove savings. Exact entitlements and
+not configure controls, cover every agent, grant unlimited runtime or prove savings. Exact entitlements and
 additional runtime costs need assessment; no runtime expense is needed for this
 read-only exercise.
 
 ## Slide 8 - Carry the gaps into Module 3 (3)
 
-Which identity acts, and what grants does it really have? Carry that missing proof
-to Module 3. Module 4 handles approval/lifecycle changes; 5 data; 6 risk;
+Carry the same proposed approved job and source boundary into Module 3:
+which identity actually acts, and what can it access? Keep the source follow-up owned.
+Module 4 handles approval/lifecycle changes; 5 data; 6 risk;
 7 investigation; 8 adoption. Do not change access or test a tool today.
 Close only your session, not the shared agent.
 
