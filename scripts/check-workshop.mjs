@@ -9,6 +9,12 @@ import { teachingSlides, instructorSlides, module2Delivery } from "./workshop-in
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = name => fs.readFileSync(path.join(root, name), "utf8").replace(/\r\n/g, "\n");
+for (const module of [1, 2]) {
+  for (const html of [buildModule(module), buildView({ module, role: "instructor" }).html]) {
+    assert(!/aka\.ms\/a365hub|forms\.cloud\.microsoft\/r\/D7rdszaW2Z/.test(html), "Paused access-form addresses must not appear in published HTML");
+  }
+}
+assert.equal((buildView({ module: 1, role: "learner" }).body.match(/disabled aria-label="Access form temporarily unavailable"/g) ?? []).length, 2, "Both form buttons must remain as disabled placeholders");
 for (const name of ["provisioner-forms.template.json", "provisioner.template.json", "provisioner.workflow.json"]) {
   const template = JSON.parse(read(`labs/logic-app/${name}`));
   const workflow = template.resources.find(resource => resource.type === "Microsoft.Logic/workflows");

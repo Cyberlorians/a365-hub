@@ -8,6 +8,16 @@ import { instructorSlides } from "./workshop-instructor-content.mjs";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = file => fs.readFileSync(path.join(root, file), "utf8").replace(/\r\n/g, "\n");
 const site = "https://cyberlorians.github.io/a365-hub";
+// Set to false to restore the original form links and addresses.
+const accessFormPaused = true;
+function pauseAccessForm(html) {
+  if (!accessFormPaused) return html;
+  return html
+    .replace(/<a\b[^>]*href="https:\/\/(?:forms\.cloud\.microsoft\/r\/D7rdszaW2Z|aka\.ms\/a365hub)"[^>]*>[\s\S]*?<\/a>/g,
+      '<button class="button" type="button" disabled aria-label="Access form temporarily unavailable" title="Access form temporarily unavailable" style="background:#000;color:#000;border-color:#000;cursor:not-allowed">Access form paused</button>')
+    .replace(/https:\/\/forms\.cloud\.microsoft\/r\/D7rdszaW2Z|(?:https:\/\/)?aka\.ms\/a365hub/g,
+      '<span aria-label="Access form address temporarily unavailable" style="background:#000;color:#000">temporarily unavailable</span>');
+}
 export const views = [1, 2].flatMap(module => ["learner", "instructor"].map(role => ({ module, role })));
 export const urlFor = ({ module, role }) => `${site}/${module === 2 ? "module-02/" : ""}${role === "instructor" ? "instructor/" : "?view=lab"}`;
 // Student pages sit at the site root and /module-02/; instructor decks one level deeper, so links are relative.
@@ -302,7 +312,7 @@ export function buildView(config) {
 <body data-deck="${esc(label)}">${body}
   <script>${runtime}</script>
 </body></html>\n`;
-  return { html, slides, body };
+  return { html: pauseAccessForm(html), slides, body: pauseAccessForm(body) };
 }
 
 export function buildModule(module) {
@@ -383,7 +393,7 @@ export function buildModule(module) {
       ${navigationScript}
     }
   </script></body></html>\n`;
-  return html;
+  return pauseAccessForm(html);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
